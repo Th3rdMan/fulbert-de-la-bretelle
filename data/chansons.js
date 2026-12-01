@@ -526,7 +526,7 @@ C'est un prisonnier qu'on oublie.
 Nous étions dix sous la ramure :
 Thalassa menait, sans armure,
 Korail, Samoh, et puis Koshka,
-Armiño au côté de Luxianna,
+Armiño près de Luxianna,
 Mélisende au plus dur du rang,
 Et Felony marchait devant.
 Panachey tenait le chemin,
@@ -544,7 +544,11 @@ Et l'ont donné à faire dresser.
 J'y étais, mais hors de combat :
 Je n'avais plus de force au bras.
 Et au sommet claque un drapeau ;
-On l'a pris sans moi, cet oiseau.`,
+On l'a pris sans moi, cet oiseau.
+
+Monte, monte, l'Arbre est haut !
+Monte, monte...
+Et tout en haut, il y a l'oiseau !`,
   },
   {
     id: "celui-qui-se-croit-roy",
