@@ -483,4 +483,148 @@ Une main ferme et sérieuse !
 Des lois, des toits, des murs certains,
 Et le même drapeau demain !`,
   },
+  {
+    id: "l-arbre-est-haut",
+    titre: "L'Arbre est haut",
+    contexte: `Écrite au retour du Dendromonde, pour une quête dont je n'ai pas tenu la lame jusqu'au bout. Nous étions dix ; j'ai monté tout l'Arbre et j'ai cessé de me battre bien avant le sommet.
+
+Le couplet du milieu n'est pas de moi : il est dans les vieux textes. Des chasseurs ont enchaîné un canari géant au sommet du Dendromonde. Il a fini par rompre sa chaîne, et depuis il se venge des hommes. J'ai seulement mis cela en rimes, parce que personne ne le chantait.
+
+Je ne l'ai pas vu. Je l'écris dans le dernier vers, et je ne le retirerai pas : un barde qui s'invente une victoire perd le droit de raconter celles des autres.`,
+    dedicataire: "Les dix du Dendromonde",
+    style: "Chant de montée, ballade de taverne",
+    sunoId: "bd2c4390-cbeb-475d-af9a-9702c8795270",
+    lien: "https://suno.com/s/jmxZmewxNqbjfn5m",
+    paroles: `Monte, monte, l'Arbre est haut !
+Garde ta lame et ton chapeau !
+Des lianes, des loups, des museaux,
+Et tout en haut, il y a l'oiseau !
+
+Au pied de l'Arbre, les troupeaux,
+Des vaches, des moutons, des chevaux.
+Plus haut, la liane qui t'enserre,
+Et le gorille, et sa colère.
+Puis l'araignée, puis la fourmi,
+Puis le primitif endormi.
+Et plus haut encore, on l'entend :
+Quelque chose crie dans le vent.
+
+Monte, monte, l'Arbre est haut !
+Garde ta lame et ton chapeau !
+Des lianes, des loups, des museaux,
+Et tout en haut, il y a l'oiseau !
+
+Jadis, des chasseurs téméraires
+L'ont enchaîné dans la lumière.
+Il a tiré sur sa chaîne cent ans,
+Et la chaîne a cédé pourtant.
+Depuis, il ne chante plus jamais :
+Il se venge de ce qu'on lui fait.
+Ce n'est pas un monstre, mes amis :
+C'est un prisonnier qu'on oublie.
+
+Nous étions dix sous la ramure :
+Thalassa menait, sans armure,
+Korail, Samoh, et puis Koshka,
+Armiño au côté de Luxianna,
+Mélisende au plus dur du rang,
+Et Felony marchait devant.
+Panachey tenait le chemin,
+Et moi, je tenais le refrain.
+
+Monte, monte, l'Arbre est haut !
+Garde ta lame et ton chapeau !
+Des lianes, des loups, des museaux,
+Et tout en haut, il y a l'oiseau !
+
+L'oiseau a pris Koshka d'un coup,
+Felony l'a repris au cou.
+Ils l'ont lié sans le tuer,
+Et l'ont donné à faire dresser.
+J'y étais, mais hors de combat :
+Je n'avais plus de force au bras.
+Et au sommet claque un drapeau ;
+On l'a pris sans moi, cet oiseau.`,
+  },
+  {
+    id: "celui-qui-se-croit-roy",
+    titre: "Celui qui se croit Roy",
+    contexte: `Écrite le jour où l'on m'a repris ma charge, et donnée le soir même au Domaine des Rois, à Fort Émouchet.
+
+Elle ne nomme personne. C'est délibéré : on ne réclame pas réparation pour une chanson où l'on n'apparaît pas, et on ne peut pas exiger qu'elle cesse sans admettre devant tout le monde qu'elle vous concerne. J'ai seulement prévenu la salle que je ne répondais pas des coïncidences.
+
+Il y avait une chaise vide sur la table, une chope sur ma tête en guise de couronne, et trois révérences adressées à une porte qui n'existait pas. La chaise est restée là jusqu'au matin ; personne n'a osé la descendre.`,
+    dedicataire: "Personne. Chacun y mettra le nom qu'il voudra.",
+    style: "Chanson à boire, guignolade de taverne",
+    sunoId: "141ba4cb-c823-4594-b80a-016efc98a8ed",
+    lien: "https://suno.com/s/Q2h46JfWvQB7iYXW",
+    paroles: `Il se croit Roy, il se croit grand,
+Il se croit même intéressant !
+Il n'y a qu'un homme pour y croire
+Et c'est lui, devant son miroir !
+
+Il débarque un beau jour de pluie,
+Sans qu'on l'appelle, sans qu'on le prie.
+Le Royaume va mal, dit-il.
+Demandez-lui pourquoi : il file.
+Il n'a ni preuve ni raison,
+Mais il a repris la maison.
+Et pour tout discours au palais :
+Il s'assied, et puis il se tait.
+
+Il se croit Roy, il se croit grand,
+Il se croit même intéressant !
+Il n'y a qu'un homme pour y croire
+Et c'est lui, devant son miroir !
+
+Il a chassé tout son conseil :
+Il n'écoutait que son oreille.
+Il fait l'appel, seul, à voix haute ;
+Personne ne répond ? C'est de leur faute.
+La salle est vide, et c'est tant mieux :
+Un contradicteur serait fâcheux.
+Il siège seul, il ronfle un peu,
+Et il trouve le Royaume heureux.
+
+Il se croit Roy, il se croit grand,
+Il se croit même intéressant !
+Il n'y a qu'un homme pour y croire
+Et c'est lui, devant son miroir !
+
+Aux Ruthvènes, jamais un mot,
+Qu'un confédéré frappe au château,
+Il ouvre, il sourit, il l'installe,
+Il lui fait même visiter la salle.
+L'étranger mange, l'étranger prend,
+Et dit merci en repartant.
+Chez nous, les gourmands font la fête,
+Et le pantin fait la courbette.
+
+Il se croit Roy, il se croit grand,
+Il se croit même intéressant !
+Il n'y a qu'un homme pour y croire
+Et c'est lui, devant son miroir !
+
+Dans sa tête, il règne, il décide,
+Il mène, il tranche, il intimide.
+Dans la nôtre, il traîne un habit
+Qui est hélas trop grand pour lui.
+
+Puis un matin il disparaît,
+Comme il était venu : muet.
+Il reviendra dans quelque temps,
+Reprendre le trône en passant.
+On en rit déjà au comptoir,
+Et l'on en rira jusqu'au soir.
+Nul ne l'a encore raccourci :
+Ce n'est pas peur, c'est par merci.
+
+Il se croit Roy, il se croit grand,
+Il se croit même intéressant !
+Il n'y a qu'un homme pour y croire
+Et c'est lui, devant son miroir !
+
+À la vôtre, Sire Wenceslas.
+Un jour on ne rira plus. Hélas.`,
+  },
 ];

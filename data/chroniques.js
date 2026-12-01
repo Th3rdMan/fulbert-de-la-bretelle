@@ -180,4 +180,30 @@ Le lendemain de l'ouverture, j'y ai chanté pour Dame Précieuse Liarr, candidat
     image: "assets/img/boucle-qui-chante.jpg",
     legende: "L'enseigne de La Boucle qui Chante, à Tribunal Cybermondial.",
   },
+  {
+    id: "le-dendromonde",
+    date: "",
+    titre: "Le Dendromonde",
+    chanson: "l-arbre-est-haut",
+    recit: `Nous étions dix au pied de l'Arbre. Thalassa menait, sans armure, ce qui est une façon de dire aux autres qu'ils en portent trop. On monte le Dendromonde comme on monte une tour : la faune change à chaque étage. En bas, des troupeaux qui ne demandent rien à personne. Plus haut, les lianes qui prennent par la cheville, les gorilles, les araignées, les fourmis. Plus haut encore, des hommes qui vivent là depuis toujours et qui n'avaient pas prévu de visite.
+
+J'ai fait ma part dans les premières branches, et j'ai cessé de la faire bien avant le sommet. Mon bras ne valait plus rien. J'ai monté le reste sans frapper un coup, ce qui, pour un escrimeur, est une humiliation, et pour un barde, un poste d'observation.
+
+Au sommet, il y avait l'oiseau. On m'a raconté la suite au comptoir, trois heures plus tard : un canari géant, pris vivant, lié, et confié à quelqu'un qui sait dresser ces bêtes-là. Ce qu'on ne m'a pas raconté, je l'ai lu ailleurs, et c'est la seule chose de cette journée qui m'ait empêché de dormir. Des chasseurs l'avaient enchaîné là, autrefois. Il a tiré sur cette chaîne jusqu'à la rompre, et depuis il se venge des hommes. Le monstre du sommet avait été fabriqué en bas, par des gens comme nous.
+
+Je n'ai pas vu l'oiseau. J'étais plus bas, dans les fourmis. J'en ai quand même fait une chanson : c'est mon métier, et personne d'autre n'allait le faire.`,
+  },
+  {
+    id: "le-roy-pour-rire",
+    date: "",
+    titre: "Le Roy pour rire",
+    chanson: "celui-qui-se-croit-roy",
+    recit: `Wenceslas a repris le trône par la force, et m'a retiré ma charge dans la foulée. Je ne compte plus les fois où cet homme m'ôte un ministère ; ce que je retiens, c'est qu'il ne m'a jamais expliqué pourquoi, ni la première fois, ni celle-ci. Un gouvernement en place, dont j'étais fier de faire partie, renvoyé sur le caprice d'un seul. Celui-là avait nos allégeances : il ne les avait jamais demandées, il les avait méritées.
+
+Puis il s'est plaint. Publiquement, longuement, devant tout le Royaume : on ne lui prête plus allégeance, on lui lie les mains, on compte ses jours. Un homme qui a pris le trône sans rien demander à personne réclamait qu'on lui donne le reste sans rien demander non plus. Il ne demandait pas qu'on le juge sur pièce. Il demandait à être payé d'avance, pour un ouvrage que nul ne lui avait commandé.
+
+Je lui ai répondu ce qu'il fallait, et j'ai fait mieux : j'ai écrit une chanson. Je l'ai donnée au Domaine des Rois, à Fort Émouchet, ce qui est le seul lieu du Royaume dont le nom valait le déplacement. J'ai posé une chaise vide sur la table, j'ai demandé à la salle de se lever pour Sa Majesté, et personne ne s'est levé. Je me suis coiffé d'une chope pour faire l'appel d'un conseil qui n'existe plus, et je me suis incliné trois fois devant une porte qui n'existait pas.
+
+La chaise est restée sur la table jusqu'au matin. Le tavernier n'a pas osé la descendre. On chantait encore le refrain dans la rue après la fermeture, et un garçon de la levée m'a demandé qu'on lui écrive les paroles pour les emporter à la caserne. Je les lui ai données. Une chanson qu'on recopie ne m'appartient plus, et c'est précisément à cela qu'elle sert.`,
+  },
 ];
