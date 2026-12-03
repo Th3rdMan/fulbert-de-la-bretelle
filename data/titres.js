@@ -22,7 +22,7 @@
 export default [
   {
     categorie: "charges",
-    titre: "Ancien Ministre de l'Information du Royaume de Ruthvénie (deux fois nommé, deux fois démis)",
+    titre: "Ancien Ministre de l'Information du Royaume de Ruthvénie (trois fois nommé, trois fois démis)",
     precision: "Commanderie de la Musique et des Esgourdes",
     actuel: false,
   },
