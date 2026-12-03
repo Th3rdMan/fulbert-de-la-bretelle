@@ -495,7 +495,8 @@ Je ne l'ai pas vu. Je l'écris dans le dernier vers, et je ne le retirerai pas :
     style: "Chant de montée, ballade de taverne",
     sunoId: "bd2c4390-cbeb-475d-af9a-9702c8795270",
     lien: "https://suno.com/s/jmxZmewxNqbjfn5m",
-    paroles: `Monte, monte, l'Arbre est haut !
+    paroles: `[Refrain]
+Monte, monte, l'Arbre est haut !
 Garde ta lame et ton chapeau !
 Des lianes, des loups, des museaux,
 Et tout en haut, il y a l'oiseau !
@@ -509,6 +510,7 @@ Puis le primitif endormi.
 Et plus haut encore, on l'entend :
 Quelque chose crie dans le vent.
 
+[Refrain]
 Monte, monte, l'Arbre est haut !
 Garde ta lame et ton chapeau !
 Des lianes, des loups, des museaux,
@@ -532,6 +534,7 @@ Et Felony marchait devant.
 Panachey tenait le chemin,
 Et moi, je tenais le refrain.
 
+[Refrain]
 Monte, monte, l'Arbre est haut !
 Garde ta lame et ton chapeau !
 Des lianes, des loups, des museaux,
@@ -546,6 +549,7 @@ Je n'avais plus de force au bras.
 Et au sommet claque un drapeau ;
 On l'a pris sans moi, cet oiseau.
 
+[Refrain]
 Monte, monte, l'Arbre est haut !
 Monte, monte...
 Et tout en haut, il y a l'oiseau !`,
@@ -562,7 +566,8 @@ Il y avait une chaise vide sur la table, une chope sur ma tête en guise de cour
     style: "Chanson à boire, guignolade de taverne",
     sunoId: "141ba4cb-c823-4594-b80a-016efc98a8ed",
     lien: "https://suno.com/s/Q2h46JfWvQB7iYXW",
-    paroles: `Il se croit Roy, il se croit grand,
+    paroles: `[Refrain]
+Il se croit Roy, il se croit grand,
 Il se croit même intéressant !
 Il n'y a qu'un homme pour y croire
 Et c'est lui, devant son miroir !
@@ -576,6 +581,7 @@ Mais il a repris la maison.
 Et pour tout discours au palais :
 Il s'assied, et puis il se tait.
 
+[Refrain]
 Il se croit Roy, il se croit grand,
 Il se croit même intéressant !
 Il n'y a qu'un homme pour y croire
@@ -590,6 +596,7 @@ Un contradicteur serait fâcheux.
 Il siège seul, il ronfle un peu,
 Et il trouve le Royaume heureux.
 
+[Refrain]
 Il se croit Roy, il se croit grand,
 Il se croit même intéressant !
 Il n'y a qu'un homme pour y croire
@@ -604,6 +611,7 @@ Et dit merci en repartant.
 Chez nous, les gourmands font la fête,
 Et le pantin fait la courbette.
 
+[Refrain]
 Il se croit Roy, il se croit grand,
 Il se croit même intéressant !
 Il n'y a qu'un homme pour y croire
@@ -623,6 +631,7 @@ Et l'on en rira jusqu'au soir.
 Nul ne l'a encore raccourci :
 Ce n'est pas peur, c'est par merci.
 
+[Refrain]
 Il se croit Roy, il se croit grand,
 Il se croit même intéressant !
 Il n'y a qu'un homme pour y croire
