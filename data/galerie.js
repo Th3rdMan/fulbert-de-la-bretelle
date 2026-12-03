@@ -48,6 +48,13 @@ export default [
     alt: "Barrette de décoration à ruban vert et rouge dans un cadre de laiton, posée sur un velours cramoisi.",
   },
   {
+    id: "medaille-bonnes-manieres",
+    src: "assets/img/medaille-bonnes-manieres.jpg",
+    titre: "La Médaille des Bonnes Manières",
+    legende: "Décernée par Korail, Arbitre des Élégances, pour la qualité de mes prises de parole. Je n'ai pas changé de ton entre-temps.",
+    alt: "Médaille de bronze doré frappée d'une poignée de mains sous une fleur de lys, dans une couronne de laurier, suspendue à un ruban vert et rouge sur un velours cramoisi.",
+  },
+  {
     id: "fresque",
     src: "https://i.ibb.co/6cDjRdkL/Le-Retour-du-Roy-en-Fresque.png",
     titre: "Le Retour du Roy",
