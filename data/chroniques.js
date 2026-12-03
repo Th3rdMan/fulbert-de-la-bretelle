@@ -206,4 +206,16 @@ Je lui ai répondu ce qu'il fallait, et j'ai fait mieux : j'ai écrit une chanso
 
 La chaise est restée sur la table jusqu'au matin. Le tavernier n'a pas osé la descendre. On chantait encore le refrain dans la rue après la fermeture, et un garçon de la levée m'a demandé qu'on lui écrive les paroles pour les emporter à la caserne. Je les lui ai données. Une chanson qu'on recopie ne m'appartient plus, et c'est précisément à cela qu'elle sert.`,
   },
+  {
+    id: "medaille-bonnes-manieres",
+    date: "",
+    titre: "La Médaille des Bonnes Manières",
+    recit: `Je n'ai jamais rien demandé à la Couronne, sinon qu'elle reconnaisse mon Ordre, et elle m'a toujours répondu la même chose : rien. Elle vient pourtant de me décorer. Pas pour mes ceintures, pas pour ma lame. Pour ma façon de parler.
+
+Dame Korail, Arbitre des Élégances, a décidé que l'arbitrage s'étendrait désormais à l'art du discours et de la chanson, et m'a remis la Médaille des Bonnes Manières pour la qualité de mes prises de parole, celles de l'ancien ministre comme celles du chanteur. Je me permets de faire observer que ces prises de parole, dans leur immense majorité, visaient le trône. On me décore donc pour la politesse avec laquelle je dis ce qu'on ne souhaite pas entendre. J'accepte sans rougir : c'est très exactement mon métier.
+
+L'Ordre n'est toujours pas reconnu. Le barde, lui, est médaillé par la Couronne. J'accroche la médaille au mur du bar, à côté de la vitrine vide : les deux racontent la même histoire, chacune à sa façon.`,
+    image: "assets/img/medaille-bonnes-manieres.jpg",
+    legende: "La Médaille des Bonnes Manières, décernée par Dame Korail, Arbitre des Élégances.",
+  },
 ];

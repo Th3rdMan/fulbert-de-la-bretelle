@@ -4,6 +4,7 @@ import chroniques from "../../../data/chroniques.js";
 import chansons from "../../../data/chansons.js";
 import ceintures from "../../../data/ceintures.js";
 import titres from "../../../data/titres.js";
+import distinctions from "../../../data/distinctions.js";
 
 const resume = (texte, max = 150) => {
   const premier = texte.trim().split(/\n\s*\n/)[0];
@@ -47,7 +48,21 @@ export const rendre = () => `
   <section class="titres section apparait" aria-labelledby="titre-titres">
     <div class="titre-section">${fleuron()}<h2 id="titre-titres">${esc(site.etatDeService.titre)}</h2></div>
     ${site.etatDeService.rubriques
-      .map((r) => ({ ...r, entrees: titres.filter((t) => t.categorie === r.categorie) }))
+      .map((r) => ({
+        ...r,
+        entrees: [
+          ...titres.filter((t) => t.categorie === r.categorie),
+          ...(r.categorie === "distinctions"
+            ? distinctions.map((d) => ({
+                titre: d.nom,
+                precision: d.decernee_par && `Décernée par ${d.decernee_par}`,
+                motif: d.motif,
+                commentaire: d.commentaire,
+                actuel: true,
+              }))
+            : []),
+        ],
+      }))
       .filter((r) => r.entrees.length)
       .map(
         (r) => `<div class="rubrique-titres">
@@ -58,6 +73,15 @@ export const rendre = () => `
             (t) => `<li class="${t.actuel ? "" : "revolu"}">
             <strong>${esc(t.titre)}</strong>
             ${t.precision ? `<span>${esc(t.precision)}</span>` : ""}
+            ${
+              t.motif || t.commentaire
+                ? `<details class="titre-repli">
+              <summary>Motif</summary>
+              ${t.motif ? `<p>${esc(t.motif)}</p>` : ""}
+              ${t.commentaire ? `<p class="titre-commentaire">« ${esc(t.commentaire)} »</p>` : ""}
+            </details>`
+                : ""
+            }
             ${t.actuel ? "" : `<em class="mention-revolue">Charge passée</em>`}
           </li>`
           )

@@ -6,7 +6,8 @@
 //
 // Rubriques :
 //   "charges"       postes officiels, obtenus par nomination
-//   "distinctions"  ce que d'autres lui ont décerné
+//   "distinctions"  ce que d'autres lui ont décerné (voir aussi
+//                   data/distinctions.js, affiché dans la même rubrique)
 //   "exploits"      ce qu'il a fait de ses mains
 //   "appartenances" ce à quoi il appartient, ou ce qu'il a fondé lui-même
 //
@@ -21,9 +22,9 @@
 export default [
   {
     categorie: "charges",
-    titre: "Ministre de l'Information du Royaume de Ruthvénie",
+    titre: "Ancien Ministre de l'Information du Royaume de Ruthvénie (trois fois nommé, trois fois démis)",
     precision: "Commanderie de la Musique et des Esgourdes",
-    actuel: true,
+    actuel: false,
   },
   {
     categorie: "charges",

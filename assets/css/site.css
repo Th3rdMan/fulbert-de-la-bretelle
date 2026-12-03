@@ -783,6 +783,16 @@ html:not(.js) .bouton-theme, html:not(.js) .bouton-menu { display: none; }
 .liste-titres strong { display: block; font-family: var(--f-titre); font-weight: 600; font-size: 1rem; letter-spacing: .03em; line-height: 1.35; }
 .liste-titres span { display: block; font-style: italic; color: var(--ink-soft); font-size: .92em; margin-top: .15rem; }
 .liste-titres .revolu strong { color: var(--ink-soft); font-weight: 500; }
+.titre-repli { margin-top: .45rem; font-size: .92em; }
+.titre-repli summary {
+  cursor: pointer; list-style: none; display: inline-block;
+  font-family: var(--f-titre); font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--or-texte);
+}
+.titre-repli summary::-webkit-details-marker { display: none; }
+.titre-repli summary::after { content: " +"; }
+.titre-repli[open] summary::after { content: " −"; }
+.titre-repli p { margin: .45rem 0 0; color: var(--ink-soft); line-height: 1.5; }
+.titre-repli .titre-commentaire { font-style: italic; }
 .mention-revolue {
   display: inline-block; margin-top: .4rem;
   font-family: var(--f-titre); font-style: normal; font-size: .62rem; letter-spacing: .18em; text-transform: uppercase;
