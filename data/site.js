@@ -140,7 +140,7 @@ L'Ordre ne prétend à aucune terre, aucune rente, aucun privilège. Il prétend
       { titre: "Article troisième", texte: "On ne tue pas son public." },
     ],
     // Moyen de candidater, affiché tel quel. Remplace par un lien si besoin.
-    candidature: "Par missive adressée à Fulbert de la Bretelle, Castel Bretelle, Port Magmor. Monsieur le Baron lit le courrier en premier.",
+    candidature: "Par missive adressée à Fulbert de la Bretelle, Conservatoire de la Ceinture, Ruthvénie. Monsieur le Baron lit le courrier en premier.",
     lienCandidature: "",
   },
 };
