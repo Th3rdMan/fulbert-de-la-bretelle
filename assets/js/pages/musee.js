@@ -60,7 +60,7 @@ const vitrineRefusee = (p, i) => `<li class="prise-refusee apparait" id="${esc(p
     ${
       p.image
         ? `<button type="button" class="prise-visuel" data-index="${i}" aria-label="Agrandir : ${esc(p.nom)}">
-      <img src="${esc(p.image)}" alt="Ceinture de ${esc(p.nom)} sous vitrine, ${esc(p.lieu)}, ${esc(p.date)}" loading="lazy" width="1200" height="1200">
+      <img src="${esc(p.image)}" alt="${esc(p.nom)} sous vitrine, ${esc(p.lieu)}, ${esc(p.date)}" loading="lazy" width="1200" height="1200">
     </button>`
         : `<div class="prise-visuel prise-sans-image" aria-hidden="true">${chausses()}</div>`
     }
