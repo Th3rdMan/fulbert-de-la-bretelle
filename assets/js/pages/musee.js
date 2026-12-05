@@ -69,6 +69,7 @@ const vitrineRefusee = (p, i) => `<li class="prise-refusee apparait" id="${esc(p
         <span class="cartel-numero">${esc(p.numero)}</span>
         <p class="cartel-titre">${esc(p.nom)}</p>
         <p class="cartel-detail">${esc(p.lieu)} · ${esc(p.date)}</p>
+        ${p.soumisPar ? `<p class="cartel-detail">${esc(m.salleAnnexe.libelleSoumission)} ${esc(p.soumisPar)}</p>` : ""}
         <span class="sr-only">${esc(m.salleAnnexe.tampon)}.</span>
       </div>
       <p class="cartel-motif"><span>${esc(m.salleAnnexe.libelleMotif)} :</span> ${esc(majuscule(p.motif))}</p>

@@ -116,6 +116,7 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
       chapeau: "{N} prises sont tombées sous la lame de l'Ordre ; aucune ne satisfait l'article premier du Code, qui veut qu'on ne vise que ceux qui portent un titre ou une charge. Le Conservateur refuse l'exposition. Le Chevalier conteste. Le dossier est en instance.",
       tampon: "Non homologuée",
       libelleMotif: "Motif du refus",
+      libelleSoumission: "Soumise par",
       mention: "Les pièces de cette salle ne sont pas comptées dans la collection.",
     },
 
