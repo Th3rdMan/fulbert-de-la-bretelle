@@ -50,4 +50,14 @@ export default [
     image: "assets/img/prise-paysanne-effarouchee.jpg",
     homologuee: false,
   },
+  {
+    id: "carrosse-royal",
+    numero: "Pièce refusée IV",
+    nom: "Carrosse de Sa Majesté",
+    lieu: "Ruthvenville",
+    date: "5 décembre",
+    motif: "Un carrosse ne porte ni titre, ni charge, ni pantalon. Le Juge d'Armes demande qu'on cesse de lui soumettre ce genre de dossier.",
+    image: "assets/img/prise-carrosse-royal.jpg",
+    homologuee: false,
+  },
 ];
