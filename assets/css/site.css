@@ -781,9 +781,9 @@ html:not(.js) .bouton-theme, html:not(.js) .bouton-menu { display: none; }
 }
 .liste-titres li { padding: .85rem 0 .9rem; border-bottom: 1px solid var(--rule); }
 .liste-titres strong { display: block; font-family: var(--f-titre); font-weight: 600; font-size: 1rem; letter-spacing: .03em; line-height: 1.35; }
-.liste-titres span { display: block; font-style: italic; color: var(--ink-soft); font-size: .92em; margin-top: .15rem; }
+.liste-titres span { display: block; font-style: italic; color: var(--ink-soft); font-size: .92em; line-height: 1.45; margin-top: .15rem; }
 .liste-titres li.avec-icone { display: grid; grid-template-columns: 54px 1fr; column-gap: .85rem; align-items: start; }
-.titre-icone { width: 54px; height: 54px; image-rendering: pixelated; }
+.titre-icone { justify-self: center; max-width: 54px; image-rendering: pixelated; }
 .liste-titres .revolu strong { color: var(--ink-soft); font-weight: 500; }
 .titre-repli { margin-top: .45rem; font-size: .92em; }
 .titre-repli summary {

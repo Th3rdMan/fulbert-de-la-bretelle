@@ -17,7 +17,8 @@
 //   titre: "Ministre de l'Information",
 //   precision: "Commanderie de la Musique et des Esgourdes",  // facultatif
 //   actuel: true,   // false : charge passée, affichée comme révolue
-//   image: "assets/img/….png",  // facultatif : icône pixel 54×54 à gauche
+//   image: "assets/img/….png",  // facultatif : icône pixel (54 px au plus,
+//                                // taille d'origine) à gauche du libellé
 // }
 
 export default [
@@ -36,6 +37,7 @@ export default [
   {
     categorie: "distinctions",
     titre: "Ruban Bicolore",
+    image: "assets/img/distinction-ruban-bicolore.png",
     precision: "Université, examen repassé",
     actuel: true,
   },

@@ -9,6 +9,7 @@
 //   date          laisser vide pour l'instant
 //   motif         pourquoi elle a été accordée, en une ou deux phrases
 //   commentaire   ce que Fulbert en dit (facultatif)
+//   image         icône pixel à gauche du nom (facultatif, 54 px au plus)
 //
 // Le nom et l'auteur s'affichent toujours ; le motif et le commentaire
 // apparaissent dans un repli sous l'entrée.
@@ -20,6 +21,7 @@ export default [
     decernee_par: "Korail, Arbitre des Élégances",
     date: "",
     motif: `L'Arbitrage des Élégances s'est ouvert à l'Art, et son Arbitre a choisi d'y comprendre l'art du discours et de la chanson. La médaille récompense la qualité de mes prises de parole, comme ancien ministre et comme chanteur.`,
+    image: "assets/img/distinction-medaille-bonnes-manieres.png",
     commentaire: `Une charge de la Couronne me décore pour la qualité de mes prises de parole. On notera que je n'ai pas changé de ton entre-temps.`,
   },
 ];

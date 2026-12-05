@@ -68,6 +68,7 @@ export const rendre = () => `
                 precision: d.decernee_par && `Décernée par ${d.decernee_par}`,
                 motif: d.motif,
                 commentaire: d.commentaire,
+                image: d.image,
                 actuel: true,
               }))
             : []),
@@ -81,7 +82,7 @@ export const rendre = () => `
         ${r.entrees
           .map(
             (t) => `<li class="${[t.actuel ? "" : "revolu", t.image ? "avec-icone" : ""].join(" ").trim()}">
-            ${t.image ? `<img class="titre-icone" src="${esc(t.image)}" alt="" width="54" height="54" loading="lazy"><div>` : ""}
+            ${t.image ? `<img class="titre-icone" src="${esc(t.image)}" alt="" loading="lazy"><div>` : ""}
             <strong>${esc(gabarit(t.titre))}</strong>
             ${t.precision ? `<span>${esc(t.precision)}</span>` : ""}
             ${
