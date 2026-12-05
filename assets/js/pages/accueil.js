@@ -80,7 +80,8 @@ export const rendre = () => `
       <ul class="liste-titres" aria-labelledby="rubrique-${esc(r.categorie)}">
         ${r.entrees
           .map(
-            (t) => `<li class="${t.actuel ? "" : "revolu"}">
+            (t) => `<li class="${[t.actuel ? "" : "revolu", t.image ? "avec-icone" : ""].join(" ").trim()}">
+            ${t.image ? `<img class="titre-icone" src="${esc(t.image)}" alt="" width="54" height="54" loading="lazy"><div>` : ""}
             <strong>${esc(gabarit(t.titre))}</strong>
             ${t.precision ? `<span>${esc(t.precision)}</span>` : ""}
             ${
@@ -93,6 +94,7 @@ export const rendre = () => `
                 : ""
             }
             ${t.actuel ? "" : `<em class="mention-revolue">Charge passée</em>`}
+            ${t.image ? "</div>" : ""}
           </li>`
           )
           .join("")}
