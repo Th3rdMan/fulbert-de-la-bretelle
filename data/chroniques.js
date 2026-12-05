@@ -217,5 +217,18 @@ Dame Korail, Arbitre des Élégances, a décidé que l'arbitrage s'étendrait d�
 L'Ordre n'est toujours pas reconnu. Le barde, lui, est médaillé par la Couronne. J'accroche la médaille au mur du bar, à côté de la vitrine vide : les deux racontent la même histoire, chacune à sa façon.`,
     image: "assets/img/medaille-bonnes-manieres.jpg",
     legende: "La Médaille des Bonnes Manières, décernée par Dame Korail, Arbitre des Élégances.",
+  },  {
+    id: "outrage-a-la-personne",
+    date: "",
+    titre: "Outrage à la personne",
+    recit: `J'ai fini par cesser de parler en l'air. On ne reproche pas indéfiniment à un homme de ne rien faire si l'on ne fait rien soi-même, et je commençais à ressembler à ce que je dénonçais. J'ai donc déclaré publiquement que je ne chanterais plus rien de neuf tant que l'usurpateur n'aurait pas été usurpé à son tour. C'était mon unique bien, et je l'ai retiré de la circulation.
+
+Restait la soirée à occuper. Je l'ai passée au comptoir, à côté du Roy, qui s'y trouvait aussi et qui n'y était pas davantage. Je lui ai payé une chope : il ne l'a pas vue. Je lui ai parlé : il ne m'a pas entendu. J'ai donc sorti mes pinceaux, par acquit de conscience et pour la science, et je lui ai peint sur la figure une couronne, deux moustaches et quelques fioritures. J'ai reculé d'un pas pour juger de l'effet, et j'y suis revenu pour la couronne. Il n'a pas bronché.
+
+La maréchaussée est entrée au moment où j'ajoutais une étoile au sommet du crâne. On m'a expliqué que le visage du Roy n'est pas un espace d'expression, ce que j'ai contesté avec les arguments d'un homme ayant bu, c'est-à-dire mal. On m'a prié de le nettoyer avant de m'emmener. Je l'ai fait à genoux, avec un linge, un bon quart d'heure. Il n'a toujours rien dit.
+
+Le carrosse, lui, a parlé. Il s'est moqué de moi pendant que je m'exécutais, deux fois, la seconde avec insistance. J'ai réglé cette affaire-là sur-le-champ, et j'ai terminé la nuit à dégriser en cellule. Le morceau de cercle de fer que j'en ai rapporté a été refusé à l'homologation, et je ne discute pas la parole du Juge d'Armes.
+
+On m'a arrêté pour outrage à la personne. Il aurait fallu, pour cela, qu'il y en eût une.`,
   },
 ];

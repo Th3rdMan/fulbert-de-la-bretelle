@@ -45,6 +45,12 @@ export default [
   },
   {
     categorie: "exploits",
+    titre: "Dendromonde, sommet atteint",
+    precision: "Sans y porter un seul coup",
+    actuel: true,
+  },
+  {
+    categorie: "exploits",
     titre: "{deculottages}",  // calculé depuis data/prises.js (« Cinq déculottages, aucun homologué »)
     actuel: true,
   },
