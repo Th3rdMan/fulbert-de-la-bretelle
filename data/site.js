@@ -47,7 +47,7 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
     accueil: { description: "Le site de Fulbert de la Bretelle, noble ruthvène, escrimeur et barde. Le ridicule se mérite." },
     chroniques: { description: "Ma carrière, de l'auberge du Rhum à ranger aux cent étages de la Grande Termitière." },
     repertoire: { description: "Mes chansons : pour qui, pourquoi, les paroles et de quoi les écouter." },
-    musee: { description: "Le Musée de la Ceinture. La collection commence bientôt." },
+    musee: { description: "Le Conservatoire de la Ceinture. La collection commence bientôt." },
     ordre: { description: "L'Ordre de la Ceinture : charte, blason, code et appel à candidatures.", image: "https://i.ibb.co/XZZqKWYY/blason-culotte-512.png" },
     registre: { description: "Le Registre des Morsures de Monsieur le Baron : victimes, motifs, verdicts." },
     galerie: { description: "Mon portrait, mes armes, ma demeure, et mes œuvres." },
@@ -96,10 +96,10 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
     emplacementsLibres: 3,
 
     surtitre: "Castel Bretelle · Aile des collections",
-    titre: "Le Musée de la Ceinture",
+    titre: "Le Conservatoire de la Ceinture",
     // Chapeau d'accueil. {n} est remplacé par le nombre de pièces exposées.
-    chapeauVide: "Le Musée de la Ceinture conserve et présente les ceintures confisquées par l'Ordre de la Ceinture au terme d'un assaut loyal. Chaque vitrine attend sa pièce. La collection commence bientôt.",
-    chapeau: "Le Musée de la Ceinture conserve et présente les ceintures confisquées par l'Ordre de la Ceinture au terme d'un assaut loyal. Pièces exposées à ce jour : {n}.",
+    chapeauVide: "Le Conservatoire de la Ceinture conserve et présente les ceintures confisquées par l'Ordre de la Ceinture au terme d'un assaut loyal. Chaque vitrine attend sa pièce. La collection commence bientôt.",
+    chapeau: "Le Conservatoire de la Ceinture conserve et présente les ceintures confisquées par l'Ordre de la Ceinture au terme d'un assaut loyal. Pièces exposées à ce jour : {n}.",
 
     salle: {
       surtitre: "Salle I",
@@ -111,9 +111,11 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
     salleAnnexe: {
       surtitre: "Salle annexe · accès par l'escalier de service",
       titre: "Prises non homologuées",
-      // {N} est remplacé par le nombre de prises non homologuées, en toutes
-      // lettres (« Trois », « Quatre »…).
+      // {N} est remplacé par le nombre de prises non homologuées, calculé
+      // depuis data/prises.js, en toutes lettres (« Trois », « Quatre »…).
+      // chapeauSingulier sert quand il n'y en a qu'une.
       chapeau: "{N} prises sont tombées sous la lame de l'Ordre ; aucune ne satisfait l'article premier du Code, qui veut qu'on ne vise que ceux qui portent un titre ou une charge. Le Conservateur refuse l'exposition. Le Chevalier conteste. Le dossier est en instance.",
+      chapeauSingulier: "{N} prise est tombée sous la lame de l'Ordre ; elle ne satisfait pas l'article premier du Code, qui veut qu'on ne vise que ceux qui portent un titre ou une charge. Le Conservateur refuse l'exposition. Le Chevalier conteste. Le dossier est en instance.",
       tampon: "Non homologuée",
       libelleMotif: "Motif du refus",
       libelleSoumission: "Soumise par",
@@ -129,7 +131,7 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
     statut: "Fondé, enregistré, et toujours pas reconnu par la Couronne (pour l'instant)",
     charte: `L'Ordre de la Ceinture est un ordre de chevalerie fondé par Fulbert de la Bretelle, à Port Magmor, en Crab Key.
 
-Il a pour objet la confiscation des ceintures des puissants, par l'escrime et dans les règles. Une ceinture confisquée n'est ni vendue ni portée en public par un autre que son vainqueur : elle est exposée au Musée de la Ceinture, avec le nom de son ancien propriétaire, afin que nul n'oublie qui l'a perdue.
+Il a pour objet la confiscation des ceintures des puissants, par l'escrime et dans les règles. Une ceinture confisquée n'est ni vendue ni portée en public par un autre que son vainqueur : elle est exposée au Conservatoire de la Ceinture, avec le nom de son ancien propriétaire, afin que nul n'oublie qui l'a perdue.
 
 L'Ordre ne prétend à aucune terre, aucune rente, aucun privilège. Il prétend à la reconnaissance, et il l'attend.`,
     code: [

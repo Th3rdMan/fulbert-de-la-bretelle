@@ -59,7 +59,7 @@ export default [
     src: "https://i.ibb.co/6cDjRdkL/Le-Retour-du-Roy-en-Fresque.png",
     titre: "Le Retour du Roy",
     categorie: "Mes œuvres",
-    legende: "Fresque commémorative, de ma main.",
+    legende: "Fresque commémorative, de ma main. Acquise par la Fondation pour les Arts et le Rayonnement Culturel, où elle est désormais exposée — accompagnée du chant écrit pour le même retour, que le visiteur entend en s'en approchant.",
     alt: "Fresque représentant le Roy entouré de sa cour.",
   },
 ];

@@ -29,7 +29,7 @@ export default [
   {
     categorie: "charges",
     titre: "Intendant de Crab Key",
-    precision: "Charge quittée au bout de 6 jours",
+    precision: "Charge rendue de mon plein gré, et plus vite que nommée.",
     actuel: false,
   },
   {
@@ -45,7 +45,7 @@ export default [
   },
   {
     categorie: "exploits",
-    titre: "Trois déculottages, aucun homologué",
+    titre: "{deculottages}",  // calculé depuis data/prises.js (« Cinq déculottages, aucun homologué »)
     actuel: true,
   },
   {
