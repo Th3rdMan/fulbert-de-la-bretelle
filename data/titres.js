@@ -17,6 +17,7 @@
 //   titre: "Ministre de l'Information",
 //   precision: "Commanderie de la Musique et des Esgourdes",  // facultatif
 //   actuel: true,   // false : charge passée, affichée comme révolue
+//   image: "assets/img/….png",  // facultatif : icône pixel 54×54 à gauche
 // }
 
 export default [
@@ -41,11 +42,13 @@ export default [
   {
     categorie: "exploits",
     titre: "Grande Termitière, étage 100",
+    image: "assets/img/exploit-grande-termitiere.png",
     actuel: true,
   },
   {
     categorie: "exploits",
     titre: "Dendromonde, étage 100",
+    image: "assets/img/exploit-dendromonde.png",
     actuel: true,
   },
   {
