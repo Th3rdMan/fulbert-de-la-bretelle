@@ -24,13 +24,15 @@
 export default [
   {
     categorie: "charges",
-    titre: "Ancien Ministre de l'Information du Royaume de Ruthvénie (trois fois nommé, trois fois démis)",
+    titre: "Ministre de l'Information du Royaume de Ruthvénie (trois fois nommé, trois fois démis)",
+    image: "assets/img/charge-ministre-information.png",
     precision: "Commanderie de la Musique et des Esgourdes",
     actuel: false,
   },
   {
     categorie: "charges",
     titre: "Intendant de Crab Key",
+    image: "assets/img/charge-intendant-crab-key.png",
     precision: "Charge rendue de mon plein gré, et plus vite que nommée.",
     actuel: false,
   },
