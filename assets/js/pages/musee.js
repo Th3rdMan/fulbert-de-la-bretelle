@@ -1,4 +1,4 @@
-import { monterPage, site, esc, avisBaron, numero } from "../app.js";
+import { monterPage, site, esc, avisBaron, numero, romain } from "../app.js";
 import { filet, socle, ceinture, chausses, icones } from "../ornements.js";
 import ceintures from "../../../data/ceintures.js";
 import prises from "../../../data/prises.js";
@@ -12,7 +12,14 @@ const pieces = [
     .filter((p) => p.homologuee)
     .map((p) => ({ id: p.id, porteur: p.nom, titre: p.numero, lieu: p.lieu, date: p.date, image: p.image })),
 ];
-const refusees = prises.filter((p) => !p.homologuee);
+// Salle annexe : de la plus ancienne à la plus récente d'après « tri »
+// (AAAA-MM-JJ ; à date égale, l'ordre du fichier est conservé). Le chiffre
+// romain du cartel se déduit du rang dans cet ordre.
+const refusees = prises
+  .filter((p) => !p.homologuee)
+  .map((p, rang) => ({ p, rang }))
+  .sort((a, b) => (a.p.tri || "").localeCompare(b.p.tri || "") || a.rang - b.rang)
+  .map(({ p }, i) => ({ ...p, numero: `${p.numero} ${romain(i + 1)}` }));
 const total = pieces.length;
 
 const NOMBRES = ["Zéro", "Une", "Deux", "Trois", "Quatre", "Cinq", "Six", "Sept", "Huit", "Neuf", "Dix", "Onze", "Douze"];
