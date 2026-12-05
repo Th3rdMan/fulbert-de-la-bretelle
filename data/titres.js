@@ -45,8 +45,7 @@ export default [
   },
   {
     categorie: "exploits",
-    titre: "Dendromonde, sommet atteint",
-    precision: "Sans y porter un seul coup",
+    titre: "Dendromonde, étage 100",
     actuel: true,
   },
   {
