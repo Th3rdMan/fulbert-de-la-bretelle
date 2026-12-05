@@ -95,7 +95,7 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
     // emplacements libres restent toujours à la suite.
     emplacementsLibres: 3,
 
-    surtitre: "Castel Bretelle · Aile des collections",
+    surtitre: "Ruthvénie",
     titre: "Le Conservatoire de la Ceinture",
     // Chapeau d'accueil. {n} est remplacé par le nombre de pièces exposées.
     chapeauVide: "Le Conservatoire de la Ceinture conserve et présente les ceintures confisquées par l'Ordre de la Ceinture au terme d'un assaut loyal. Chaque vitrine attend sa pièce. La collection commence bientôt.",
