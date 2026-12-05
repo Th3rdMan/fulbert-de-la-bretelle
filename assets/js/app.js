@@ -9,7 +9,7 @@ export const PAGES = [
   { cle: "accueil", href: "index.html", titre: "Accueil" },
   { cle: "chroniques", href: "chroniques.html", titre: "Chroniques" },
   { cle: "repertoire", href: "repertoire.html", titre: "Le Répertoire" },
-  { cle: "musee", href: "musee.html", titre: "Le Musée" },
+  { cle: "musee", href: "musee.html", titre: "Le Conservatoire" },
   { cle: "ordre", href: "ordre.html", titre: "L'Ordre" },
   { cle: "registre", href: "registre.html", titre: "Le Registre" },
   { cle: "galerie", href: "galerie.html", titre: "Galerie" },
@@ -60,14 +60,16 @@ export const romain = (n) => {
 export const numero = (n, chiffres = 3) => String(n).padStart(chiffres, "0");
 
 // Encart « Avis de Monsieur le Baron » pour une page donnée.
-export const avisBaron = (cle) => {
+// valeurs : remplacements {CLE} dans le texte (ex. un décompte calculé).
+export const avisBaron = (cle, valeurs = {}) => {
   const avis = baron.avis[cle];
   if (!avis) return "";
+  const texte = avis.texte.replace(/\{(\w+)\}/g, (tout, k) => (k in valeurs ? valeurs[k] : tout));
   return `<aside class="avis-baron apparait" aria-label="Avis de Monsieur le Baron">
     <img src="${esc(baron.image)}" alt="" width="68" height="68" loading="lazy">
     <div>
       <p class="surtitre">L'avis de Monsieur le Baron</p>
-      <blockquote><p>${esc(avis.texte)}</p></blockquote>
+      <blockquote><p>${esc(texte)}</p></blockquote>
     </div>
   </aside>`;
 };

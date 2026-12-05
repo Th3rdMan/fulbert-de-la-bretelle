@@ -2,6 +2,7 @@ import { monterPage, site, esc, avisBaron, numero, romain } from "../app.js";
 import { filet, socle, ceinture, chausses, icones } from "../ornements.js";
 import ceintures from "../../../data/ceintures.js";
 import prises from "../../../data/prises.js";
+import { piecesExposees, prisesRefusees, enLettres } from "../decompte.js";
 
 const m = site.musee;
 
@@ -20,10 +21,7 @@ const refusees = prises
   .map((p, rang) => ({ p, rang }))
   .sort((a, b) => (a.p.tri || "").localeCompare(b.p.tri || "") || a.rang - b.rang)
   .map(({ p }, i) => ({ ...p, numero: `${p.numero} ${romain(i + 1)}` }));
-const total = pieces.length;
-
-const NOMBRES = ["Zéro", "Une", "Deux", "Trois", "Quatre", "Cinq", "Six", "Sept", "Huit", "Neuf", "Dix", "Onze", "Douze"];
-const enLettres = (n) => NOMBRES[n] || String(n);
+const total = piecesExposees;
 // Le motif commence toujours par une majuscule après « Motif du refus : ».
 const majuscule = (t) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : "");
 
@@ -93,7 +91,7 @@ export const rendre = () => `
     <p class="chapeau">${esc(total === 0 ? m.chapeauVide : m.chapeau.replace("{n}", total))}</p>
     <dl class="musee-registre">
       <div><dt>Pièces exposées</dt><dd>${total}</dd></div>
-      <div><dt>Prises non homologuées</dt><dd>${refusees.length}</dd></div>
+      <div><dt>Prises non homologuées</dt><dd>${prisesRefusees}</dd></div>
       <div><dt>Entrée</dt><dd>Libre</dd></div>
     </dl>
   </header>
@@ -114,7 +112,7 @@ export const rendre = () => `
     <div class="salle-titre">
       <p class="surtitre">${esc(m.salleAnnexe.surtitre)}</p>
       <h2 id="titre-annexe">${esc(m.salleAnnexe.titre)}</h2>
-      <p>${esc(m.salleAnnexe.chapeau.replace("{N}", enLettres(refusees.length)))}</p>
+      <p>${esc((prisesRefusees === 1 ? m.salleAnnexe.chapeauSingulier : m.salleAnnexe.chapeau).replace("{N}", enLettres(prisesRefusees, { feminin: true, majuscule: true })))}</p>
     </div>
     <ul class="vitrines vitrines-annexe">${refusees.map(vitrineRefusee).join("")}</ul>
     <p class="salle-mention">${esc(m.salleAnnexe.mention)}</p>
@@ -130,7 +128,7 @@ export const rendre = () => `
 
   <p class="musee-avertissement">${esc(m.avertissement)}</p>
 
-  ${avisBaron("musee")}
+  ${avisBaron("musee", { N: enLettres(prisesRefusees, { feminin: true, majuscule: true }) })}
 </div>`;
 
 export const page = { cle: "musee", titre: m.titre };

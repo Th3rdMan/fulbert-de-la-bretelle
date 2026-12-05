@@ -26,8 +26,9 @@ On dit en ville que c'est lui qui décide. C'est faux. Je décide, puis il me mo
       texte: "Je les ai toutes entendues depuis son épaule, à deux pouces de sa bouche. Je n'ai rien demandé.",
     },
     musee: {
-      section: "Le Musée de la Ceinture",
-      texte: "Trois fois il a fait tomber des chausses, et pas une ne compte. Moi, je mords, et ça compte toujours.",
+      section: "Le Conservatoire de la Ceinture",
+      // {N} : nombre de prises non homologuées, calculé (« Cinq »).
+      texte: "{N} fois il a fait tomber des chausses, et pas une ne compte. Moi, je mords, et ça compte toujours.",
     },
     ordre: {
       section: "L'Ordre de la Ceinture",

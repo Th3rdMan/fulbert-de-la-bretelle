@@ -2,10 +2,10 @@ import { monterPage, site, esc, avisBaron, avecLettrine } from "../app.js";
 import { filet, fleuron } from "../ornements.js";
 import membres from "../../../data/membres-ordre.js";
 import rangs, { horsRangs } from "../../../data/rangs.js";
-import ceintures from "../../../data/ceintures.js";
+import { piecesExposees } from "../decompte.js";
 
 const o = site.ordre;
-const total = ceintures.length;
+const total = piecesExposees;
 
 const nomRang = (m) => {
   const r = rangs.find((x) => x.numero === m.rang);

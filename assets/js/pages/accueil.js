@@ -2,16 +2,26 @@ import { monterPage, site, esc, avisBaron, paragraphes, PAGES } from "../app.js"
 import { filet, fleuron } from "../ornements.js";
 import chroniques from "../../../data/chroniques.js";
 import chansons from "../../../data/chansons.js";
-import ceintures from "../../../data/ceintures.js";
 import titres from "../../../data/titres.js";
 import distinctions from "../../../data/distinctions.js";
+import { piecesExposees, prisesTotal, prisesHomologuees, enLettres } from "../decompte.js";
 
 const resume = (texte, max = 150) => {
   const premier = texte.trim().split(/\n\s*\n/)[0];
   return premier.length > max ? premier.slice(0, premier.lastIndexOf(" ", max)) + "…" : premier;
 };
 
-const total = ceintures.length;
+const total = piecesExposees;
+
+// {deculottages} dans un titre (data/titres.js) : décompte calculé depuis
+// data/prises.js, accordé en toutes lettres.
+const deculottages = () => {
+  const n = prisesTotal, h = prisesHomologuees;
+  const tete = n === 0 ? "Aucun déculottage" : `${enLettres(n, { majuscule: true })} déculottage${n > 1 ? "s" : ""}`;
+  const homol = h === 0 ? "aucun homologué" : `${enLettres(h)} homologué${h > 1 ? "s" : ""}`;
+  return `${tete}, ${homol}`;
+};
+const gabarit = (t) => (t ? t.replace("{deculottages}", deculottages()) : t);
 const nouvelles = chroniques.slice(-3).reverse();
 const derniere = chansons[chansons.length - 1];
 
@@ -40,9 +50,9 @@ export const rendre = () => `
     <p class="compteur-note">${
       total === 0
         ? "Chiffre arrêté ce jour, vérifié par Monsieur le Baron."
-        : "Chaque pièce est exposée au Musée de la Ceinture."
+        : "Chaque pièce est exposée au Conservatoire de la Ceinture."
     }</p>
-    <p><a class="lien-fleche" href="musee.html">Visiter le Musée</a></p>
+    <p><a class="lien-fleche" href="musee.html">Visiter le Conservatoire</a></p>
   </section>
 
   <section class="titres section apparait" aria-labelledby="titre-titres">
@@ -71,7 +81,7 @@ export const rendre = () => `
         ${r.entrees
           .map(
             (t) => `<li class="${t.actuel ? "" : "revolu"}">
-            <strong>${esc(t.titre)}</strong>
+            <strong>${esc(gabarit(t.titre))}</strong>
             ${t.precision ? `<span>${esc(t.precision)}</span>` : ""}
             ${
               t.motif || t.commentaire
