@@ -28,7 +28,8 @@ Le Conservatoire de la Ceinture compte trois espaces : l'Entrée
 (`musee.html`), la Salle des Trophées (`salle-des-trophees.html`) et la
 Galerie Royale (`galerie-royale.html`). Le compteur de ceintures (accueil,
 Ordre), les vitrines et les décomptes de pièces se calculent à partir de
-`data/ceintures.js` et `data/prises.js`.
+`data/ceintures.js` et `data/prises.js` ; le nombre d'œuvres de la Galerie
+Royale, à partir de `data/galerie-royale.js`.
 
 Les textes vont entre guillemets droits `"…"` ou, s'ils font plusieurs
 paragraphes, entre accents graves `` `…` `` avec une ligne vide entre deux

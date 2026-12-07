@@ -5,6 +5,8 @@ import { filet, fleuron, ceinture, socle } from "../ornements.js";
 import { piecesExposees, prisesRefusees } from "../decompte.js";
 import { plan, ESPACES } from "../conservatoire.js";
 import galerieRoyale from "../../../data/galerie-royale.js";
+import ceintures from "../../../data/ceintures.js";
+import prises from "../../../data/prises.js";
 
 const m = site.musee;
 const e = m.entree;
@@ -89,4 +91,12 @@ export const rendre = () => `
 
 export const page = { cle: "musee", titre: m.titre };
 
-if (typeof document !== "undefined") monterPage({ ...page, contenu: rendre() });
+// Anciens liens musee.html#<pièce> (avant le déménagement de la collection) :
+// on renvoie le visiteur à la pièce, dans la Salle des Trophées.
+const ANCIENNES_ANCRES = new Set([...ceintures, ...prises].map((p) => p.id));
+
+if (typeof document !== "undefined") {
+  const ancre = decodeURIComponent(location.hash.slice(1));
+  if (ANCIENNES_ANCRES.has(ancre)) location.replace(`salle-des-trophees.html#${encodeURIComponent(ancre)}`);
+  else monterPage({ ...page, contenu: rendre() });
+}
