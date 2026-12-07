@@ -16,18 +16,11 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
   sommaire: {
     chroniques: "Ma carrière, de l'auberge du Rhum à ranger jusqu'à aujourd'hui.",
     repertoire: "Mes chansons, leurs raisons d'être, leurs paroles.",
-    musee: "La collection de l'Ordre. Visite libre.",
+    musee: "La collection de l'Ordre et la Galerie Royale. Visite libre.",
     ordre: "La charte, le code, et une place pour vous.",
-    registre: "Les morsures de Monsieur le Baron, dûment consignées.",
-    galerie: "Mon portrait, mes armes, ma demeure, mes œuvres.",
+    galerie: "Mon portrait, mes armes, ma demeure, mes biens.",
   },
 
-  // En-tête du Registre des Morsures.
-  registre: {
-    surtitre: "Greffe du Castel Bretelle",
-    titre: "Le Registre des Morsures",
-    chapeau: "Où sont consignées, par ordre d'arrivée, les morsures infligées par Monsieur le Baron, avec leur motif et leur verdict. Le registre fait foi.",
-  },
   adresse: {
     demeure: "Castel Bretelle",
     precision: "juste à côté de la fontaine",
@@ -47,10 +40,11 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
     accueil: { description: "Le site de Fulbert de la Bretelle, noble ruthvène, escrimeur et barde. Le ridicule se mérite." },
     chroniques: { description: "Ma carrière, de l'auberge du Rhum à ranger aux cent étages de la Grande Termitière." },
     repertoire: { description: "Mes chansons : pour qui, pourquoi, les paroles et de quoi les écouter." },
-    musee: { description: "Le Conservatoire de la Ceinture. La collection commence bientôt." },
+    musee: { description: "Le Conservatoire de la Ceinture. Entrée libre, coupole peinte, deux salles. La collection commence bientôt." },
+    trophees: { description: "La Salle des Trophées du Conservatoire de la Ceinture : ceintures confisquées, vitrines réservées et prises refusées." },
+    "galerie-royale": { description: "La Galerie Royale du Conservatoire de la Ceinture : l'Histoire de Ruthvénie vue par Fulbert de la Bretelle, sans la moindre impartialité.", image: "https://i.ibb.co/kgHwCpR6/Statue-de-Wenceslas-et-plaque-de-bronze.png" },
     ordre: { description: "L'Ordre de la Ceinture : charte, blason, code et appel à candidatures.", image: "https://i.ibb.co/XZZqKWYY/blason-culotte-512.png" },
-    registre: { description: "Le Registre des Morsures de Monsieur le Baron : victimes, motifs, verdicts." },
-    galerie: { description: "Mon portrait, mes armes, ma demeure, et mes œuvres." },
+    galerie: { description: "Le Cabinet de Fulbert de la Bretelle : mon portrait, mes armes, ma demeure et mes biens." },
   },
 
   images: {
@@ -97,7 +91,64 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
 
     surtitre: "Ruthvénie",
     titre: "Le Conservatoire de la Ceinture",
-    // Chapeau d'accueil. {n} est remplacé par le nombre de pièces exposées.
+
+    // L'Entrée (musee.html) : vestibule, coupole, informations pratiques et
+    // portes des deux salles. Le Conservatoire compte trois espaces, dans
+    // l'ordre du plan : entree, trophees, galerieRoyale.
+    entree: {
+      nom: "L'Entrée",
+      chapeau: "Le visiteur pénètre dans le vestibule du Conservatoire de la Ceinture. Qu'il lève d'abord les yeux, puis qu'il choisisse sa porte.",
+      coupole: {
+        surtitre: "Levez les yeux",
+        image: "https://i.ibb.co/6cDjRdkL/Le-Retour-du-Roy-en-Fresque.png",
+        alt: "Fresque de la coupole : le Roy entouré de sa cour.",
+        titre: "Le Retour du Roy.",
+        cartel: "Fresque de la coupole, de la main de Fulbert de la Bretelle. Un tableau reprenant cette même scène a été acquis par la Fondation pour les Arts et le Rayonnement Culturel pour trois mille couronnes. Celui-ci ne se vend pas : il est au plafond.",
+      },
+      portes: {
+        titre: "Les salles",
+        // Ligne sous le nom de chaque porte. {exposees}, {refusees} et
+        // {oeuvres} sont calculés (data/ceintures.js, data/prises.js,
+        // data/galerie-royale.js).
+        trophees: "Ceintures des puissants et salle annexe. Pièces exposées : {exposees}. Prises refusées : {refusees}.",
+        galerieRoyale: "L'Histoire du Royaume, telle que l'artiste l'a vue. Œuvres exposées : {oeuvres}.",
+        entrer: "Entrer",
+      },
+      infos: {
+        titre: "Informations pratiques",
+        lignes: [
+          { libelle: "Entrée", texte: "Libre. Le Conservatoire ne fait pas payer ce qu'il n'a pas encore." },
+          { libelle: "Horaires", texte: "Tous les jours, de l'ouverture du Conservateur à sa fermeture. Fermé les jours de procès." },
+          { libelle: "Adresse", texte: "Ruthvénie. L'adresse exacte est communiquée aux visiteurs qui insistent." },
+          { libelle: "Vestiaire", texte: "Les ceintures des visiteurs y sont gardées. Le Conservatoire ne s'engage pas à les rendre." },
+        ],
+      },
+      reglement: {
+        titre: "Règlement intérieur",
+        articles: [
+          "Il est interdit de toucher les vitrines.",
+          "Il est interdit de chanter dans les salles. Le Conservateur bénéficie d'une dérogation permanente.",
+          "Le visiteur qui porte un titre ou une charge pénètre dans l'établissement à ses risques et périls.",
+          "Il est interdit de nourrir le Gardien des Vitrines.",
+          "Les réclamations sont reçues par le Conservateur, qui les expose.",
+        ],
+      },
+      gardien: {
+        titre: "Gardien des Vitrines",
+        nom: "Monsieur le Baron",
+        texte: "Monsieur le Baron surveille les lieux depuis le socle de la coupole. Il ne renseigne pas les visiteurs. Il les regarde.",
+      },
+    },
+
+    // Plan du Conservatoire, présent dans chaque espace.
+    plan: {
+      titre: "Plan du Conservatoire",
+      ici: "Vous êtes ici",
+    },
+    retour: "Revenir au vestibule",
+
+    // La Salle des Trophées (salle-des-trophees.html) : la collection de
+    // l'Ordre. Chapeau d'accueil. {n} est remplacé par le nombre de pièces exposées.
     chapeauVide: "Le Conservatoire de la Ceinture conserve et présente les ceintures confisquées par l'Ordre de la Ceinture au terme d'un assaut loyal. Chaque vitrine attend sa pièce. La collection commence bientôt.",
     chapeau: "Le Conservatoire de la Ceinture conserve et présente les ceintures confisquées par l'Ordre de la Ceinture au terme d'un assaut loyal. Pièces exposées à ce jour : {n}.",
 
@@ -123,6 +174,25 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
     },
 
     avertissement: "Les pièces sont présentées dans l'ordre de leur acquisition. Il est interdit de toucher les vitrines. Monsieur le Baron assure la surveillance des salles.",
+
+    trophees: {
+      nom: "La Salle des Trophées",
+    },
+
+    // La Galerie Royale (galerie-royale.html). Les œuvres sont dans
+    // data/galerie-royale.js.
+    galerieRoyale: {
+      nom: "La Galerie Royale",
+      chapeau: "Où sont rassemblées les représentations de l'Histoire de Ruthvénie, de la main de Fulbert de la Bretelle.",
+      avertissement: {
+        titre: "Avertissement du Conservatoire",
+        texte: "Les œuvres exposées dans cette salle rendent compte de l'Histoire du Royaume telle que l'artiste l'a vue. Aucune impartialité n'y a jamais été recherchée.",
+      },
+      // Emplacements vides présentés après les œuvres exposées.
+      emplacementsLibres: 2,
+      emplacementVide: "Emplacement réservé",
+      emplacementNote: "Pour le prochain règne.",
+    },
   },
 
   ordre: {
