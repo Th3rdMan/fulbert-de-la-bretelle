@@ -24,10 +24,10 @@
 export default [
   {
     categorie: "charges",
-    titre: "Ministre de l'Information du Royaume de Ruthvénie (trois fois nommé, trois fois démis)",
+    titre: "Ministre de l'Information du Royaume de Ruthvénie",
     image: "assets/img/charge-ministre-information.png",
     precision: "Commanderie de la Musique et des Esgourdes",
-    actuel: false,
+    actuel: true,
   },
   {
     categorie: "charges",

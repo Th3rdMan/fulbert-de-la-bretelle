@@ -1,4 +1,7 @@
-// Galerie d'illustrations. Une entrée par image, dans l'ordre d'affichage.
+// Le Cabinet (page galerie.html) : portrait, armes, demeure et biens de
+// Fulbert. Une entrée par image, dans l'ordre d'affichage. Les œuvres de sa
+// main n'y vont pas : elles sont au Conservatoire (data/galerie-royale.js,
+// et la fresque de la coupole dans data/site.js, musee.entree.coupole).
 // alt : description de l'image pour les lecteurs d'écran (obligatoire).
 // categorie : facultatif. Les images sans catégorie s'affichent en premier ;
 // chaque catégorie forme ensuite une section titrée, dans l'ordre où elle
@@ -53,13 +56,5 @@ export default [
     titre: "La Médaille des Bonnes Manières",
     legende: "Décernée par Korail, Arbitre des Élégances, pour la qualité de mes prises de parole. Je n'ai pas changé de ton entre-temps.",
     alt: "Médaille de bronze doré frappée d'une poignée de mains sous une fleur de lys, dans une couronne de laurier, suspendue à un ruban vert et rouge sur un velours cramoisi.",
-  },
-  {
-    id: "fresque",
-    src: "https://i.ibb.co/6cDjRdkL/Le-Retour-du-Roy-en-Fresque.png",
-    titre: "Le Retour du Roy",
-    categorie: "Mes œuvres",
-    legende: "Fresque commémorative, de ma main. Acquise par la Fondation pour les Arts et le Rayonnement Culturel, où elle est désormais exposée — accompagnée du chant écrit pour le même retour, que le visiteur entend en s'en approchant.",
-    alt: "Fresque représentant le Roy entouré de sa cour.",
   },
 ];

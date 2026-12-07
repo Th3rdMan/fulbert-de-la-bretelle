@@ -55,8 +55,9 @@ const FICHIERS = {
   chroniques: "chroniques.html",
   repertoire: "repertoire.html",
   musee: "musee.html",
+  trophees: "salle-des-trophees.html",
+  "galerie-royale": "galerie-royale.html",
   ordre: "ordre.html",
-  registre: "registre.html",
   galerie: "galerie.html",
   introuvable: "404.html",
 };
@@ -101,7 +102,7 @@ function document({ module, fichier, page, contenu }) {
 <script type="module" src="${versionne(`assets/js/pages/${module}.js`)}"></script>
 </head>
 <body>
-${entete(page.cle)}
+${entete(page.rubrique || page.cle)}
 <main id="contenu" tabindex="-1">
 ${contenu}
 </main>
@@ -112,8 +113,10 @@ ${pied()}
 }
 
 // Anciennes adresses : une page de redirection pour ne pas casser les liens.
+// baron.html menait au Registre des Morsures, supprimé : le Baron est
+// désormais Gardien des Vitrines, à l'Entrée du Conservatoire.
 const REDIRECTIONS = {
-  "baron.html": "registre.html",
+  "baron.html": "musee.html",
 };
 
 for (const [ancienne, nouvelle] of Object.entries(REDIRECTIONS)) {

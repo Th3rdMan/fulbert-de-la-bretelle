@@ -34,8 +34,8 @@ export const rendre = () => `
 <div class="conteneur">
   <header class="entete-page">
     <p class="surtitre">Livre troisième</p>
-    <h1>Galerie</h1>
-    <p class="chapeau">Mon portrait, mes armes, ma demeure. Et, plus loin, quelques œuvres de ma main.</p>
+    <h1>Le Cabinet</h1>
+    <p class="chapeau">Mon portrait, mes armes, ma demeure et mes biens.</p>
     ${filet()}
   </header>
 
@@ -61,7 +61,7 @@ export const rendre = () => `
   ${avisBaron("galerie")}
 </div>`;
 
-export const page = { cle: "galerie", titre: "Galerie" };
+export const page = { cle: "galerie", titre: "Le Cabinet" };
 
 export function apres() {
 

@@ -11,8 +11,7 @@ export const PAGES = [
   { cle: "repertoire", href: "repertoire.html", titre: "Le Répertoire" },
   { cle: "musee", href: "musee.html", titre: "Le Conservatoire" },
   { cle: "ordre", href: "ordre.html", titre: "L'Ordre" },
-  { cle: "registre", href: "registre.html", titre: "Le Registre" },
-  { cle: "galerie", href: "galerie.html", titre: "Galerie" },
+  { cle: "galerie", href: "galerie.html", titre: "Le Cabinet" },
 ];
 
 // --- Utilitaires ------------------------------------------------------------
@@ -157,12 +156,14 @@ export const titreDocument = (titre) => (titre ? `${titre} · ${site.nom}` : `${
 // les navigateurs sans JavaScript. Dans le navigateur, on rend à nouveau tout
 // depuis data/ : une modification des données s'affiche même si le prérendu
 // n'a pas encore été régénéré.
-export function monterPage({ cle, titre, contenu }) {
+// rubrique : entrée du menu à marquer, quand la page n'en a pas une à elle
+// (les salles du Conservatoire marquent « Le Conservatoire »).
+export function monterPage({ cle, rubrique, titre, contenu }) {
   document.documentElement.classList.add("js");
   document.title = titreDocument(titre);
 
   document.querySelectorAll(".lien-evitement, .site-entete, .site-pied").forEach((el) => el.remove());
-  document.body.insertAdjacentHTML("afterbegin", entete(cle));
+  document.body.insertAdjacentHTML("afterbegin", entete(rubrique || cle));
   const main = document.getElementById("contenu");
   main.innerHTML = contenu;
   main.insertAdjacentHTML("afterend", pied());

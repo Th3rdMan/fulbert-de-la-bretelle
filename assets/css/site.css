@@ -686,18 +686,7 @@ main { display: block; padding-block: clamp(2rem, 5vw, 4.5rem) clamp(3rem, 7vw, 
 .appel h2 { margin-bottom: .5rem; }
 .appel ul { text-align: left; max-width: 30rem; margin: 1rem auto 1.5rem; }
 
-/* --- Le Baron ------------------------------------------------------------ */
-
-.baron-heros { text-align: center; max-width: 40rem; margin: 0 auto; }
-.baron-heros img {
-  width: 9.5rem; height: 9.5rem; border-radius: 50%; margin: 0 auto 1.5rem;
-  border: 3px solid var(--or); background: var(--surface); object-fit: cover;
-}
-.baron-heros .presentation { text-align: left; }
-.baron-heros .chapeau { margin-inline: auto; }
-
-
-/* --- Galerie ------------------------------------------------------------- */
+/* --- Le Cabinet (galerie.html) ------------------------------------------------------------- */
 
 .galerie {
   list-style: none; margin: 0; padding: 0;
@@ -801,25 +790,6 @@ html:not(.js) .bouton-theme, html:not(.js) .bouton-menu { display: none; }
   color: var(--ink-soft); border: 1px solid var(--rule); padding: .12rem .45rem; border-radius: 2px;
 }
 
-/* --- Registre des Morsures ---------------------------------------------- */
-
-.actes { list-style: none; margin: 0 auto; padding: 0; max-width: 44rem; display: grid; gap: 1.75rem; }
-.acte {
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  outline: 1px solid var(--rule); outline-offset: 4px;
-  padding: 1.4rem clamp(1.1rem, 4vw, 2rem) 1.5rem;
-}
-.acte-entete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; border-bottom: 1px solid var(--rule); padding-bottom: .6rem; margin-bottom: .9rem; }
-.acte-entete .surtitre { margin: 0; }
-.acte-date { margin: 0; font-size: .88rem; font-style: italic; color: var(--ink-soft); }
-.acte-corps { margin: 0; display: grid; gap: .55rem; }
-.acte-corps div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1rem; align-items: baseline; }
-.acte-corps dt { font-family: var(--f-titre); font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); }
-.acte-corps dd { margin: 0; }
-.acte-victime { font-family: var(--f-titre); letter-spacing: .03em; }
-@media (max-width: 30rem) { .acte-corps div { grid-template-columns: 1fr; gap: 0; } }
-
 /* Petits écrans : le nom passe sur deux lignes plutôt que de déborder. */
 @media (max-width: 30rem) {
   .site-entete .conteneur { gap: .6rem; }
@@ -892,3 +862,194 @@ html:not(.js) .bouton-theme, html:not(.js) .bouton-menu { display: none; }
   .cartel-refus .cartel-identite { padding-right: 0; }
   .cartel-motif { border-left: 0; border-top: 1px solid var(--rule); padding: .6rem 0 0; margin-top: .6rem; }
 }
+
+/* --- Conservatoire : nom gravé, retour, plan ---------------------------- */
+
+/* Nom gravé dans la pierre : capitales espacées, creusées d'une ombre. */
+.nom-grave {
+  font-family: var(--f-titre); font-weight: 700; text-transform: uppercase; letter-spacing: .14em;
+  color: var(--ink);
+  text-shadow: 0 1px 0 color-mix(in srgb, var(--surface) 85%, transparent), 0 -1px 0 rgb(0 0 0 / .18);
+}
+h1.nom-grave {
+  font-size: clamp(1.6rem, 1.1rem + 2.4vw, 2.9rem);
+  display: inline-block; padding: .45em 1em .4em;
+  border-top: 1px solid var(--or); border-bottom: 1px solid var(--or);
+  outline: 1px solid var(--rule); outline-offset: 5px;
+  background: color-mix(in srgb, var(--bg-deep) 70%, transparent);
+}
+
+.salle-chemin {
+  display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between;
+  gap: 1.25rem 2rem; margin-bottom: clamp(2rem, 5vw, 3rem);
+}
+.retour-vestibule { margin: 0; }
+.retour-vestibule a {
+  font-family: var(--f-titre); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase;
+  text-decoration: none; display: inline-flex; align-items: center; gap: .5rem;
+}
+.retour-vestibule a::before { content: "←"; transition: transform .2s; }
+.retour-vestibule a:hover::before { transform: translateX(-4px); }
+.conteneur > .retour-vestibule { text-align: center; margin-top: clamp(2rem, 5vw, 3rem); }
+
+.plan-conservatoire { width: 15rem; max-width: 100%; }
+.plan-titre {
+  margin: 0 0 .45rem; font-family: var(--f-titre); font-size: .62rem; letter-spacing: .2em;
+  text-transform: uppercase; color: var(--ink-soft); text-align: center;
+}
+.plan-cases {
+  list-style: none; margin: 0; padding: 3px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 3px;
+  border: 2px solid var(--ink-soft); background: var(--ink-soft);
+}
+.plan-case { background: var(--surface); min-height: 3.4rem; display: flex; }
+.plan-bas { grid-column: 1 / -1; min-height: 2.6rem; }
+.plan-case a, .plan-ici {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: .35rem .4rem; text-align: center; text-decoration: none; color: var(--ink);
+}
+.plan-case a:hover { background: color-mix(in srgb, var(--or-clair) 22%, var(--surface)); }
+.plan-nom { font-family: var(--f-titre); font-size: .64rem; letter-spacing: .06em; line-height: 1.25; }
+.plan-ici { background: var(--sinople-fond); color: var(--sur-fonce); }
+.plan-ici .plan-nom { font-weight: 700; }
+.plan-marque { font-size: .68rem; font-style: italic; opacity: .9; margin-top: .1rem; }
+.plan-marque::before { content: "◆ "; font-style: normal; color: var(--or-clair); }
+@media (max-width: 34rem) {
+  .salle-chemin { flex-direction: column; align-items: center; }
+  .plan-conservatoire { width: 100%; max-width: 20rem; }
+}
+
+/* --- Conservatoire : l'Entrée ------------------------------------------- */
+
+.coupole { margin: clamp(2.5rem, 6vw, 4rem) auto 0; max-width: 60rem; text-align: center; }
+.coupole-voute {
+  position: relative; overflow: hidden;
+  border-radius: 50% 50% var(--rayon) var(--rayon) / 26% 26% var(--rayon) var(--rayon);
+  border: 3px solid var(--or);
+  box-shadow: 0 0 0 6px var(--bg), 0 0 0 7px var(--or), var(--ombre);
+  background: var(--bg-deep);
+}
+.coupole-voute img { width: 100%; height: auto; display: block; }
+/* ombre de la voûte : plus sombre sur les bords, comme une coupole éclairée d'en bas */
+.coupole-voute::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 75% 70% at 50% 62%, transparent 55%, rgb(10 6 2 / .45) 100%);
+  box-shadow: inset 0 0 40px rgb(0 0 0 / .35);
+}
+.cartel-coupole { width: auto; max-width: 36rem; margin: 1.6rem auto 0; padding: .9rem 1.2rem 1rem; }
+.cartel-coupole .cartel-detail { font-size: .9rem; }
+
+.portes-section .titre-section { justify-content: center; }
+.portes {
+  list-style: none; margin: 0 auto; padding: 0; max-width: 46rem;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 5vw, 3.5rem);
+}
+.porte a { display: flex; flex-direction: column; align-items: center; text-decoration: none; color: var(--ink); height: 100%; }
+.porte-fronton {
+  font-size: clamp(.72rem, .62rem + .4vw, .9rem); text-align: center;
+  padding: .55rem .9rem .5rem; margin-bottom: .7rem; width: 100%;
+  border-top: 2px solid var(--or); border-bottom: 2px solid var(--or);
+  background: var(--bg-deep);
+}
+.porte-baie {
+  position: relative; width: 82%; aspect-ratio: 3 / 4;
+  border-radius: 50% 50% 0 0 / 32% 32% 0 0;
+  border: 3px solid var(--or); border-bottom-width: 0;
+  box-shadow: 0 0 0 5px var(--bg), 0 0 0 6px var(--rule), inset 0 0 30px rgb(0 0 0 / .5);
+  background:
+    radial-gradient(ellipse 70% 45% at 50% 100%, rgb(255 214 150 / .38), transparent 75%),
+    linear-gradient(180deg, #0b0a14, #1d1712 70%, #2b2014);
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+  padding-bottom: 12%; overflow: hidden;
+  transition: box-shadow .3s ease, transform .3s ease;
+}
+/* seuil de la porte */
+.porte-baie::after {
+  content: ""; position: absolute; left: -3px; right: -3px; bottom: 0; height: 6px;
+  background: linear-gradient(180deg, var(--or), color-mix(in srgb, var(--or) 45%, #000));
+}
+.porte-motif { width: 46%; color: var(--or-clair); opacity: .75; margin-bottom: 1rem; transition: opacity .3s; }
+.porte-motif svg { width: 100%; height: auto; display: block; }
+.porte-socle { display: block; height: 1.4rem; }
+.porte-socle svg { height: 100%; }
+.porte-entrer {
+  font-family: var(--f-titre); font-size: .7rem; letter-spacing: .26em; text-transform: uppercase;
+  color: var(--or-clair); border: 1px solid color-mix(in srgb, var(--or-clair) 60%, transparent); padding: .3rem .8rem;
+}
+.porte a:hover .porte-baie, .porte a:focus-visible .porte-baie {
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 5px var(--bg), 0 0 0 6px var(--or), inset 0 0 30px rgb(0 0 0 / .4), 0 14px 30px -12px rgb(0 0 0 / .5);
+}
+.porte a:hover .porte-motif { opacity: 1; }
+.porte a:focus-visible { outline: none; }
+.porte a:focus-visible .porte-fronton { outline: 2px solid var(--focus); outline-offset: 3px; }
+.porte-legende { margin-top: 1rem; text-align: center; font-style: italic; color: var(--ink-soft); font-size: .95rem; max-width: 18rem; }
+@media (max-width: 34rem) {
+  .portes { grid-template-columns: 1fr; max-width: 20rem; }
+  .porte-baie { aspect-ratio: 4 / 4.2; width: 70%; }
+}
+@media (prefers-reduced-motion: reduce) { .porte-baie, .porte a:hover .porte-baie { transition: none; transform: none; } }
+
+.vestibule { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: clamp(2rem, 5vw, 4rem); }
+.vestibule-titre {
+  font-size: .82rem; letter-spacing: .22em; text-transform: uppercase; color: var(--or-texte);
+  padding-bottom: .5rem; border-bottom: 1px solid var(--or); margin-bottom: .4rem;
+}
+.infos-pratiques { margin: 0; }
+.infos-pratiques div { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--rule); }
+.infos-pratiques dt { font-family: var(--f-titre); font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); padding-top: .2rem; }
+.infos-pratiques dd { margin: 0; }
+.reglement { margin: 0; padding: 0; list-style: none; counter-reset: article; }
+.reglement li { counter-increment: article; padding: .7rem 0 .7rem 2.6rem; border-bottom: 1px solid var(--rule); position: relative; }
+.reglement li::before {
+  content: "Art. " counter(article, upper-roman); position: absolute; left: 0; top: .9rem;
+  font-family: var(--f-titre); font-size: .62rem; letter-spacing: .08em; color: var(--or-texte);
+}
+@media (max-width: 26rem) { .infos-pratiques div { grid-template-columns: 1fr; gap: .1rem; } }
+
+.vestibule-pied { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem; }
+.gardien {
+  flex: 1 1 22rem; display: flex; gap: 1.25rem; align-items: center;
+  background: var(--surface); border: 1px solid var(--rule); padding: 1.1rem 1.3rem;
+}
+.gardien img { width: 6rem; height: 6rem; border-radius: 50%; border: 3px solid var(--or); object-fit: cover; flex: none; }
+.gardien .surtitre { margin-bottom: .2rem; }
+.gardien-nom { font-family: var(--f-titre); font-size: 1.1rem; margin: 0 0 .35rem; }
+.gardien p:last-child { margin: 0; color: var(--ink-soft); font-style: italic; }
+@media (max-width: 34rem) { .vestibule-pied { justify-content: center; } .gardien { flex-direction: column; text-align: center; } }
+
+/* --- Conservatoire : la Galerie Royale ---------------------------------- */
+
+.avertissement-conservatoire {
+  max-width: 40rem; margin: clamp(2rem, 5vw, 3rem) auto 0; text-align: center;
+  border: 1px solid var(--gueules); outline: 1px solid var(--gueules); outline-offset: 3px;
+  padding: 1rem 1.4rem 1.1rem; background: var(--surface);
+}
+.avertissement-conservatoire .surtitre { color: var(--gueules); margin-bottom: .4rem; }
+.avertissement-conservatoire p:last-child { margin: 0; font-style: italic; }
+
+.salle-royale { display: grid; gap: clamp(2.5rem, 6vw, 4rem); }
+.oeuvre { display: flex; flex-direction: column; align-items: center; }
+.oeuvre-visuel {
+  display: block; padding: .6rem; border: 0; margin: 0; cursor: zoom-in; max-width: 52rem; width: 100%;
+  background: linear-gradient(160deg, var(--or-clair), var(--or) 45%, color-mix(in srgb, var(--or) 60%, #000) 100%);
+  box-shadow: var(--ombre);
+}
+.oeuvre-visuel img { width: 100%; height: auto; display: block; }
+.oeuvre-visuel:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+.cartel-oeuvre { width: 100%; max-width: 36rem; margin-top: 1.6rem; padding: 1.1rem clamp(1rem, 4vw, 1.6rem) 1.2rem; }
+.cartel-oeuvre .cartel-titre { font-size: 1.15rem; font-weight: 600; margin: .35rem 0 .2rem; }
+.cartel-legende { text-align: left; margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--rule); font-size: .95rem; line-height: 1.6; }
+.cartel-legende p:last-child { margin-bottom: 0; }
+
+.oeuvres-libres {
+  list-style: none; margin: 0 auto; padding: 0; width: 100%; max-width: 40rem;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1.5rem;
+}
+.oeuvre-libre {
+  text-align: center; padding: 1.4rem 1rem 1.2rem;
+  border: 1px dashed var(--or-terne); background: color-mix(in srgb, var(--surface) 50%, transparent);
+}
+.oeuvre-libre-socle { width: 60%; height: 1.6rem; margin: .6rem auto 1rem; color: var(--or-terne); }
+.oeuvre-libre-socle svg { width: 100%; height: 100%; display: block; }
+.oeuvre-libre p { margin: 0; }

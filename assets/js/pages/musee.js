@@ -1,161 +1,102 @@
-import { monterPage, site, esc, avisBaron, numero, romain } from "../app.js";
-import { filet, socle, ceinture, chausses, icones } from "../ornements.js";
+// L'Entrée du Conservatoire de la Ceinture (musee.html) : vestibule,
+// coupole peinte, portes des deux salles, informations pratiques et plan.
+import { monterPage, site, baron, esc } from "../app.js";
+import { filet, fleuron, ceinture, socle } from "../ornements.js";
+import { piecesExposees, prisesRefusees } from "../decompte.js";
+import { plan, ESPACES } from "../conservatoire.js";
+import galerieRoyale from "../../../data/galerie-royale.js";
 import ceintures from "../../../data/ceintures.js";
 import prises from "../../../data/prises.js";
-import { piecesExposees, prisesRefusees, enLettres } from "../decompte.js";
 
 const m = site.musee;
+const e = m.entree;
 
-// Les prises homologuées rejoignent la collection, après les ceintures.
-const pieces = [
-  ...ceintures,
-  ...prises
-    .filter((p) => p.homologuee)
-    .map((p) => ({ id: p.id, porteur: p.nom, titre: p.numero, lieu: p.lieu, date: p.date, image: p.image })),
-];
-// Salle annexe : de la plus ancienne à la plus récente d'après « tri »
-// (AAAA-MM-JJ ; à date égale, l'ordre du fichier est conservé). Le chiffre
-// romain du cartel se déduit du rang dans cet ordre.
-const refusees = prises
-  .filter((p) => !p.homologuee)
-  .map((p, rang) => ({ p, rang }))
-  .sort((a, b) => (a.p.tri || "").localeCompare(b.p.tri || "") || a.rang - b.rang)
-  .map(({ p }, i) => ({ ...p, numero: `${p.numero} ${romain(i + 1)}` }));
-const total = piecesExposees;
-// Le motif commence toujours par une majuscule après « Motif du refus : ».
-const majuscule = (t) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : "");
+const valeurs = { exposees: piecesExposees, refusees: prisesRefusees, oeuvres: galerieRoyale.length };
+const remplir = (t) => t.replace(/\{(\w+)\}/g, (tout, k) => (k in valeurs ? valeurs[k] : tout));
 
-// Vitrine vide, non numérotée : la salle en garde toujours quelques-unes
-// après la dernière pièce exposée.
-const vitrineLibre = () => `<li class="vitrine vitrine-libre apparait">
-      <div class="vitrine-caisse" role="img" aria-label="Vitrine vide">
-        <div class="vitrine-interieur">
-          <div class="vitrine-socle">${socle()}</div>
-          <p class="vitrine-mention">${esc(m.salle.vitrineVide)}</p>
-        </div>
-      </div>
-      <div class="vitrine-pied" aria-hidden="true"></div>
+const porte = (cle, cleTexte, motif) => {
+  const s = ESPACES.find((x) => x.cle === cle);
+  return `<li class="porte apparait">
+      <a href="${s.href}">
+        <span class="porte-fronton nom-grave">${esc(s.nom)}</span>
+        <span class="porte-baie" aria-hidden="true">
+          <span class="porte-motif">${motif}</span>
+          <span class="porte-entrer">${esc(e.portes.entrer)}</span>
+        </span>
+        <span class="porte-legende">${esc(remplir(e.portes[cleTexte]))}</span>
+      </a>
     </li>`;
-
-const vitrine = (piece, i) => {
-  const n = numero(i + 1);
-  const visuel = piece.image
-    ? `<img src="${esc(piece.image)}" alt="Ceinture de ${esc(piece.porteur)}" loading="lazy">`
-    : ceinture();
-  return `<li class="vitrine apparait" id="${esc(piece.id)}">
-    <div class="vitrine-caisse">
-      <div class="vitrine-interieur">
-        <div class="vitrine-piece">${visuel}</div>
-        <div class="vitrine-socle">${socle()}</div>
-      </div>
-    </div>
-    <div class="vitrine-pied" aria-hidden="true"></div>
-    <div class="cartel">
-      <span class="cartel-numero">N° ${n}${piece.date ? ` · ${esc(piece.date)}` : ""}</span>
-      <p class="cartel-titre">Ceinture de ${esc(piece.porteur)}</p>
-      <p class="cartel-detail">${esc(piece.titre)}${piece.lieu ? `. Confisquée à ${esc(piece.lieu)}` : ""}.</p>
-      ${piece.description ? `<p class="cartel-detail">${esc(piece.description)}</p>` : ""}
-    </div>
-  </li>`;
 };
 
-// Les visuels de la Salle annexe sont déjà des vitrines avec leur cartel
-// gravé : on les montre tels quels, agrandissables au clic.
-const vitrineRefusee = (p, i) => `<li class="prise-refusee apparait" id="${esc(p.id)}">
-    ${
-      p.image
-        ? `<button type="button" class="prise-visuel" data-index="${i}" aria-label="Agrandir : ${esc(p.nom)}">
-      <img src="${esc(p.image)}" alt="${esc(p.nom)} sous vitrine, ${esc(p.lieu)}, ${esc(p.date)}" loading="lazy" width="1200" height="1200">
-    </button>`
-        : `<div class="prise-visuel prise-sans-image" aria-hidden="true">${chausses()}</div>`
-    }
-    <div class="cartel cartel-refus">
-      <div class="cartel-identite">
-        <span class="cartel-numero">${esc(p.numero)}</span>
-        <p class="cartel-titre">${esc(p.nom)}</p>
-        <p class="cartel-detail">${esc(p.lieu)} · ${esc(p.date)}</p>
-        ${p.soumisPar ? `<p class="cartel-detail">${esc(m.salleAnnexe.libelleSoumission)} ${esc(p.soumisPar)}</p>` : ""}
-        <span class="sr-only">${esc(m.salleAnnexe.tampon)}.</span>
-      </div>
-      <p class="cartel-motif"><span>${esc(m.salleAnnexe.libelleMotif)} :</span> ${esc(majuscule(p.motif))}</p>
-    </div>
-  </li>`;
-
-const vitrines = pieces.map(vitrine).join("") + Array.from({ length: m.emplacementsLibres }, vitrineLibre).join("");
+const infos = e.infos.lignes;
 
 export const rendre = () => `
 <div class="conteneur">
   <header class="musee-accueil apparait">
     <p class="surtitre">${esc(m.surtitre)}</p>
     <h1>${esc(m.titre)}</h1>
-    <p class="chapeau">${esc(total === 0 ? m.chapeauVide : m.chapeau.replace("{n}", total))}</p>
-    <dl class="musee-registre">
-      <div><dt>Pièces exposées</dt><dd>${total}</dd></div>
-      <div><dt>Prises non homologuées</dt><dd>${prisesRefusees}</dd></div>
-      <div><dt>Entrée</dt><dd>Libre</dd></div>
-    </dl>
+    <p class="chapeau">${esc(e.chapeau)}</p>
   </header>
 
-  <section class="salle" aria-labelledby="titre-salle">
-    <div class="salle-titre">
-      <p class="surtitre">${esc(m.salle.surtitre)}</p>
-      <h2 id="titre-salle">${esc(m.salle.titre)}</h2>
-      <p>${esc(m.salle.chapeau)}</p>
+  <figure class="coupole apparait" id="coupole">
+    <p class="surtitre">${esc(e.coupole.surtitre)}</p>
+    <div class="coupole-voute">
+      <img src="${esc(e.coupole.image)}" alt="${esc(e.coupole.alt)}" loading="lazy">
     </div>
-    <ul class="vitrines">${vitrines}</ul>
-  </section>
+    <figcaption class="cartel cartel-coupole">
+      <p class="cartel-titre">${esc(e.coupole.titre)}</p>
+      <p class="cartel-detail">${esc(e.coupole.cartel)}</p>
+    </figcaption>
+  </figure>
 
-  ${
-    refusees.length
-      ? `${filet()}
-  <section class="salle salle-annexe" aria-labelledby="titre-annexe">
-    <div class="salle-titre">
-      <p class="surtitre">${esc(m.salleAnnexe.surtitre)}</p>
-      <h2 id="titre-annexe">${esc(m.salleAnnexe.titre)}</h2>
-      <p>${esc((prisesRefusees === 1 ? m.salleAnnexe.chapeauSingulier : m.salleAnnexe.chapeau).replace("{N}", enLettres(prisesRefusees, { feminin: true, majuscule: true })))}</p>
-    </div>
-    <ul class="vitrines vitrines-annexe">${refusees.map(vitrineRefusee).join("")}</ul>
-    <p class="salle-mention">${esc(m.salleAnnexe.mention)}</p>
+  <section class="section portes-section" aria-labelledby="titre-portes">
+    <div class="titre-section">${fleuron()}<h2 id="titre-portes">${esc(e.portes.titre)}</h2></div>
+    <ul class="portes">
+      ${porte("trophees", "trophees", ceinture())}
+      ${porte("galerie-royale", "galerieRoyale", `<span class="porte-socle">${socle()}</span>`)}
+    </ul>
   </section>
-  <dialog class="visionneuse" aria-label="Pièce agrandie">
-    <button class="bouton-icone fermer" type="button" aria-label="Fermer">${icones.fermer}</button>
-    <figure><img alt=""><figcaption><strong></strong><span></span></figcaption></figure>
-  </dialog>`
-      : ""
-  }
 
   ${filet()}
 
-  <p class="musee-avertissement">${esc(m.avertissement)}</p>
+  <div class="vestibule section">
+    <section class="apparait" aria-labelledby="titre-infos">
+      <h2 class="vestibule-titre" id="titre-infos">${esc(e.infos.titre)}</h2>
+      <dl class="infos-pratiques">
+        ${infos.map((l) => `<div><dt>${esc(l.libelle)}</dt><dd>${esc(l.texte)}</dd></div>`).join("")}
+      </dl>
+    </section>
 
-  ${avisBaron("musee", { N: enLettres(prisesRefusees, { feminin: true, majuscule: true }) })}
+    <section class="apparait" aria-labelledby="titre-reglement">
+      <h2 class="vestibule-titre" id="titre-reglement">${esc(e.reglement.titre)}</h2>
+      <ol class="reglement">
+        ${e.reglement.articles.map((t) => `<li>${esc(t)}</li>`).join("")}
+      </ol>
+    </section>
+  </div>
+
+  <div class="vestibule-pied section">
+    <aside class="gardien apparait" aria-labelledby="titre-gardien">
+      <img src="${esc(baron.image)}" width="96" height="96" loading="lazy"
+        alt="Monsieur le Baron, kanard blanc à la couronne de travers, au regard méprisant.">
+      <div>
+        <p class="surtitre" id="titre-gardien">${esc(e.gardien.titre)}</p>
+        <p class="gardien-nom">${esc(e.gardien.nom)}</p>
+        <p>${esc(e.gardien.texte)}</p>
+      </div>
+    </aside>
+    ${plan("musee")}
+  </div>
 </div>`;
 
 export const page = { cle: "musee", titre: m.titre };
 
-export function apres() {
-  const dialogue = document.querySelector(".visionneuse");
-  if (!dialogue) return;
-  const img = dialogue.querySelector("img");
-  let declencheur = null;
-
-  document.querySelectorAll(".prise-visuel[data-index]").forEach((b) => {
-    b.addEventListener("click", () => {
-      const p = refusees[Number(b.dataset.index)];
-      img.src = p.image;
-      img.alt = b.querySelector("img").alt;
-      dialogue.querySelector("figcaption strong").textContent = `${p.numero} · ${p.nom}`;
-      dialogue.querySelector("figcaption span").textContent = `${m.salleAnnexe.libelleMotif} : ${majuscule(p.motif)}`;
-      declencheur = b;
-      dialogue.showModal();
-    });
-  });
-  dialogue.querySelector(".fermer").addEventListener("click", () => dialogue.close());
-  dialogue.addEventListener("click", (e) => { if (e.target === dialogue) dialogue.close(); });
-  dialogue.addEventListener("close", () => declencheur && declencheur.focus());
-}
+// Anciens liens musee.html#<pièce> (avant le déménagement de la collection) :
+// on renvoie le visiteur à la pièce, dans la Salle des Trophées.
+const ANCIENNES_ANCRES = new Set([...ceintures, ...prises].map((p) => p.id));
 
 if (typeof document !== "undefined") {
-  monterPage({ ...page, contenu: rendre() });
-  apres();
+  const ancre = decodeURIComponent(location.hash.slice(1));
+  if (ANCIENNES_ANCRES.has(ancre)) location.replace(`salle-des-trophees.html#${encodeURIComponent(ancre)}`);
+  else monterPage({ ...page, contenu: rendre() });
 }
