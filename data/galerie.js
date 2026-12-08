@@ -23,13 +23,6 @@ export default [
     alt: "Blason de l'Ordre de la Ceinture.",
   },
   {
-    id: "castel",
-    src: "https://i.ibb.co/kg1hv3GW/Le-Castel-Bretelle-au-coucher-du-soleil.png",
-    titre: "Le Castel Bretelle",
-    legende: "Au coucher du soleil, juste à côté de la fontaine.",
-    alt: "Le Castel Bretelle, demeure à tour, éclairé par un coucher de soleil.",
-  },
-  {
     id: "mordue",
     src: "assets/img/mordue-realiste.jpg",
     titre: "La Mordue",
@@ -56,5 +49,21 @@ export default [
     titre: "La Médaille des Bonnes Manières",
     legende: "Décernée par Korail, Arbitre des Élégances, pour la qualité de mes prises de parole. Je n'ai pas changé de ton entre-temps.",
     alt: "Médaille de bronze doré frappée d'une poignée de mains sous une fleur de lys, dans une couronne de laurier, suspendue à un ruban vert et rouge sur un velours cramoisi.",
+  },
+  {
+    id: "castel",
+    src: "https://i.ibb.co/kg1hv3GW/Le-Castel-Bretelle-au-coucher-du-soleil.png",
+    titre: "Le Castel Bretelle",
+    legende: "Au coucher du soleil, juste à côté de la fontaine.",
+    categorie: "Mes lieux",
+    alt: "Le Castel Bretelle, demeure à tour, éclairé par un coucher de soleil.",
+  },
+  {
+    id: "conservatoire",
+    src: "assets/img/conservatoire.jpg",
+    titre: "Le Conservatoire de la Ceinture",
+    legende: "Entrée libre. Monsieur le Baron garde la porte, ce qui revient au même.",
+    categorie: "Mes lieux",
+    alt: "Le Conservatoire de la Ceinture au coucher du soleil : fronton à l'écusson de la ceinture entre deux kanards dorés, coupole, vitrines de part et d'autre de la porte ouverte, et un kanard blanc couronné assis sur les marches.",
   },
 ];
