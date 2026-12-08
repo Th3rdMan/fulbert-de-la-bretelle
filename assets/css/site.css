@@ -374,13 +374,6 @@ main { display: block; padding-block: clamp(2rem, 5vw, 4.5rem) clamp(3rem, 7vw, 
 }
 
 /* Compteur */
-.compteur {
-  text-align: center;
-  padding-block: clamp(2.5rem, 7vw, 5rem);
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
-  position: relative;
-}
 .compteur-chiffre {
   font-family: var(--f-titre);
   font-weight: 700;
@@ -398,7 +391,6 @@ main { display: block; padding-block: clamp(2rem, 5vw, 4.5rem) clamp(3rem, 7vw, 
   color: var(--ink);
   margin: 0;
 }
-.compteur-note { margin: 1.25rem auto 0; color: var(--ink-soft); font-style: italic; max-width: 30rem; }
 
 .compteur-petit { text-align: center; }
 .compteur-petit .compteur-chiffre { font-size: clamp(5rem, 3rem + 10vw, 9rem); }
