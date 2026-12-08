@@ -4,14 +4,12 @@ import chroniques from "../../../data/chroniques.js";
 import chansons from "../../../data/chansons.js";
 import titres from "../../../data/titres.js";
 import distinctions from "../../../data/distinctions.js";
-import { piecesExposees, prisesTotal, prisesHomologuees, enLettres } from "../decompte.js";
+import { prisesTotal, prisesHomologuees, enLettres } from "../decompte.js";
 
 const resume = (texte, max = 150) => {
   const premier = texte.trim().split(/\n\s*\n/)[0];
   return premier.length > max ? premier.slice(0, premier.lastIndexOf(" ", max)) + "…" : premier;
 };
-
-const total = piecesExposees;
 
 // {deculottages} dans un titre (data/titres.js) : décompte calculé depuis
 // data/prises.js, accordé en toutes lettres.
@@ -41,18 +39,6 @@ export const rendre = () => `
         <div class="qualite">${paragraphes(site.presentation)}</div>
       </div>
     </div>
-  </section>
-
-  <section class="compteur section apparait" aria-labelledby="compteur-libelle">
-    <p class="surtitre">L'Ordre de la Ceinture</p>
-    <strong class="compteur-chiffre">${total}</strong>
-    <p class="compteur-libelle" id="compteur-libelle">Ceinture${total > 1 ? "s" : ""} confisquée${total > 1 ? "s" : ""}</p>
-    <p class="compteur-note">${
-      total === 0
-        ? "Chiffre arrêté ce jour, vérifié par Monsieur le Baron."
-        : "Chaque pièce est exposée au Conservatoire de la Ceinture."
-    }</p>
-    <p><a class="lien-fleche" href="musee.html">Visiter le Conservatoire</a></p>
   </section>
 
   <section class="titres section apparait" aria-labelledby="titre-titres">
