@@ -1,7 +1,7 @@
 // Monsieur le Baron : son portrait et ses avis.
 //
 // avis : une entrée par page. La clé doit correspondre au nom de la page
-// (accueil, chroniques, repertoire, trophees, ordre, galerie). Le texte
+// (chroniques, repertoire, trophees, ordre, galerie). Le texte
 // apparaît en encart au pied de la page concernée. L'Entrée du
 // Conservatoire n'a pas d'avis : le Gardien des Vitrines ne parle pas, il
 // surveille.
@@ -10,10 +10,6 @@ export default {
   image: "https://i.ibb.co/jk1jXnQG/baron-avatar-150.png",
 
   avis: {
-    accueil: {
-      section: "L'Accueil",
-      texte: "Un grand zéro au milieu de la page. Au moins, c'est honnête.",
-    },
     chroniques: {
       section: "Les Chroniques",
       texte: "Il a oublié de dire qui portait la lanterne dans la Termitière.",
