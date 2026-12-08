@@ -1,4 +1,4 @@
-import { monterPage, site, esc, avisBaron, paragraphes, PAGES } from "../app.js";
+import { monterPage, site, esc, paragraphes, PAGES } from "../app.js";
 import { filet, fleuron } from "../ornements.js";
 import chroniques from "../../../data/chroniques.js";
 import chansons from "../../../data/chansons.js";
@@ -137,7 +137,6 @@ export const rendre = () => `
     </div>
   </nav>
 
-  ${avisBaron("accueil")}
 </div>`;
 
 export const page = { cle: "accueil", titre: null };
