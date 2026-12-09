@@ -24,4 +24,12 @@ export default [
     image: "assets/img/distinction-medaille-bonnes-manieres.png",
     commentaire: `Une charge de la Couronne me décore pour la qualité de mes prises de parole. On notera que je n'ai pas changé de ton entre-temps.`,
   },
+  {
+    id: "anoblissement",
+    nom: "Anoblissement royal",
+    decernee_par: "Bohé d'Umont, Roi de Ruthvénie",
+    date: "",
+    motif: `Reconnaissance de l'Ordre de la Ceinture, élevé au rang d'Ordre Royal. Son fondateur est fait Seigneur et Grand Maître, avec pouvoir d'adouber des Chevaliers au nom du Roi.`,
+    commentaire: `On m'a chassé de mon école d'escrime pour avoir dégrafé la ceinture de mon professeur. On m'anoblit pour la même chose.`,
+  },
 ];

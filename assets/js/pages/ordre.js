@@ -23,7 +23,7 @@ export const rendre = () => `
 
   <section class="ordre-heros section">
     <img class="blason apparait" src="${esc(o.blason)}" width="512" height="512"
-      alt="Blason de l'Ordre de la Ceinture.">
+      alt="Blason de ${esc(o.nom.replace(/^L'/, "l'"))}.">
     <div class="apparait">
       <span class="statut">${esc(o.statut)}</span>
       <h2>La Charte</h2>
@@ -66,6 +66,10 @@ export const rendre = () => `
         )
         .join("")}
     </ul>
+    ${o.noviciat ? `<div class="noviciat">
+      <h3>Le noviciat</h3>
+      <p>${esc(o.noviciat)}</p>
+    </div>` : ""}
   </section>
 
   <div class="deux-colonnes section">
@@ -73,7 +77,7 @@ export const rendre = () => `
       <div class="titre-section">${fleuron()}<h2 id="titre-membres">Les Membres</h2></div>
       <div class="tableau-defile">
         <table class="membres">
-          <caption class="sr-only">Membres de l'Ordre de la Ceinture</caption>
+          <caption class="sr-only">Membres de ${esc(o.nom.replace(/^L'/, "l'"))}</caption>
           <thead><tr><th scope="col">Nom</th><th scope="col">Rang</th><th scope="col">Depuis</th></tr></thead>
           <tbody>
             ${membres
@@ -96,7 +100,7 @@ export const rendre = () => `
   <section class="appel section apparait" aria-labelledby="titre-appel">
     <p class="surtitre">Appel à candidatures</p>
     <h2 id="titre-appel">L'Ordre recrute</h2>
-    <p>L'Ordre de la Ceinture accueille toute personne d'épée et d'honneur qui souscrit au Code. Sont requis :</p>
+    <p>${esc(o.nom)} accueille toute personne d'épée et d'honneur qui souscrit au Code. Sont requis :</p>
     <ul>
       <li>savoir tenir une lame, et la retenir ;</li>
       <li>tenir les puissants pour des adversaires, et le public pour un ami ;</li>
@@ -109,6 +113,6 @@ export const rendre = () => `
   ${avisBaron("ordre")}
 </div>`;
 
-export const page = { cle: "ordre", titre: "L'Ordre de la Ceinture" };
+export const page = { cle: "ordre", titre: o.nom };
 
 if (typeof document !== "undefined") monterPage({ ...page, contenu: rendre() });

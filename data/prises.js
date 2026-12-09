@@ -1,4 +1,4 @@
-// Prises de l'Ordre de la Ceinture qui ne satisfont pas (encore) le Code.
+// Prises de l'Ordre Royal de la Ceinture qui ne satisfont pas (encore) le Code.
 // Elles sont présentées dans la Salle annexe du Musée et ne comptent pas
 // dans la collection.
 //

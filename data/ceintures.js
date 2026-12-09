@@ -1,4 +1,4 @@
-// Ceintures confisquées par l'Ordre de la Ceinture.
+// Ceintures confisquées par l'Ordre Royal de la Ceinture.
 // Le compteur de l'accueil, la page de l'Ordre et les vitrines du musée
 // se calculent à partir de ce tableau. Pour exposer une prise, ajoute un
 // objet ; rien d'autre à toucher.

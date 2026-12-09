@@ -24,6 +24,11 @@
 export default [
   {
     categorie: "charges",
+    titre: "Seigneur de Ruthvénie, Grand Maître de l'Ordre Royal de la Ceinture",
+    actuel: true,
+  },
+  {
+    categorie: "charges",
     titre: "Ministre de l'Information du Royaume de Ruthvénie",
     image: "assets/img/charge-ministre-information.png",
     precision: "Commanderie de la Musique et des Esgourdes",
@@ -67,8 +72,7 @@ export default [
   },
   {
     categorie: "appartenances",
-    titre: "Fondateur de l'Ordre de la Ceinture",
-    precision: "Fondé, enregistré, et toujours pas reconnu par la Couronne (pour l'instant)",
+    titre: "Fondateur et Grand Maître de l'Ordre Royal de la Ceinture",
     actuel: true,
   },
   {

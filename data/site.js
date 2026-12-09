@@ -43,7 +43,7 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
     musee: { description: "Le Conservatoire de la Ceinture. Entrée libre, coupole peinte, deux salles. La collection commence bientôt." },
     trophees: { description: "La Salle des Trophées du Conservatoire de la Ceinture : ceintures confisquées, vitrines réservées et prises refusées." },
     "galerie-royale": { description: "La Galerie Royale du Conservatoire de la Ceinture : l'Histoire de Ruthvénie vue par Fulbert de la Bretelle, sans la moindre impartialité.", image: "https://i.ibb.co/kgHwCpR6/Statue-de-Wenceslas-et-plaque-de-bronze.png" },
-    ordre: { description: "L'Ordre de la Ceinture : charte, blason, code et appel à candidatures.", image: "https://i.ibb.co/XZZqKWYY/blason-culotte-512.png" },
+    ordre: { description: "L'Ordre Royal de la Ceinture : charte, blason, code et appel à candidatures.", image: "https://i.ibb.co/XZZqKWYY/blason-culotte-512.png" },
     galerie: { description: "Le Cabinet de Fulbert de la Bretelle : mon portrait, mes armes, ma demeure et mes biens." },
   },
 
@@ -149,8 +149,8 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
 
     // La Salle des Trophées (salle-des-trophees.html) : la collection de
     // l'Ordre. Chapeau d'accueil. {n} est remplacé par le nombre de pièces exposées.
-    chapeauVide: "Le Conservatoire de la Ceinture conserve et présente les ceintures confisquées par l'Ordre de la Ceinture au terme d'un assaut loyal. Chaque vitrine attend sa pièce. La collection commence bientôt.",
-    chapeau: "Le Conservatoire de la Ceinture conserve et présente les ceintures confisquées par l'Ordre de la Ceinture au terme d'un assaut loyal. Pièces exposées à ce jour : {n}.",
+    chapeauVide: "Le Conservatoire de la Ceinture conserve et présente les ceintures confisquées par l'Ordre Royal de la Ceinture au terme d'un assaut loyal. Chaque vitrine attend sa pièce. La collection commence bientôt.",
+    chapeau: "Le Conservatoire de la Ceinture conserve et présente les ceintures confisquées par l'Ordre Royal de la Ceinture au terme d'un assaut loyal. Pièces exposées à ce jour : {n}.",
 
     salle: {
       surtitre: "Salle I",
@@ -196,14 +196,18 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
   },
 
   ordre: {
-    nom: "L'Ordre de la Ceinture",
+    nom: "L'Ordre Royal de la Ceinture",
     blason: "https://i.ibb.co/XZZqKWYY/blason-culotte-512.png",
-    statut: "Fondé, enregistré, et toujours pas reconnu par la Couronne (pour l'instant)",
-    charte: `L'Ordre de la Ceinture est un ordre de chevalerie fondé par Fulbert de la Bretelle, à Port Magmor, en Crab Key.
+    statut: "Fondé, enregistré, et reconnu par la Couronne de Ruthvénie",
+    charte: `L'Ordre Royal de la Ceinture est reconnu par la Couronne de Ruthvénie. Son Grand Maître adoube au nom du Roi, au terme d'un noviciat dont il fixe seul la durée et le contenu, à la seule condition qu'il serve la Couronne.
+
+C'est un ordre de chevalerie fondé par Fulbert de la Bretelle, à Port Magmor, en Crab Key.
 
 Il a pour objet la confiscation des ceintures des puissants, par l'escrime et dans les règles. Une ceinture confisquée n'est ni vendue ni portée en public par un autre que son vainqueur : elle est exposée au Conservatoire de la Ceinture, avec le nom de son ancien propriétaire, afin que nul n'oublie qui l'a perdue.
 
-L'Ordre ne prétend à aucune terre, aucune rente, aucun privilège. Il prétend à la reconnaissance, et il l'attend.`,
+L'Ordre ne prétend à aucune terre, aucune rente, aucun privilège. Il prétendait à la reconnaissance, et il l'a obtenue.`,
+    // Bloc « Le noviciat », affiché sous les rangs.
+    noviciat: `On entre Recalé. On devient Tient-ses-Chausses en se battant sans perdre la sienne. On est fait Chevalier au nom du Roi sur une prise homologuée, contre un adversaire défié en public. La durée du noviciat appartient au Grand Maître, qui n'a de comptes à rendre qu'à la Couronne.`,
     code: [
       { titre: "Article premier", texte: "On ne vise que ceux qui portent un titre ou une charge." },
       { titre: "Article deuxième", texte: "Jamais deux fois le même adversaire dans la journée." },

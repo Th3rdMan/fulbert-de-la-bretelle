@@ -24,7 +24,7 @@ export default {
       texte: "{N} fois il a fait tomber des chausses, et pas une ne compte. Moi, je mords, et ça compte toujours.",
     },
     ordre: {
-      section: "L'Ordre de la Ceinture",
+      section: "L'Ordre Royal de la Ceinture",
       texte: "Je ne suis pas membre. J'ai des principes.",
     },
     galerie: {
