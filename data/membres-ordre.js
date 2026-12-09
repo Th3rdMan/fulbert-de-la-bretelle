@@ -1,4 +1,4 @@
-// Membres de l'Ordre de la Ceinture. Ajoute une entrée par recrue.
+// Membres de l'Ordre Royal de la Ceinture. Ajoute une entrée par recrue.
 //
 // Modèle :
 // {
@@ -13,5 +13,10 @@ export default [
     nom: "Fulbert de la Bretelle",
     rang: 6,
     depuis: "La fondation",
+  },
+  {
+    nom: "Chevaliey Panachey",
+    rang: 2,
+    depuis: "Admis par avis du Grand Maître, après sa tentative contre la ceinture de l'ancien Roy",
   },
 ];
