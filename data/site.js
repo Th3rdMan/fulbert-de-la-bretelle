@@ -101,9 +101,9 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
       coupole: {
         surtitre: "Levez les yeux",
         image: "https://i.ibb.co/6cDjRdkL/Le-Retour-du-Roy-en-Fresque.png",
-        alt: "Fresque de la coupole : le Roy entouré de sa cour.",
+        alt: "Fresque de la coupole : le Roy Émile entouré de sa cour.",
         titre: "Le Retour du Roy.",
-        cartel: "Fresque de la coupole, de la main de Fulbert de la Bretelle. Un tableau reprenant cette même scène a été acquis par la Fondation pour les Arts et le Rayonnement Culturel pour trois mille couronnes. Celui-ci ne se vend pas : il est au plafond.",
+        cartel: "Fresque de la coupole, de la main de Fulbert de la Bretelle. Elle représente le Roy Émile, le premier à avoir confié une charge ministérielle à l'artiste. Un tableau reprenant cette même scène a été acquis par la Fondation pour les Arts et le Rayonnement Culturel pour trois mille couronnes. Celui-ci ne se vend pas : il est au plafond.",
       },
       portes: {
         titre: "Les salles",
