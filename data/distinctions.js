@@ -29,6 +29,7 @@ export default [
     nom: "Anoblissement royal",
     decernee_par: "Bohé d'Umont, Roi de Ruthvénie",
     date: "",
+    image: "assets/img/distinction-anoblissement-royal.png",
     motif: `Reconnaissance de l'Ordre de la Ceinture, élevé au rang d'Ordre Royal. Son fondateur est fait Seigneur et Grand Maître, avec pouvoir d'adouber des Chevaliers au nom du Roi.`,
     commentaire: `On m'a chassé de mon école d'escrime pour avoir dégrafé la ceinture de mon professeur. On m'anoblit pour la même chose.`,
   },
