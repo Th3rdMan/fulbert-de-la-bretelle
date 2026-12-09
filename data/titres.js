@@ -24,11 +24,6 @@
 export default [
   {
     categorie: "charges",
-    titre: "Seigneur de Ruthvénie, Grand Maître de l'Ordre Royal de la Ceinture",
-    actuel: true,
-  },
-  {
-    categorie: "charges",
     titre: "Ministre de l'Information du Royaume de Ruthvénie",
     image: "assets/img/charge-ministre-information.png",
     precision: "Commanderie de la Musique et des Esgourdes",
