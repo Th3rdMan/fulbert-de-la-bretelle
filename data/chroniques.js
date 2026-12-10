@@ -234,7 +234,7 @@ On m'a arrêté pour outrage à la personne. Il aurait fallu, pour cela, qu'il y
   {
     id: "chasse-pour-une-boucle",
     date: "",
-    titre: "Chassé pour une boucle",
+    titre: "La boucle fait le Seigneur",
     chanson: "le-roy-des-coeurs",
     recit: `Bohé d'Umont a pris le trône à Wenceslas, et m'a rendu l'Information dans la foulée. J'avais dit devant tout le Royaume à quelle condition je prêterais allégeance : le jour où la Couronne et celui qui la porte cesseraient d'être deux choses différentes. Il a réglé la question sans rien me demander. J'ai donc plié le genou, ce que je n'avais plus fait depuis longtemps, et cela m'a coûté moins cher que je ne le craignais. Je lui devais un refrain. Je le lui ai donné le soir même, chez Alice, Malcom et Katniss.
 
