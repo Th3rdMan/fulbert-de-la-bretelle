@@ -33,4 +33,13 @@ export default [
     motif: `Reconnaissance de l'Ordre de la Ceinture, élevé au rang d'Ordre Royal. Son fondateur est fait Seigneur et Grand Maître, avec pouvoir d'adouber des Chevaliers au nom du Roi.`,
     commentaire: `On m'a chassé de mon école d'escrime pour avoir dégrafé la ceinture de mon professeur. On m'anoblit pour la même chose.`,
   },
+  {
+    id: "noblesse-approximative",
+    nom: "Certificat de Noblesse Approximative",
+    decernee_par: "Keera, Duchesse de Ruthvénie",
+    date: "",
+    image: "assets/img/icone-noblesse-approximative.gif",
+    motif: `Remis au lendemain de l'anoblissement royal, pour une contribution passée, présente et future à la culture, au commerce de ceintures et au rayonnement du Royaume.`,
+    commentaire: `À honorer approximativement. C'est la seule chose que je fasse avec une précision parfaite.`,
+  },
 ];

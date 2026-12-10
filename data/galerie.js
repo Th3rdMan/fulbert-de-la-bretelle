@@ -23,6 +23,13 @@ export default [
     alt: "Blason de l'Ordre Royal de la Ceinture.",
   },
   {
+    id: "noblesse-approximative",
+    src: "assets/img/certificat-noblesse-approximative.jpg",
+    titre: "Certificat de Noblesse Approximative",
+    legende: "Décerné par la Duchesse Keera. À honorer approximativement.",
+    alt: "Certificat de Noblesse Approximative dans un cadre doré : portrait de Fulbert, arbre généalogique d'ancêtres incertains, signature de Keera, Duchesse de Ruthvénie, et sceau de cire rouge.",
+  },
+  {
     id: "mordue",
     src: "assets/img/mordue-realiste.jpg",
     titre: "La Mordue",

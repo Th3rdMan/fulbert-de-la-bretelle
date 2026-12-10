@@ -244,4 +244,15 @@ Il faut maintenant que je dise une chose que peu de gens savent. On m'a renvoyé
 
 Pendant des mois, mon blason, ma signature et les murs de ce lieu ont porté la même mention : toujours pas reconnu par la Couronne, pour l'instant. Ce n'était pas une coquetterie, c'était une demande. Elle a reçu sa réponse, et je l'ai effacée partout. L'Ordre est royal, son Grand Maître est noble, et la vitrine est toujours vide.`,
   },
+  {
+    id: "noblesse-approximative",
+    date: "",
+    titre: "Noblesse sous bénéfice d'un doute raisonnable",
+    image: "assets/img/certificat-noblesse-approximative.jpg",
+    recit: `Le lendemain de mon anoblissement, la Duchesse Keera m'a remis un Certificat de Noblesse Approximative. Elle me recommande d'en être approximativement fier et de l'honorer avec ma brillance coutumière. Je n'ai pas discuté. On ne négocie pas une distinction : on la prend, et on s'incline.
+
+Elle complète une collection que j'ai mis des mois à constituer. Un Ordre royal dont la vitrine est vide. Un Conservatoire dont la salle des pièces refusées est mieux fournie que la grande. Et désormais une noblesse approximative reconnue. Je ne possède que des choses qui y sont presque, et je m'en accommode mieux que de la plupart des certitudes qu'on m'a proposées.
+
+Je l'ai accroché au Conservatoire, entre une vitrine vide et la première pièce refusée. C'est l'endroit du Royaume où il est le plus chez lui. Quant à l'honorer approximativement, la Duchesse peut compter sur moi : l'approximation est la seule chose que je fasse avec une précision parfaite.`,
+  },
 ];
