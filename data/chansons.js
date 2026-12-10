@@ -640,4 +640,107 @@ Et c'est lui, devant son miroir !
 À la vôtre, Sire Wenceslas.
 Un jour on ne rira plus. Hélas.`,
   },
+  {
+    id: "le-roy-des-coeurs",
+    titre: "Le Roy des Cœurs",
+    contexte: `Ma première chanson depuis que j'avais rendu ma voix. J'avais juré de ne plus rien chanter tant que l'usurpateur ne serait pas usurpé ; Bohé d'Umont a réglé la question, et je lui devais donc un refrain.
+
+C'est la plus longue pièce de mon répertoire, et la seule où je chante un confrère. Avant d'être Roy, il chantait à la porte d'une taverne contre quelques pièces, et son art, de son propre aveu, ne valait pas grand-chose. Le mien vaut mieux et m'a mené en cellule. Les dames ont tranché.
+
+Je l'ai donnée chez Alice, Malcom et Katniss, c'est-à-dire dans l'auberge qui porte le nom de deux des compagnons avec lesquels il avait quitté la Capitale au deuxième couplet. Je n'avais pas choisi le lieu. Je n'ai pas prétendu le contraire non plus.`,
+    dedicataire: "Sa Majesté le Roy Bohé d'Umont",
+    style: "Chanson de geste, ballade de taverne",
+    sunoId: "ff1e50d1-ede2-4a0f-a833-582d89e859fa",
+    lien: "https://suno.com/s/7zgcJ5GE9nXJsXKA",
+    paroles: `Il est arrivé en Ruthvénie sans chaussette,
+Sans un sou, sans un nom, sans la moindre conquête.
+Il règne aujourd'hui, la couronne sur la tête,
+Sur le cœur de nos dames, sans la moindre défaite !
+
+À la Techno choppe, le soir,
+Bohé chantait pour pouvoir boire.
+Les seigneurs payaient par pitié,
+Les dames payaient par amitié.
+Chez les sans-chaussettes, un matin,
+Wenceslas, Kraland en sous-main,
+Brûla les urnes, la furie :
+Les voix furent à l'ennemi.
+
+Bohé partit sans un discours,
+Alice, Malcom, Cyphia autour.
+En mer, Magmor en fit sa proie,
+Le séducteur séduit, ma foi.
+Nicolavitch le mit au mât,
+Et ne desserra pas les bras.
+Géofront, Crab Key, puis enfin
+Le Valégro, bout du chemin.
+
+Il est arrivé en Ruthvénie sans chaussette,
+Sans un sou, sans un nom, sans la moindre conquête.
+Il règne aujourd'hui, la couronne sur la tête,
+Sur le cœur de nos dames, sans la moindre défaite !
+
+Il se dressa contre Emile Liarr,
+Le duc, le gourou, le criard.
+Battu, moqué, mais pas noyé :
+Landrael en fit son officier.
+Aux Karaïbes, par la mer,
+Il y mata les sanguinaires.
+Le palais pris, le port en paix :
+Premier Duc, lui qui mendiait.
+
+Landrael lui apprit à parler,
+C'est tout ce qu'il faut pour régner.
+Il enchaîna fêtes et discours,
+Et fit à Elune la cour.
+L'arbre arraché le perdit,
+La Culotte Sacrée s'assit.
+Corsaire, et jamais de repos :
+On le fit Duc du Valégro.
+
+Il est arrivé en Ruthvénie sans chaussette,
+Sans un sou, sans un nom, sans la moindre conquête.
+Il règne aujourd'hui, la couronne sur la tête,
+Sur le cœur de nos dames, sans la moindre défaite !
+
+Il céda son duché à Liarr.
+Il prit Ranxerox, bien plus tard.
+La guerre s'arrêta d'un coup.
+Le Royaume en sortit debout.
+Il courtisa Korail en secret.
+Landrael, son mari, l'ignorait.
+Celui-ci mourut un matin.
+Et Korail l'épousa enfin.
+
+Il chantait faux, on le payait ;
+Je chantais bien, on m'arrêtait.
+Les dames ont tranché, c'est tout :
+Il règne assis. Je chante debout.
+
+Puis en Sibéria, Barde Royal,
+Il chanta, séduisit fort mal.
+Il pesa les rois un à un.
+Et aucun ne tenait, pas un.
+Thalassa lui rendit l'envie.
+Et le voilà Roi aujourd'hui.
+Wenceslas, traître d'autrefois,
+Bohé l'a chassé, cette fois.
+
+Il est arrivé en Ruthvénie sans chaussette,
+Sans un sou, sans un nom, sans la moindre conquête.
+Il règne aujourd'hui, la couronne sur la tête,
+Sur le cœur de nos dames, sans la moindre défaite !
+
+J'ai juré fidèle au métal,
+Jamais à l'homme : c'est égal.
+Pour la première fois ici,
+Les deux se tiennent : donc me voici.
+Il m'a fait Seigneur d'un seul mot.
+Ce refrain-là, c'est mon cadeau.
+
+Il est arrivé en Ruthvénie sans chaussette,
+Sans un sou, sans un nom, sans la moindre conquête.
+Il règne aujourd'hui, la couronne sur la tête,
+Sur le cœur de nos dames, sans la moindre défaite !`,
+  },
 ];
