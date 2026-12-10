@@ -249,6 +249,7 @@ Pendant des mois, mon blason, ma signature et les murs de ce lieu ont porté la 
     date: "",
     titre: "Noblesse sous bénéfice d'un doute raisonnable",
     image: "assets/img/certificat-noblesse-approximative.jpg",
+    legende: "Certificat de Noblesse Approximative. Décerné par la Duchesse Keera. À honorer approximativement.",
     recit: `Le lendemain de mon anoblissement, la Duchesse Keera m'a remis un Certificat de Noblesse Approximative. Elle me recommande d'en être approximativement fier et de l'honorer avec ma brillance coutumière. Je n'ai pas discuté. On ne négocie pas une distinction : on la prend, et on s'incline.
 
 Elle complète une collection que j'ai mis des mois à constituer. Un Ordre royal dont la vitrine est vide. Un Conservatoire dont la salle des pièces refusées est mieux fournie que la grande. Et désormais une noblesse approximative reconnue. Je ne possède que des choses qui y sont presque, et je m'en accommode mieux que de la plupart des certitudes qu'on m'a proposées.
