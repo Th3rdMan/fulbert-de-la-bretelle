@@ -231,4 +231,17 @@ Le carrosse, lui, a parlé. Il s'est moqué de moi pendant que je m'exécutais, 
 
 On m'a arrêté pour outrage à la personne. Il aurait fallu, pour cela, qu'il y en eût une.`,
   },
+  {
+    id: "chasse-pour-une-boucle",
+    date: "",
+    titre: "Chassé pour une boucle",
+    chanson: "le-roy-des-coeurs",
+    recit: `Bohé d'Umont a pris le trône à Wenceslas, et m'a rendu l'Information dans la foulée. J'avais dit devant tout le Royaume à quelle condition je prêterais allégeance : le jour où la Couronne et celui qui la porte cesseraient d'être deux choses différentes. Il a réglé la question sans rien me demander. J'ai donc plié le genou, ce que je n'avais plus fait depuis longtemps, et cela m'a coûté moins cher que je ne le craignais. Je lui devais un refrain. Je le lui ai donné le soir même, chez Alice, Malcom et Katniss.
+
+Le lendemain, une déclaration royale. L'Ordre de la Ceinture devient l'Ordre Royal de la Ceinture. Son fondateur est fait Seigneur et Grand Maître, à vie, et transmet son titre à qui lui succédera. Il reçoit en outre le pouvoir d'adouber des Chevaliers au nom du Roi, au terme d'un noviciat dont il fixe seul la durée et le contenu, à la seule condition qu'il serve la Couronne. J'ai relu le parchemin trois fois pour m'assurer que je n'y avais pas ajouté de lignes moi-même.
+
+Il faut maintenant que je dise une chose que peu de gens savent. On m'a renvoyé de mon école d'escrime le matin de l'examen, devant les autres, pour avoir eu l'audace de dégrafer la ceinture de mon professeur. C'est de là que vient l'Ordre tout entier, et c'est pour cela que son premier rang s'appelle Recalé : il fallait bien que quelqu'un accueille ceux qu'on avait refusés ailleurs. On m'a chassé pour une boucle. On m'anoblit pour la même.
+
+Pendant des mois, mon blason, ma signature et les murs de ce lieu ont porté la même mention : toujours pas reconnu par la Couronne, pour l'instant. Ce n'était pas une coquetterie, c'était une demande. Elle a reçu sa réponse, et je l'ai effacée partout. L'Ordre est royal, son Grand Maître est noble, et la vitrine est toujours vide.`,
+  },
 ];
