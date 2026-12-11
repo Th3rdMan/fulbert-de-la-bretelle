@@ -27,9 +27,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Cinzel:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/site.css?v=baa3b1accf">
-<script type="importmap">{"imports":{"./assets/js/app.js":"./assets/js/app.js?v=45b0b08218","./assets/js/conservatoire.js":"./assets/js/conservatoire.js?v=2d4813a0cc","./assets/js/decompte.js":"./assets/js/decompte.js?v=236a81b8a7","./assets/js/ornements.js":"./assets/js/ornements.js?v=d4645b8ddb","./assets/js/pages/accueil.js":"./assets/js/pages/accueil.js?v=97fd064be4","./assets/js/pages/chroniques.js":"./assets/js/pages/chroniques.js?v=21d25d76b5","./assets/js/pages/galerie-royale.js":"./assets/js/pages/galerie-royale.js?v=df06946e95","./assets/js/pages/galerie.js":"./assets/js/pages/galerie.js?v=8cd00c9cf5","./assets/js/pages/introuvable.js":"./assets/js/pages/introuvable.js?v=95241c455d","./assets/js/pages/musee.js":"./assets/js/pages/musee.js?v=f3bb8decc1","./assets/js/pages/ordre.js":"./assets/js/pages/ordre.js?v=e696407515","./assets/js/pages/repertoire.js":"./assets/js/pages/repertoire.js?v=648a4833e1","./assets/js/pages/trophees.js":"./assets/js/pages/trophees.js?v=85a394875c","./data/baron.js":"./data/baron.js?v=7394279145","./data/ceintures.js":"./data/ceintures.js?v=642e50857e","./data/chansons.js":"./data/chansons.js?v=8e614b7142","./data/chroniques.js":"./data/chroniques.js?v=1ba4b650ef","./data/distinctions.js":"./data/distinctions.js?v=a66e165fa2","./data/galerie-royale.js":"./data/galerie-royale.js?v=9b2ba2813a","./data/galerie.js":"./data/galerie.js?v=ecf667b952","./data/membres-ordre.js":"./data/membres-ordre.js?v=b33e9c2cdb","./data/prises.js":"./data/prises.js?v=deb51d7351","./data/rangs.js":"./data/rangs.js?v=d50e2d3a99","./data/site.js":"./data/site.js?v=100a5c446c","./data/titres.js":"./data/titres.js?v=1ff29ce965"}}</script>
-<script type="module" src="assets/js/pages/trophees.js?v=85a394875c"></script>
+<link rel="stylesheet" href="assets/css/site.css?v=5765f73dc4">
+<script type="importmap">{"imports":{"./assets/js/app.js":"./assets/js/app.js?v=45b0b08218","./assets/js/conservatoire.js":"./assets/js/conservatoire.js?v=2d4813a0cc","./assets/js/decompte.js":"./assets/js/decompte.js?v=236a81b8a7","./assets/js/ornements.js":"./assets/js/ornements.js?v=d4645b8ddb","./assets/js/pages/accueil.js":"./assets/js/pages/accueil.js?v=97fd064be4","./assets/js/pages/chroniques.js":"./assets/js/pages/chroniques.js?v=21d25d76b5","./assets/js/pages/galerie-royale.js":"./assets/js/pages/galerie-royale.js?v=df06946e95","./assets/js/pages/galerie.js":"./assets/js/pages/galerie.js?v=8cd00c9cf5","./assets/js/pages/introuvable.js":"./assets/js/pages/introuvable.js?v=95241c455d","./assets/js/pages/musee.js":"./assets/js/pages/musee.js?v=f3bb8decc1","./assets/js/pages/ordre.js":"./assets/js/pages/ordre.js?v=e696407515","./assets/js/pages/repertoire.js":"./assets/js/pages/repertoire.js?v=648a4833e1","./assets/js/pages/trophees.js":"./assets/js/pages/trophees.js?v=09815029ed","./data/baron.js":"./data/baron.js?v=7394279145","./data/ceintures.js":"./data/ceintures.js?v=642e50857e","./data/chansons.js":"./data/chansons.js?v=8e614b7142","./data/chroniques.js":"./data/chroniques.js?v=1ba4b650ef","./data/distinctions.js":"./data/distinctions.js?v=a66e165fa2","./data/galerie-royale.js":"./data/galerie-royale.js?v=9b2ba2813a","./data/galerie.js":"./data/galerie.js?v=ecf667b952","./data/membres-ordre.js":"./data/membres-ordre.js?v=b33e9c2cdb","./data/prises.js":"./data/prises.js?v=deb51d7351","./data/rangs.js":"./data/rangs.js?v=d50e2d3a99","./data/site.js":"./data/site.js?v=100a5c446c","./data/titres.js":"./data/titres.js?v=1ff29ce965"}}</script>
+<script type="module" src="assets/js/pages/trophees.js?v=09815029ed"></script>
 </head>
 <body>
 <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -125,7 +125,7 @@
         <span class="cartel-numero">Pièce refusée I</span>
         <p class="cartel-titre">Gorille Géant</p>
         <p class="cartel-detail">Grande Termitière · 21 octobre</p>
-        <p class="cartel-detail">Soumise par Fulbert de la Bretelle</p>
+        <p class="cartel-detail cartel-soumission"><span aria-hidden="true">⚔ </span>Soumise par Fulbert de la Bretelle</p>
         <span class="sr-only">Non homologuée.</span>
       </div>
       <p class="cartel-motif"><span>Motif du refus :</span> Ne portait pas de ceinture. Le Chevalier en a taillé une dans sa peau. Le Conservateur refuse de considérer cela comme une confiscation.</p>
@@ -139,7 +139,7 @@
         <span class="cartel-numero">Pièce refusée II</span>
         <p class="cartel-titre">Voleur de Bétail</p>
         <p class="cartel-detail">Valégro · 24 octobre</p>
-        <p class="cartel-detail">Soumise par Fulbert de la Bretelle</p>
+        <p class="cartel-detail cartel-soumission"><span aria-hidden="true">⚔ </span>Soumise par Fulbert de la Bretelle</p>
         <span class="sr-only">Non homologuée.</span>
       </div>
       <p class="cartel-motif"><span>Motif du refus :</span> Le vol de bétail n&#39;est pas une fonction officielle.</p>
@@ -153,7 +153,7 @@
         <span class="cartel-numero">Pièce refusée III</span>
         <p class="cartel-titre">Paysanne Effarouchée</p>
         <p class="cartel-detail">Valégro · 24 octobre</p>
-        <p class="cartel-detail">Soumise par Fulbert de la Bretelle</p>
+        <p class="cartel-detail cartel-soumission"><span aria-hidden="true">⚔ </span>Soumise par Fulbert de la Bretelle</p>
         <span class="sr-only">Non homologuée.</span>
       </div>
       <p class="cartel-motif"><span>Motif du refus :</span> Article premier bafoué. Le Chevalier présente ses excuses, et a remboursé la lanière.</p>
@@ -167,7 +167,7 @@
         <span class="cartel-numero">Pièce refusée IV</span>
         <p class="cartel-titre">WB</p>
         <p class="cartel-detail">Accalmie · 25 novembre</p>
-        <p class="cartel-detail">Soumise par Fulbert de la Bretelle</p>
+        <p class="cartel-detail cartel-soumission"><span aria-hidden="true">⚔ </span>Soumise par Fulbert de la Bretelle</p>
         <span class="sr-only">Non homologuée.</span>
       </div>
       <p class="cartel-motif"><span>Motif du refus :</span> Querelle de bistrot. La cible n&#39;avait ni titre, ni charge, ni bon goût.</p>
@@ -181,7 +181,7 @@
         <span class="cartel-numero">Pièce refusée V</span>
         <p class="cartel-titre">Carrosse de Sa Majesté</p>
         <p class="cartel-detail">Ruthvenville · 5 décembre</p>
-        <p class="cartel-detail">Soumise par Fulbert de la Bretelle</p>
+        <p class="cartel-detail cartel-soumission"><span aria-hidden="true">⚔ </span>Soumise par Fulbert de la Bretelle</p>
         <span class="sr-only">Non homologuée.</span>
       </div>
       <p class="cartel-motif"><span>Motif du refus :</span> Un carrosse ne porte ni titre, ni charge, ni pantalon. Le Juge d&#39;Armes demande qu&#39;on cesse de lui soumettre ce genre de dossier.</p>
@@ -195,7 +195,7 @@
         <span class="cartel-numero">Pièce refusée VI</span>
         <p class="cartel-titre">Professeur Henrick</p>
         <p class="cartel-detail">Warriorland · 11 décembre</p>
-        <p class="cartel-detail">Soumise par Fulbert de la Bretelle</p>
+        <p class="cartel-detail cartel-soumission"><span aria-hidden="true">⚔ </span>Soumise par Fulbert de la Bretelle</p>
         <span class="sr-only">Non homologuée.</span>
       </div>
       <p class="cartel-motif"><span>Motif du refus :</span> Inspecteur Écologique jusqu&#39;à la veille au soir, démis avant la prise. Manquée d&#39;un jour. Boucle d&#39;une laideur administrative, que le Conservatoire expose néanmoins.</p>
