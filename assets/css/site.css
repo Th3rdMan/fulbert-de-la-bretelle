@@ -846,7 +846,7 @@ html:not(.js) .bouton-theme, html:not(.js) .bouton-menu { display: none; }
 .cartel-refus .cartel-identite { padding-right: .85rem; }
 .cartel-refus .cartel-titre { font-size: .86rem; }
 .cartel-refus .cartel-numero { white-space: nowrap; letter-spacing: .14em; }
-.cartel-refus .cartel-soumission { margin-top: 1.4em; }
+.cartel-refus .cartel-soumission { margin-top: .25rem; }
 .cartel-motif {
   margin: 0; padding-left: .85rem; border-left: 1px solid var(--rule);
   font-size: .84rem; line-height: 1.4; font-style: italic; color: var(--ink);
