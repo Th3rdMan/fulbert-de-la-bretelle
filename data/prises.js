@@ -87,4 +87,16 @@ export default [
     image: "assets/img/prise-wb.jpg",
     homologuee: false,
   },
+  {
+    id: "professeur-henrick",
+    numero: "Pièce refusée",
+    nom: "Professeur Henrick",
+    lieu: "Warriorland",
+    date: "11 décembre",
+    tri: "2026-12-11",
+    motif: "Inspecteur Écologique jusqu'à la veille au soir, démis avant la prise. Manquée d'un jour. Boucle d'une laideur administrative, que le Conservatoire expose néanmoins.",
+    soumisPar: "Fulbert de la Bretelle",
+    image: "assets/img/prise-henrick.jpg",
+    homologuee: false,
+  },
 ];
