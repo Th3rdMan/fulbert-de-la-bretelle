@@ -255,5 +255,20 @@ Pendant des mois, mon blason, ma signature et les murs de ce lieu ont porté la 
 Elle complète une collection que j'ai mis des mois à constituer. Un Ordre royal dont la vitrine est vide. Un Conservatoire dont la salle des pièces refusées est mieux fournie que la grande. Et désormais une noblesse approximative reconnue. Je ne possède que des choses qui y sont presque, et je m'en accommode mieux que de la plupart des certitudes qu'on m'a proposées.
 
 Je l'ai accroché au Conservatoire, entre une vitrine vide et la première pièce refusée. C'est l'endroit du Royaume où il est le plus chez lui. Quant à l'honorer approximativement, la Duchesse peut compter sur moi : l'approximation est la seule chose que je fasse avec une précision parfaite.`,
+  },  {
+    id: "ronronniversaire",
+    date: "",
+    titre: "La seule chanson sans victime",
+    chanson: "ronronniversaire",
+    image: "assets/img/chronique-ronronniversaire.jpg",
+    recit: `Personne ne m'avait rien demandé. C'est bien ce qui m'a surpris.
+
+Depuis des mois je chante contre. Contre un Roy qui se croyait Roy, contre un portier devenu monarque, contre ceux qui confondent la Couronne et la tête qui la porte. Ce soir-là, à l'Hôtel Chez Alice, Malcom et Katniss, je suis venu de moi-même, et il n'y avait personne à abattre. Alice fêtait son anniversaire. Elle chante, elle aussi, et elle chante bien, ce que je ne dis pas souvent et jamais deux fois.
+
+J'ai prolongé l'Ambiance de Fête. Rosalia a joué, Alicia Tared a joué, Koshka a joué. On lui a offert un coffre-fort, un disque, une toile de jute. Moi j'avais une chanson et un refrain où la salle crie Miaou. C'est la première fois de ma carrière qu'on me reprend mieux que je ne chante.
+
+Quelques jours plus tard, je les ai naturalisés tous les deux entre deux choppes, elle et son mari. Une taxe, un coup de tampon, et les voilà ruthvènes. J'ai dit à Alice que ça valait second cadeau. Elle a trouvé que le premier était mieux.
+
+Je n'ai moqué personne ce soir-là. Une fois l'an, ça ne me tuera pas.`,
   },
 ];
