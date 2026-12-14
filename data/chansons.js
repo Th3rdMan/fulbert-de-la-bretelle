@@ -742,5 +742,71 @@ Il est arrivé en Ruthvénie sans chaussette,
 Sans un sou, sans un nom, sans la moindre conquête.
 Il règne aujourd'hui, la couronne sur la tête,
 Sur le cœur de nos dames, sans la moindre défaite !`,
+  },  {
+    id: "ronronniversaire",
+    titre: "Ronronniversaire",
+    contexte: `Anniversaire d'Alice Ravenloft, à l'Hôtel « Chez Alice, Malcom et Katniss », le 10 décembre. Fulbert s'est invité de lui-même pour célébrer une consœur de scène.`,
+    dedicataire: "Alice Ravenloft, la Dalaï-LaMiaou",
+    style: "Chanson à boire d'anniversaire, guitare seule puis rythme entraînant, refrain intégralement repris par la salle",
+    sunoId: "be6fdb97-bff9-4ca5-8c18-5553176a0363",
+    lien: "https://suno.com/song/be6fdb97-bff9-4ca5-8c18-5553176a0363",
+    paroles: `Qui fait ronronner les cœurs ?
+Alice ! Alice !
+Qui apporte le bonheur ?
+Alice ! Alice !
+Tavernier, ressers-nous !
+Miaou ! Miaou !
+Tous bourrés, tous debout !
+Miaou ! Miaou !
+Allez, levons tous nos verres !
+Bon anniversaire !
+Ce soir, c'est Alice qu'on sert !
+Bon anniversaire !
+
+Elle a ouvert sa maison,
+On y entre sans façon,
+Sans fortune, sans blason,
+Sans rien d'autre qu'un prénom.
+Alice ! Alice !
+Les parias, les sans-abri,
+Ont tous une place ici,
+Et celui qui n'a plus rien
+Repart le ventre bien plein.
+
+Qui fait ronronner les cœurs ?
+Alice ! Alice !
+Qui apporte le bonheur ?
+Alice ! Alice !
+Tavernier, ressers-nous !
+Miaou ! Miaou !
+Tous bourrés, tous debout !
+Miaou ! Miaou !
+Allez, levons tous nos verres !
+Bon anniversaire !
+Ce soir, c'est Alice qu'on sert !
+Bon anniversaire !
+
+Elle a souri aux puissants,
+Elle a servi les mendiants.
+Pour elle, c'est toujours pareil :
+Un verre, un bon conseil.
+Miaou ! Miaou !
+Elle n'a pas sorti ses crocs,
+Elle garde ça pour plus gros.
+Mais le jour où il viendra,
+On ne le reverra pas.
+
+Qui fait ronronner les cœurs ?
+Alice ! Alice !
+Qui apporte le bonheur ?
+Alice ! Alice !
+Tavernier, ressers-nous !
+Miaou ! Miaou !
+Tous bourrés, tous debout !
+Miaou ! Miaou !
+Allez, levons tous nos verres !
+Bon anniversaire !
+Ce soir, c'est Alice qu'on sert !
+Bon anniversaire !`,
   },
 ];
