@@ -204,6 +204,13 @@ C'est un ordre de chevalerie fondé par Fulbert de la Bretelle, à Port Magmor, 
 Il a pour objet la confiscation des ceintures des puissants, par l'escrime et dans les règles. Une ceinture confisquée n'est ni vendue ni portée en public par un autre que son vainqueur : elle est exposée au Conservatoire de la Ceinture, avec le nom de son ancien propriétaire, afin que nul n'oublie qui l'a perdue.
 
 L'Ordre ne prétend à aucune terre, aucune rente, aucun privilège. Il prétendait à la reconnaissance, et il l'a obtenue.`,
+    // Section « Les Origines », entre la Charte et le Code (paragraphes
+    // séparés par une ligne vide).
+    origines: `On m'a renvoyé de mon école d'escrime le matin de l'examen, devant les autres, pour avoir eu l'audace de dégrafer la ceinture de mon professeur. L'Ordre tout entier vient de là.
+
+Je l'ai fondé bien plus tard, en une nuit blanche au Castel Bretelle, peu après ma destitution. Ses statuts tiennent au dos de l'annonce qui me retirait ma charge : il restait de la place, et je n'aime pas le gâchis.
+
+Son premier rang s'appelle Recalé, parce qu'il fallait bien que quelqu'un accueille ceux qu'on avait refusés ailleurs. On m'a chassé pour une boucle. Le Roy m'a anobli pour la même.`,
     // Bloc « Le noviciat », affiché sous les rangs.
     noviciat: `On entre Recalé. On devient Tient-ses-Chausses en se battant sans perdre la sienne. On est fait Chevalier au nom du Roi sur une prise homologuée, contre un adversaire défié en public. La durée du noviciat appartient au Grand Maître, qui n'a de comptes à rendre qu'à la Couronne.`,
     code: [

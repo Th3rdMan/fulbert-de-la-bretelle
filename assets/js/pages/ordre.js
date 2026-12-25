@@ -1,4 +1,4 @@
-import { monterPage, site, esc, avisBaron, avecLettrine } from "../app.js";
+import { monterPage, site, esc, paragraphes, avisBaron, avecLettrine } from "../app.js";
 import { filet, fleuron } from "../ornements.js";
 import membres from "../../../data/membres-ordre.js";
 import rangs, { horsRangs } from "../../../data/rangs.js";
@@ -30,6 +30,11 @@ export const rendre = () => `
       <div class="mesure">${avecLettrine(o.charte)}</div>
     </div>
   </section>
+
+  ${o.origines ? `<section class="section apparait" aria-labelledby="titre-origines">
+    <div class="titre-section">${fleuron()}<h2 id="titre-origines">Les Origines</h2></div>
+    <div class="mesure">${paragraphes(o.origines)}</div>
+  </section>` : ""}
 
   <section class="section apparait" aria-labelledby="titre-code">
     <div class="titre-section">${fleuron()}<h2 id="titre-code">Le Code</h2></div>
