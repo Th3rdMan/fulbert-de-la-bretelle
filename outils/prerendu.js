@@ -52,7 +52,6 @@ const carteImports = JSON.stringify(
 
 const FICHIERS = {
   accueil: "index.html",
-  chroniques: "chroniques.html",
   repertoire: "repertoire.html",
   musee: "musee.html",
   trophees: "salle-des-trophees.html",

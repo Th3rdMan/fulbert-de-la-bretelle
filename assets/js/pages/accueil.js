@@ -1,6 +1,5 @@
 import { monterPage, site, esc, paragraphes, PAGES } from "../app.js";
 import { filet, fleuron } from "../ornements.js";
-import chroniques from "../../../data/chroniques.js";
 import chansons from "../../../data/chansons.js";
 import titres from "../../../data/titres.js";
 import distinctions from "../../../data/distinctions.js";
@@ -20,7 +19,6 @@ const deculottages = () => {
   return `${tete}, ${homol}`;
 };
 const gabarit = (t) => (t ? t.replace("{deculottages}", deculottages()) : t);
-const nouvelles = chroniques.slice(-3).reverse();
 const derniere = chansons[chansons.length - 1];
 
 export const rendre = () => `
@@ -91,26 +89,9 @@ export const rendre = () => `
       .join("")}
   </section>
 
-  <div class="deux-colonnes section">
-    <section class="apparait" aria-labelledby="titre-nouvelles">
-      <div class="titre-section">${fleuron()}<h2 id="titre-nouvelles">Dernières nouvelles</h2></div>
-      <ul class="liste-nouvelles">
-        ${nouvelles
-          .map(
-            (c) => `<li>
-              ${c.date ? `<p class="surtitre">${esc(c.date)}</p>` : ""}
-              <h3><a href="chroniques.html#${esc(c.id)}">${esc(c.titre)}</a></h3>
-              <p>${esc(resume(c.recit))}</p>
-            </li>`
-          )
-          .join("")}
-      </ul>
-      <p><a class="lien-fleche" href="chroniques.html">Toutes les chroniques</a></p>
-    </section>
-
     ${
       derniere
-        ? `<section class="carte-chanson apparait" aria-labelledby="titre-chanson">
+        ? `<section class="carte-chanson section apparait" aria-labelledby="titre-chanson">
       <div class="titre-section">${fleuron()}<h2 id="titre-chanson">Dernière chanson</h2></div>
       <p class="surtitre">${esc(derniere.style || "Chanson")}</p>
       <h3>${esc(derniere.titre)}</h3>
@@ -119,7 +100,6 @@ export const rendre = () => `
     </section>`
         : ""
     }
-  </div>
 
   ${filet()}
 
@@ -128,7 +108,7 @@ export const rendre = () => `
       ${PAGES.filter((p) => p.cle !== "accueil")
         .map(
           (p, i) => `<a href="${p.href}">
-            <span class="numero">${["I", "II", "III", "IV", "V", "VI"][i]}</span>
+            <span class="numero">${["I", "II", "III", "IV", "V"][i]}</span>
             <h3>${esc(p.titre)}</h3>
             <p>${esc(site.sommaire[p.cle] || "")}</p>
           </a>`

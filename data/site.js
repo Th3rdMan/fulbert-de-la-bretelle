@@ -14,7 +14,6 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
 
   // Sommaire de l'accueil : une ligne de description par page.
   sommaire: {
-    chroniques: "Ma carrière, de l'auberge du Rhum à ranger jusqu'à aujourd'hui.",
     repertoire: "Mes chansons, leurs raisons d'être, leurs paroles.",
     musee: "La collection de l'Ordre et la Galerie Royale. Visite libre.",
     ordre: "La charte, le code, et une place pour vous.",
@@ -38,7 +37,6 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
   // c'est le portrait (images.portrait) qui s'affiche.
   partage: {
     accueil: { description: "Le site de Fulbert de la Bretelle, noble ruthvène, escrimeur et barde. Le ridicule se mérite." },
-    chroniques: { description: "Ma carrière, de l'auberge du Rhum à ranger aux cent étages de la Grande Termitière." },
     repertoire: { description: "Mes chansons : pour qui, pourquoi, les paroles et de quoi les écouter." },
     musee: { description: "Le Conservatoire de la Ceinture. Entrée libre, coupole peinte, deux salles. La collection commence bientôt." },
     trophees: { description: "La Salle des Trophées du Conservatoire de la Ceinture : ceintures confisquées, vitrines réservées et prises refusées." },
@@ -206,6 +204,13 @@ C'est un ordre de chevalerie fondé par Fulbert de la Bretelle, à Port Magmor, 
 Il a pour objet la confiscation des ceintures des puissants, par l'escrime et dans les règles. Une ceinture confisquée n'est ni vendue ni portée en public par un autre que son vainqueur : elle est exposée au Conservatoire de la Ceinture, avec le nom de son ancien propriétaire, afin que nul n'oublie qui l'a perdue.
 
 L'Ordre ne prétend à aucune terre, aucune rente, aucun privilège. Il prétendait à la reconnaissance, et il l'a obtenue.`,
+    // Section « Les Origines », entre la Charte et le Code (paragraphes
+    // séparés par une ligne vide).
+    origines: `On m'a renvoyé de mon école d'escrime le matin de l'examen, devant les autres, pour avoir eu l'audace de dégrafer la ceinture de mon professeur. L'Ordre tout entier vient de là.
+
+Je l'ai fondé bien plus tard, en une nuit blanche au Castel Bretelle, peu après ma destitution. Ses statuts tiennent au dos de l'annonce qui me retirait ma charge : il restait de la place, et je n'aime pas le gâchis.
+
+Son premier rang s'appelle Recalé, parce qu'il fallait bien que quelqu'un accueille ceux qu'on avait refusés ailleurs. On m'a chassé pour une boucle. Le Roy m'a anobli pour la même.`,
     // Bloc « Le noviciat », affiché sous les rangs.
     noviciat: `On entre Recalé. On devient Tient-ses-Chausses en se battant sans perdre la sienne. On est fait Chevalier au nom du Roi sur une prise homologuée, contre un adversaire défié en public. La durée du noviciat appartient au Grand Maître, qui n'a de comptes à rendre qu'à la Couronne.`,
     code: [

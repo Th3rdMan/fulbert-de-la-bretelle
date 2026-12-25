@@ -7,7 +7,6 @@ import { filet, icones, lettrine } from "./ornements.js";
 
 export const PAGES = [
   { cle: "accueil", href: "index.html", titre: "Accueil" },
-  { cle: "chroniques", href: "chroniques.html", titre: "Chroniques" },
   { cle: "repertoire", href: "repertoire.html", titre: "Le Répertoire" },
   { cle: "musee", href: "musee.html", titre: "Le Conservatoire" },
   { cle: "ordre", href: "ordre.html", titre: "L'Ordre" },

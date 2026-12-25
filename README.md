@@ -9,7 +9,6 @@ Tout le contenu éditorial est dans `data/`. On n'édite jamais le HTML.
 
 | Pour…                              | Éditer                  |
 |------------------------------------|-------------------------|
-| Ajouter une chronique              | `data/chroniques.js` (à la fin du tableau) |
 | Ajouter une chanson                | `data/chansons.js` (en tête : elle devient « dernière chanson ») |
 | Exposer une ceinture confisquée    | `data/ceintures.js` |
 | Ajouter une image au Cabinet (portrait, armes, biens) | `data/galerie.js` (fichier image dans `assets/img/` ou URL) |
