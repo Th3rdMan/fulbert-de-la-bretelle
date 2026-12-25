@@ -57,7 +57,7 @@ export default [
   },
   {
     categorie: "exploits",
-    titre: "{deculottages}",  // calculé depuis data/prises.js (« Cinq déculottages, aucun homologué »)
+    titre: "{deculottages}",  // calculé depuis data/prises.js et data/ceintures.js (« Sept déculottages, un homologué »)
     actuel: true,
   },
   {

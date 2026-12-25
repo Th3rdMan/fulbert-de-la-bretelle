@@ -17,7 +17,7 @@ export default {
     trophees: {
       section: "La Salle des Trophées",
       // {N} : nombre de prises non homologuées, calculé (« Cinq »).
-      texte: "{N} fois il a fait tomber des chausses, et pas une ne compte. Moi, je mords, et ça compte toujours.",
+      texte: "{N} fois il a fait tomber des chausses pour rien. Ce qui compte est sous verre, et il en parle à tout le monde. Moi, je mords, et ça compte toujours.",
     },
     ordre: {
       section: "L'Ordre Royal de la Ceinture",

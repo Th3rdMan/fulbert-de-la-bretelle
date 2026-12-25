@@ -38,7 +38,7 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
   partage: {
     accueil: { description: "Le site de Fulbert de la Bretelle, noble ruthvène, escrimeur et barde. Le ridicule se mérite." },
     repertoire: { description: "Mes chansons : pour qui, pourquoi, les paroles et de quoi les écouter." },
-    musee: { description: "Le Conservatoire de la Ceinture. Entrée libre, coupole peinte, deux salles. La collection commence bientôt." },
+    musee: { description: "Le Conservatoire de la Ceinture. Entrée libre, coupole peinte, deux salles. La collection a commencé." },
     trophees: { description: "La Salle des Trophées du Conservatoire de la Ceinture : ceintures confisquées, vitrines réservées et prises refusées." },
     "galerie-royale": { description: "La Galerie Royale du Conservatoire de la Ceinture : l'Histoire de Ruthvénie vue par Fulbert de la Bretelle, sans la moindre impartialité.", image: "https://i.ibb.co/kgHwCpR6/Statue-de-Wenceslas-et-plaque-de-bronze.png" },
     ordre: { description: "L'Ordre Royal de la Ceinture : charte, blason, code et appel à candidatures.", image: "https://i.ibb.co/XZZqKWYY/blason-culotte-512.png" },
@@ -107,15 +107,15 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
         titre: "Les salles",
         // Ligne sous le nom de chaque porte. {exposees}, {refusees} et
         // {oeuvres} sont calculés (data/ceintures.js, data/prises.js,
-        // data/galerie-royale.js).
-        trophees: "Ceintures des puissants et salle annexe. Pièces exposées : {exposees}. Prises refusées : {refusees}.",
+        // data/galerie-royale.js). \n : retour à la ligne.
+        trophees: "Ceintures des puissants et salle annexe.\nPièces exposées : {exposees}. Prises refusées : {refusees}.",
         galerieRoyale: "L'Histoire du Royaume, telle que l'artiste l'a vue. Œuvres exposées : {oeuvres}.",
         entrer: "Entrer",
       },
       infos: {
         titre: "Informations pratiques",
         lignes: [
-          { libelle: "Entrée", texte: "Libre. Le Conservatoire ne fait pas payer ce qu'il n'a pas encore." },
+          { libelle: "Entrée", texte: "Libre. Le Conservatoire ne fait pas payer ce qu'il a pris sans payer." },
           { libelle: "Horaires", texte: "Tous les jours, de l'ouverture du Conservateur à sa fermeture. Fermé les jours de procès." },
           { libelle: "Adresse", texte: "Ruthvénie. L'adresse exacte est communiquée aux visiteurs qui insistent." },
           { libelle: "Vestiaire", texte: "Les ceintures des visiteurs y sont gardées. Le Conservatoire ne s'engage pas à les rendre." },
