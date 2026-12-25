@@ -23,7 +23,7 @@ export default [
     technique: "Pierre de récupération",
     date: "décembre",
     tri: "2026-12-07",
-    image: "https://i.ibb.co/kgHwCpR6/Statue-de-Wenceslas-et-plaque-de-bronze.png",
+    image: "assets/img/statue-wenceslas.jpg",
     legende: `Le couronné est saisi en pleine action : le bras pointe l'invisible aux yeux des autres, le regard fixe l'horizon d'un air nostalgique, le manteau au vent prie pour être arraché à cette scène. Rien ne manque au monument, sinon le mouvement.
 
 Le cheval, lui, a déjà renoncé. On ignore à quel moment exactement. Les témoins consultés situent la chose quelque part entre la première proclamation et la quatrième.
