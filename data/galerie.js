@@ -79,5 +79,12 @@ export default [
     legende: "Entrée libre. Monsieur le Baron garde la porte, ce qui revient au même.",
     categorie: "Mes lieux",
     alt: "Le Conservatoire de la Ceinture au coucher du soleil : fronton à l'écusson de la ceinture entre deux kanards dorés, coupole, vitrines de part et d'autre de la porte ouverte, et un kanard blanc couronné assis sur les marches.",
+  },  {
+    id: "boucle-qui-chante",
+    src: "assets/img/boucle-qui-chante.jpg",
+    titre: "La Boucle qui Chante",
+    legende: "Le premier bar de ma chaîne, à Tribunal Cybermondial. J'en veux un dans chaque ville ; il ne me reste plus qu'à ouvrir toutes les autres.",
+    categorie: "Mes lieux",
+    alt: "Enseigne de bois suspendue à une potence de fer forgé : une ceinture de cuir à boucle dorée tendue de cordes comme une lyre, entourée de notes de musique, au-dessus du nom « La Boucle qui Chante » et d'une fleur de lys.",
   },
 ];
