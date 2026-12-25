@@ -14,7 +14,6 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
 
   // Sommaire de l'accueil : une ligne de description par page.
   sommaire: {
-    chroniques: "Ma carrière, de l'auberge du Rhum à ranger jusqu'à aujourd'hui.",
     repertoire: "Mes chansons, leurs raisons d'être, leurs paroles.",
     musee: "La collection de l'Ordre et la Galerie Royale. Visite libre.",
     ordre: "La charte, le code, et une place pour vous.",
@@ -38,7 +37,6 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
   // c'est le portrait (images.portrait) qui s'affiche.
   partage: {
     accueil: { description: "Le site de Fulbert de la Bretelle, noble ruthvène, escrimeur et barde. Le ridicule se mérite." },
-    chroniques: { description: "Ma carrière, de l'auberge du Rhum à ranger aux cent étages de la Grande Termitière." },
     repertoire: { description: "Mes chansons : pour qui, pourquoi, les paroles et de quoi les écouter." },
     musee: { description: "Le Conservatoire de la Ceinture. Entrée libre, coupole peinte, deux salles. La collection commence bientôt." },
     trophees: { description: "La Salle des Trophées du Conservatoire de la Ceinture : ceintures confisquées, vitrines réservées et prises refusées." },
