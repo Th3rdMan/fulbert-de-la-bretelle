@@ -23,7 +23,7 @@ const porte = (cle, cleTexte, motif) => {
           <span class="porte-motif">${motif}</span>
           <span class="porte-entrer">${esc(e.portes.entrer)}</span>
         </span>
-        <span class="porte-legende">${esc(remplir(e.portes[cleTexte]))}</span>
+        <span class="porte-legende">${esc(remplir(e.portes[cleTexte])).replace(/\n/g, "<br>")}</span>
       </a>
     </li>`;
 };

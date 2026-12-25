@@ -18,7 +18,7 @@ export const horsRangs = [
   {
     nom: "Vitrine d'Honneur",
     nature: "Distinction, non un rang",
-    texte: "Pour une ceinture prise sur une tête couronnée : roi, khan, président. Elle est vide, et elle le restera tant qu'il faudra.",
+    texte: "Pour une ceinture prise sur toute personne portant un titre ou une charge officielle. Elle n'est plus vide.",
   },
   {
     nom: "Gardien des Vitrines",

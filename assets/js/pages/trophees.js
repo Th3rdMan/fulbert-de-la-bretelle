@@ -59,6 +59,7 @@ const vitrine = (piece, i) => {
       <p class="cartel-titre">Ceinture de ${esc(piece.porteur)}</p>
       <p class="cartel-detail">${esc(piece.titre)}${piece.lieu ? `. Confisquée à ${esc(piece.lieu)}` : ""}.</p>
       ${piece.description ? `<p class="cartel-detail">${esc(piece.description)}</p>` : ""}
+      ${piece.recit ? `<p class="cartel-recit">${esc(piece.recit)}</p>` : ""}
     </div>
   </li>`;
 };

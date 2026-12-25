@@ -3,7 +3,8 @@ import { filet, fleuron } from "../ornements.js";
 import chansons from "../../../data/chansons.js";
 import titres from "../../../data/titres.js";
 import distinctions from "../../../data/distinctions.js";
-import { prisesTotal, prisesHomologuees, enLettres } from "../decompte.js";
+import ceintures from "../../../data/ceintures.js";
+import { prisesTotal, piecesExposees, enLettres } from "../decompte.js";
 
 const resume = (texte, max = 150) => {
   const premier = texte.trim().split(/\n\s*\n/)[0];
@@ -11,9 +12,10 @@ const resume = (texte, max = 150) => {
 };
 
 // {deculottages} dans un titre (data/titres.js) : décompte calculé depuis
-// data/prises.js, accordé en toutes lettres.
+// data/prises.js et data/ceintures.js (une ceinture exposée compte pour un
+// déculottage homologué), accordé en toutes lettres.
 const deculottages = () => {
-  const n = prisesTotal, h = prisesHomologuees;
+  const n = prisesTotal + ceintures.length, h = piecesExposees;
   const tete = n === 0 ? "Aucun déculottage" : `${enLettres(n, { majuscule: true })} déculottage${n > 1 ? "s" : ""}`;
   const homol = h === 0 ? "aucun homologué" : `${enLettres(h)} homologué${h > 1 ? "s" : ""}`;
   return `${tete}, ${homol}`;
