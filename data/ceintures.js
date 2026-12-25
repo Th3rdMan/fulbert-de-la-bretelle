@@ -10,6 +10,8 @@
 //   porteur: "Capitaine X",             // l'ancien propriétaire
 //   titre: "Capitaine du port de Y",    // le titre ou la charge qui le rendait éligible
 //   lieu: "Quai de Port Magmor",
+//   confisqueePar: "Fulbert de la Bretelle", // facultatif : chevalier vainqueur,
+//                                    // affiché sur le cartel (« ⚔ Confisquée par … »)
 //   description: "Cuir fauve, boucle de laiton ciselée.",
 //   recit: "Trois passes, une feinte, il n'a rien vu venir.",  // facultatif
 //   image: "https://…",                 // facultatif
@@ -22,6 +24,7 @@ export default [
     porteur: "Keera R.",
     titre: "Duchesse de Ruthvénie",
     lieu: "Ruthvénie",
+    confisqueePar: "Fulbert de la Bretelle",
     description: "Cuir sombre à coutures d'orange, plaque de laiton brossé, deux veines de lumière bleue qui n'ont pas cessé de battre une fois la boucle ôtée.",
     recit: "Elle a tenu toute la soirée. Je l'ai fait marcher, son souffle s'est cassé avant sa garde, et la mesure s'est refermée. J'ai pris mon temps pour la défaire. Première pièce de la vitrine d'honneur, et je ne suis toujours pas certain d'avoir gagné.",
     image: "assets/img/ceinture-keera-r.jpg",

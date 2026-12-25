@@ -15,7 +15,7 @@ const pieces = [
   ...ceintures,
   ...prises
     .filter((p) => p.homologuee)
-    .map((p) => ({ id: p.id, porteur: p.nom, titre: p.numero, lieu: p.lieu, date: p.date, image: p.image })),
+    .map((p) => ({ id: p.id, porteur: p.nom, titre: p.numero, lieu: p.lieu, date: p.date, image: p.image, confisqueePar: p.soumisPar })),
 ];
 // Salle annexe : de la plus ancienne à la plus récente d'après « tri »
 // (AAAA-MM-JJ ; à date égale, l'ordre du fichier est conservé). Le chiffre
@@ -57,7 +57,12 @@ const vitrine = (piece, i) => {
     <div class="cartel">
       <span class="cartel-numero">N° ${n}${piece.date ? ` · ${esc(piece.date)}` : ""}</span>
       <p class="cartel-titre">Ceinture de ${esc(piece.porteur)}</p>
-      <p class="cartel-detail">${esc(piece.titre)}${piece.lieu ? `. Confisquée à ${esc(piece.lieu)}` : ""}.</p>
+      ${
+        piece.confisqueePar
+          ? `<p class="cartel-detail cartel-titre-porteur"><strong>${esc(piece.titre)}</strong></p>
+      <p class="cartel-detail cartel-soumission"><span aria-hidden="true">⚔ </span>Confisquée par ${esc(piece.confisqueePar)}</p>`
+          : `<p class="cartel-detail">${esc(piece.titre)}${piece.lieu ? `. Confisquée à ${esc(piece.lieu)}` : ""}.</p>`
+      }
       ${piece.description ? `<p class="cartel-detail">${esc(piece.description)}</p>` : ""}
       ${piece.recit ? `<p class="cartel-recit">${esc(piece.recit)}</p>` : ""}
     </div>
