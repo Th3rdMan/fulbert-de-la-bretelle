@@ -58,6 +58,13 @@ export default [
     alt: "Médaille de bronze doré frappée d'une poignée de mains sous une fleur de lys, dans une couronne de laurier, suspendue à un ruban vert et rouge sur un velours cramoisi.",
   },
   {
+    id: "pastille-du-bonheur",
+    src: "assets/img/pastille-du-bonheur.png",
+    titre: "La Pastille du Bonheur",
+    legende: "Décernée par Alice Ravenloft, Commissaire du Bonheur, pour le rire apporté par mes chansons. Je la porte comme preuve que l'inutile finit par servir.",
+    alt: "Médaille ronde en émail bleu représentant un visage souriant aux yeux plissés, cerclée d'un simple anneau d'or usé, posée sur un velours cramoisi.",
+  },
+  {
     id: "castel",
     src: "https://i.ibb.co/kg1hv3GW/Le-Castel-Bretelle-au-coucher-du-soleil.png",
     titre: "Le Castel Bretelle",

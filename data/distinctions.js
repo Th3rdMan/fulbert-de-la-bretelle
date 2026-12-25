@@ -41,5 +41,13 @@ export default [
     image: "assets/img/icone-noblesse-approximative.gif",
     motif: `Remis au lendemain de l'anoblissement royal, pour une contribution passée, présente et future à la culture, au commerce de ceintures et au rayonnement du Royaume.`,
     commentaire: `À honorer approximativement. C'est la seule chose que je fasse avec une précision parfaite.`,
+  },  {
+    id: "pastille-du-bonheur",
+    nom: "Pastille du Bonheur",
+    decernee_par: "Alice Ravenloft, Commissaire du Bonheur",
+    date: "",
+    motif: `Pour le rire et la joie apportés autour de lui par sa musique. La récompense n'avait presque jamais quitté les Kralandais avant cette remise.`,
+    commentaire: `Je ne l'avais pas demandée. Je l'ai acceptée très vite. C'est la première fois qu'on me donne quelque chose au lieu que j'aille le prendre.`,
+    image: "assets/img/pastille-du-bonheur-icone.gif",
   },
 ];
