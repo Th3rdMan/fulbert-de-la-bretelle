@@ -769,6 +769,12 @@ html:not(.js) .bouton-theme, html:not(.js) .bouton-menu { display: none; }
   color: var(--or-clair); opacity: .8;
 }
 .vitrine-libre .vitrine-socle { bottom: 16%; }
+/* Pièce présentée par sa carte (cadre doré et plaque déjà dessinés) : elle
+   occupe toute la largeur de la vitrine, sans socle, et n'est jamais rognée. */
+.vitrine-carte .vitrine-piece { width: 94%; }
+/* Salle I : trois vitrines par rangée, une seule colonne sur mobile. */
+.salle:not(.salle-annexe) .vitrines { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 48rem) { .salle:not(.salle-annexe) .vitrines { grid-template-columns: 1fr; max-width: 22rem; margin-inline: auto; } }
 
 /* --- Musée : Salle annexe ----------------------------------------------- */
 

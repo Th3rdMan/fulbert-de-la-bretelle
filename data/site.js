@@ -85,7 +85,7 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
     // salle grandit d'elle-même : chaque ceinture (data/ceintures.js) ou
     // prise homologuée (data/prises.js) occupe une vitrine, et ces
     // emplacements libres restent toujours à la suite.
-    emplacementsLibres: 3,
+    emplacementsLibres: 2,
 
     surtitre: "Ruthvénie",
     titre: "Le Conservatoire de la Ceinture",

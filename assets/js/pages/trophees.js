@@ -46,11 +46,11 @@ const vitrine = (piece, i) => {
   const visuel = piece.image
     ? `<img src="${esc(piece.image)}" alt="Ceinture de ${esc(piece.porteur)}" loading="lazy">`
     : ceinture();
-  return `<li class="vitrine apparait" id="${esc(piece.id)}">
+  return `<li class="vitrine${piece.image ? " vitrine-carte" : ""} apparait" id="${esc(piece.id)}">
     <div class="vitrine-caisse">
       <div class="vitrine-interieur">
         <div class="vitrine-piece">${visuel}</div>
-        <div class="vitrine-socle">${socle()}</div>
+        ${piece.image ? "" : `<div class="vitrine-socle">${socle()}</div>`}
       </div>
     </div>
     <div class="vitrine-pied" aria-hidden="true"></div>
