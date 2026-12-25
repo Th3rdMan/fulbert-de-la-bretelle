@@ -59,7 +59,7 @@ export default [
   },
   {
     id: "pastille-du-bonheur",
-    src: "assets/img/pastille-du-bonheur.png",
+    src: "assets/img/pastille-du-bonheur.jpg",
     titre: "La Pastille du Bonheur",
     legende: "Décernée par Alice Ravenloft, Commissaire du Bonheur, pour le rire apporté par mes chansons. Je la porte comme preuve que l'inutile finit par servir.",
     alt: "Médaille ronde en émail bleu représentant un visage souriant aux yeux plissés, cerclée d'un simple anneau d'or usé, posée sur un velours cramoisi.",
