@@ -745,7 +745,9 @@ Sur le cœur de nos dames, sans la moindre défaite !`,
   },  {
     id: "ronronniversaire",
     titre: "Ronronniversaire",
-    contexte: `Anniversaire d'Alice Ravenloft, à l'Hôtel « Chez Alice, Malcom et Katniss », le 10 décembre. Fulbert s'est invité de lui-même pour célébrer une consœur de scène.`,
+    contexte: `Anniversaire d'Alice Ravenloft, à l'Hôtel « Chez Alice, Malcom et Katniss », le 10 décembre. Personne ne m'avait rien demandé : je suis venu de moi-même célébrer une consœur de scène, qui chante bien, ce que je ne dis pas souvent et jamais deux fois.
+
+Pour une fois, il n'y avait personne à abattre. Rosalia, Alicia Tared et Koshka ont joué ; moi, j'avais un refrain où la salle crie Miaou, et c'est la première fois qu'on me reprend mieux que je ne chante. Quelques jours plus tard, j'ai naturalisé ruthvènes Alice et son mari, entre deux choppes. Je n'ai moqué personne ce soir-là. Une fois l'an, ça ne me tuera pas.`,
     dedicataire: "Alice Ravenloft, la Dalaï-LaMiaou",
     style: "Chanson à boire d'anniversaire, guitare seule puis rythme entraînant, refrain intégralement repris par la salle",
     sunoId: "be6fdb97-bff9-4ca5-8c18-5553176a0363",
