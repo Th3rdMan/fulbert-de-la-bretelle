@@ -34,7 +34,7 @@ export default [
     titre: "Ma carte Paninaar",
     legende: "Je ne sais pas qui a tenu le crayon, mais il a mis au bout de ma lame exactement ce qu'il fallait : quelque chose qui grimace.",
     lien: { url: "https://metord.tech/paninaar/", texte: "Voir Paninaar" },
-    alt: "Carte de collection gravée et colorée : Fulbert de la Bretelle, chapeau à large bord et plume rose, pourpoint bleu fleurdelisé, brandissant une rapière à la pointe de laquelle est embrochée une créature ronde et grimaçante, au milieu de roses rouges et de mains tendues vers lui.",
+    alt: "Carte de collection gravée et colorée : Fulbert de la Bretelle, chapeau à large bord et plume rose, pourpoint bleu fleurdelisé, brandissant une rapière à la pointe de laquelle est embrochée une créature ronde et grimaçante, au milieu de roses rose vif et de mains tendues vers lui.",
   },
   {
     id: "blason",
