@@ -13,7 +13,7 @@ export const badges = {
   "Mes lieux": [
     {
       lien: "https://metord.tech/naar-advisor/annuaire/b/ruthvenville-4-2",
-      image: "https://metord.tech/b/si.png",
+      image: "https://metord.tech/d/si.png",
       alt: "Fiche Naar Advisor de mes établissements à Ruthvenville",
     },
   ],
