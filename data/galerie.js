@@ -3,6 +3,7 @@
 // main n'y vont pas : elles sont au Conservatoire (data/galerie-royale.js,
 // et la fresque de la coupole dans data/site.js, musee.entree.coupole).
 // alt : description de l'image pour les lecteurs d'écran (obligatoire).
+// lien : facultatif, { url, texte } ; lien ajouté à la fin de la légende.
 // categorie : facultatif. Les images sans catégorie s'affichent en premier ;
 // chaque catégorie forme ensuite une section titrée, dans l'ordre où elle
 // apparaît pour la première fois dans ce tableau.
@@ -32,6 +33,7 @@ export default [
     src: "assets/img/carte-paninaar.webp",
     titre: "Ma carte Paninaar",
     legende: "Je ne sais pas qui a tenu le crayon, mais il a mis au bout de ma lame exactement ce qu'il fallait : quelque chose qui grimace.",
+    lien: { url: "https://metord.tech/paninaar/", texte: "Voir Paninaar" },
     alt: "Carte de collection gravée et colorée : Fulbert de la Bretelle, chapeau à large bord et plume rose, pourpoint bleu fleurdelisé, brandissant une rapière à la pointe de laquelle est embrochée une créature ronde et grimaçante, au milieu de roses rouges et de mains tendues vers lui.",
   },
   {

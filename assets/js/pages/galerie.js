@@ -21,12 +21,17 @@ function groupes() {
   return ordre.map((categorie) => ({ categorie, images: parCategorie.get(categorie) }));
 }
 
+// Légende, suivie du lien facultatif de l'entrée.
+const legende = (g) =>
+  esc(g.legende) +
+  (g.lien ? ` <a href="${esc(g.lien.url)}" target="_blank" rel="noopener">${esc(g.lien.texte)}</a>` : "");
+
 const vignette = (g) => `<li class="apparait" id="${esc(g.id)}">
         <figure>
           <button type="button" data-index="${g.index}" aria-label="Agrandir : ${esc(g.titre)}">
             <img src="${esc(g.src)}" alt="${esc(g.alt)}" loading="lazy"${g.pixel ? ' class="pixel"' : ""}>
           </button>
-          <figcaption><strong>${esc(g.titre)}</strong><span>${esc(g.legende)}</span></figcaption>
+          <figcaption><strong>${esc(g.titre)}</strong><span>${legende(g)}</span></figcaption>
         </figure>
       </li>`;
 
@@ -78,7 +83,7 @@ export function apres() {
       img.alt = g.alt;
       img.className = g.pixel ? "pixel" : "";
       dialogue.querySelector("figcaption strong").textContent = g.titre;
-      dialogue.querySelector("figcaption span").textContent = g.legende;
+      dialogue.querySelector("figcaption span").innerHTML = legende(g);
       declencheur = b;
       dialogue.showModal();
     });
