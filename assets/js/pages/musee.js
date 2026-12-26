@@ -1,7 +1,7 @@
 // L'Entrée du Conservatoire de la Ceinture (musee.html) : vestibule,
 // coupole peinte, portes des deux salles, informations pratiques et plan.
 import { monterPage, site, baron, esc } from "../app.js";
-import { filet, fleuron, ceinture, socle } from "../ornements.js";
+import { filet, fleuron } from "../ornements.js";
 import { piecesExposees, prisesRefusees } from "../decompte.js";
 import { plan, ESPACES } from "../conservatoire.js";
 import galerieRoyale from "../../../data/galerie-royale.js";
@@ -14,13 +14,13 @@ const e = m.entree;
 const valeurs = { exposees: piecesExposees, refusees: prisesRefusees, oeuvres: galerieRoyale.length };
 const remplir = (t) => t.replace(/\{(\w+)\}/g, (tout, k) => (k in valeurs ? valeurs[k] : tout));
 
-const porte = (cle, cleTexte, motif) => {
+const porte = (cle, cleTexte) => {
   const s = ESPACES.find((x) => x.cle === cle);
   return `<li class="porte apparait">
       <a href="${s.href}">
         <span class="porte-fronton nom-grave">${esc(s.nom)}</span>
         <span class="porte-baie" aria-hidden="true">
-          <span class="porte-motif">${motif}</span>
+          <img class="porte-fond" src="${esc(e.portes.fonds[cleTexte])}" alt="" loading="lazy" decoding="async">
           <span class="porte-entrer">${esc(e.portes.entrer)}</span>
         </span>
         <span class="porte-legende">${esc(remplir(e.portes[cleTexte])).replace(/\n/g, "<br>")}</span>
@@ -52,8 +52,8 @@ export const rendre = () => `
   <section class="section portes-section" aria-labelledby="titre-portes">
     <div class="titre-section">${fleuron()}<h2 id="titre-portes">${esc(e.portes.titre)}</h2></div>
     <ul class="portes">
-      ${porte("trophees", "trophees", ceinture())}
-      ${porte("galerie-royale", "galerieRoyale", `<span class="porte-socle">${socle()}</span>`)}
+      ${porte("trophees", "trophees")}
+      ${porte("galerie-royale", "galerieRoyale")}
     </ul>
   </section>
 

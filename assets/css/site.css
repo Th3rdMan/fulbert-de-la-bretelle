@@ -931,11 +931,23 @@ h1.nom-grave {
   content: ""; position: absolute; left: -3px; right: -3px; bottom: 0; height: 6px;
   background: linear-gradient(180deg, var(--or), color-mix(in srgb, var(--or) 45%, #000));
 }
-.porte-motif { width: 46%; color: var(--or-clair); opacity: .75; margin-bottom: 1rem; transition: opacity .3s; }
-.porte-motif svg { width: 100%; height: auto; display: block; }
-.porte-socle { display: block; height: 1.4rem; }
-.porte-socle svg { height: 100%; }
+/* la salle aperçue par la porte ouverte */
+.porte-fond {
+  position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0;
+  object-fit: cover; object-position: 50% 40%;
+  filter: brightness(.82) saturate(.95);
+  transition: transform .6s ease, filter .4s ease;
+}
+/* pénombre du chambranle et du seuil, pour que « Entrer » reste lisible */
+.porte-baie::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    radial-gradient(ellipse 85% 70% at 50% 45%, transparent 55%, rgb(0 0 0 / .45)),
+    linear-gradient(180deg, transparent 55%, rgb(8 6 4 / .78));
+}
+.porte-baie::after { z-index: 2; }
 .porte-entrer {
+  position: relative; z-index: 2; background: rgb(10 8 6 / .55); backdrop-filter: blur(2px);
   font-family: var(--f-titre); font-size: .7rem; letter-spacing: .26em; text-transform: uppercase;
   color: var(--or-clair); border: 1px solid color-mix(in srgb, var(--or-clair) 60%, transparent); padding: .3rem .8rem;
 }
@@ -943,7 +955,7 @@ h1.nom-grave {
   transform: translateY(-3px);
   box-shadow: 0 0 0 5px var(--bg), 0 0 0 6px var(--or), inset 0 0 30px rgb(0 0 0 / .4), 0 14px 30px -12px rgb(0 0 0 / .5);
 }
-.porte a:hover .porte-motif { opacity: 1; }
+.porte a:hover .porte-fond, .porte a:focus-visible .porte-fond { transform: scale(1.05); filter: brightness(1) saturate(1); }
 .porte a:focus-visible { outline: none; }
 .porte a:focus-visible .porte-fronton { outline: 2px solid var(--focus); outline-offset: 3px; }
 .porte-legende { margin-top: 1rem; text-align: center; font-style: italic; color: var(--ink-soft); font-size: .95rem; max-width: 18rem; }
@@ -951,7 +963,7 @@ h1.nom-grave {
   .portes { grid-template-columns: 1fr; max-width: 20rem; }
   .porte-baie { aspect-ratio: 4 / 4.2; width: 70%; }
 }
-@media (prefers-reduced-motion: reduce) { .porte-baie, .porte a:hover .porte-baie { transition: none; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .porte-baie, .porte a:hover .porte-baie, .porte-fond, .porte a:hover .porte-fond { transition: none; transform: none; } }
 
 .vestibule { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: clamp(2rem, 5vw, 4rem); }
 .vestibule-titre {

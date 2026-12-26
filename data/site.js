@@ -111,6 +111,11 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
         trophees: "Ceintures des puissants et salle annexe.\nPièces exposées : {exposees}. Prises refusées : {refusees}.",
         galerieRoyale: "L'Histoire du Royaume, telle que l'artiste l'a vue. Œuvres exposées : {oeuvres}.",
         entrer: "Entrer",
+        // Ce qu'on aperçoit par chaque porte ouverte (image de fond de l'arche).
+        fonds: {
+          trophees: "assets/img/porte-trophees.jpg",
+          galerieRoyale: "assets/img/porte-galerie-royale.jpg",
+        },
       },
       infos: {
         titre: "Informations pratiques",
