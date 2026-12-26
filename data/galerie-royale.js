@@ -49,8 +49,6 @@ J'ai passé le plus clair de mon temps sur les mains, et je les tiens pour la se
 
 Les crânes du trône ne sont ni un ornement ni un avertissement. Ce sont ses couleurs. Il les portait au mât bien avant de les porter au dossier, et je n'ai fait que les remonter d'un étage. On change de siège, on ne change pas de pavillon.
 
-Le modèle a posé trois fois, ce qui est deux fois plus que la plupart des hommes et à peine assez pour celui-ci. Il a joué pendant les trois séances. J'ai dû reprendre la main droite deux fois, et j'ai fini par la sculpter en mouvement, faute de l'avoir jamais vue s'arrêter. Les cordes sont au nombre exact. Je les ai comptées, ce qui ne m'arrive pas souvent.
-
 Le Conservatoire tient à préciser que cette œuvre n'a été ni commandée ni rétribuée, l'artiste ayant exigé qu'on ne pût le soupçonner de courtisanerie.`,
   },
 ];
