@@ -114,7 +114,7 @@ Monsieur le Baron, mon kanard, relit tout. Il n'approuve rien.`,
         // Ce qu'on aperçoit par chaque porte ouverte (image de fond de l'arche).
         fonds: {
           trophees: "assets/img/porte-trophees.jpg",
-          galerieRoyale: "assets/img/porte-galerie-royale.jpg",
+          galerieRoyale: "assets/img/porte-galerie-royale-statue.jpg",
         },
       },
       infos: {
