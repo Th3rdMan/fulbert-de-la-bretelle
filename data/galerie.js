@@ -83,7 +83,7 @@ export default [
     id: "boucle-qui-chante",
     src: "assets/img/boucle-qui-chante.jpg",
     titre: "La Boucle qui Chante",
-    legende: "Le premier bar de ma chaîne, à Tribunal Cybermondial. J'en veux un dans chaque ville ; il ne me reste plus qu'à ouvrir toutes les autres.",
+    legende: "Deux bars à ce jour : à Tribunal Cybermondial, et à Ruthvenville, à côté du Conservatoire. J'en veux un dans chaque ville ; il ne me reste plus qu'à ouvrir toutes les autres.",
     categorie: "Mes lieux",
     alt: "Enseigne de bois suspendue à une potence de fer forgé : une ceinture de cuir à boucle dorée tendue de cordes comme une lyre, entourée de notes de musique, au-dessus du nom « La Boucle qui Chante » et d'une fleur de lys.",
   },
