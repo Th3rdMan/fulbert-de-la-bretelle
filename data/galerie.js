@@ -16,6 +16,13 @@ export default [
     alt: "Portrait de Fulbert de la Bretelle en manteau de velours bleu, feutre noir à plume rose.",
   },
   {
+    id: "carte-paninaar",
+    src: "assets/img/carte-paninaar.webp",
+    titre: "Ma carte Paninaar",
+    legende: "Je ne sais pas qui a tenu le crayon, mais il a mis au bout de ma lame exactement ce qu'il fallait : quelque chose qui grimace.",
+    alt: "Carte de collection gravée et colorée : Fulbert de la Bretelle, chapeau à large bord et plume rose, pourpoint bleu fleurdelisé, brandissant une rapière à la pointe de laquelle est embrochée une créature ronde et grimaçante, au milieu de roses rouges et de mains tendues vers lui.",
+  },
+  {
     id: "blason",
     src: "https://i.ibb.co/XZZqKWYY/blason-culotte-512.png",
     titre: "Blason de l'Ordre Royal de la Ceinture",
