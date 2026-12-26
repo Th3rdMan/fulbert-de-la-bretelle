@@ -3,7 +3,7 @@
 // main n'y vont pas : elles sont au Conservatoire (data/galerie-royale.js,
 // et la fresque de la coupole dans data/site.js, musee.entree.coupole).
 // alt : description de l'image pour les lecteurs d'écran (obligatoire).
-// lien : facultatif, { url, texte } ; lien ajouté à la fin de la légende.
+// lien : facultatif, { url, texte } ; lien affiché sur sa propre ligne sous la légende.
 // categorie : facultatif. Les images sans catégorie s'affichent en premier ;
 // chaque catégorie forme ensuite une section titrée, dans l'ordre où elle
 // apparaît pour la première fois dans ce tableau.

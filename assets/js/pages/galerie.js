@@ -21,10 +21,10 @@ function groupes() {
   return ordre.map((categorie) => ({ categorie, images: parCategorie.get(categorie) }));
 }
 
-// Légende, suivie du lien facultatif de l'entrée.
+// Légende, puis le lien facultatif de l'entrée sur sa propre ligne.
 const legende = (g) =>
   esc(g.legende) +
-  (g.lien ? ` <a href="${esc(g.lien.url)}" target="_blank" rel="noopener">${esc(g.lien.texte)}</a>` : "");
+  (g.lien ? `<br><a href="${esc(g.lien.url)}" target="_blank" rel="noopener">${esc(g.lien.texte)}</a>` : "");
 
 const vignette = (g) => `<li class="apparait" id="${esc(g.id)}">
         <figure>
