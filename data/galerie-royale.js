@@ -34,4 +34,23 @@ L'herbe entre les sabots est d'origine.
 
 Le Conservatoire tient à préciser qu'aucune intention satirique n'a présidé à cette œuvre, l'artiste s'étant borné à reproduire ce qu'il avait sous les yeux.`,
   },
+  {
+    id: "bohe-le-roi-des-coeurs",
+    titre: "Bohé d'Umont le Roi des Cœurs",
+    technique: "Bronze",
+    date: "décembre",
+    tri: "2026-12-26",
+    image: "assets/img/statue-bohe.jpg",
+    legende: `Du bronze, coulé d'un seul jet. La pierre se reprend, se ponce, se corrige jusqu'au dernier jour. Le bronze non. On décide une fois et l'on vit avec. Il m'a semblé que le sujet appelait cette contrainte.
+
+Le Roi est assis, ce qui constitue déjà une rupture avec l'usage du genre, où l'on représente les souverains debout, à cheval, ou désignant une direction que personne ne prendra. Celui-ci ne désigne rien. Il ne regarde ni l'horizon, ni le visiteur, ni la postérité. Il regarde ses cordes. J'ai d'abord cru à une faute de composition, puis j'ai compris que c'était le portrait : un homme qui s'occupe de ce qu'il tient plutôt que de ce qu'on dira de lui.
+
+J'ai passé le plus clair de mon temps sur les mains, et je les tiens pour la seule réussite de l'ouvrage. Elles viennent de la mer avant de venir du trône, et cela se voit encore à la largeur des phalanges. Ce sont des mains de corsaire qui ont appris le luth, dans cet ordre, ce qui est autrement plus difficile que l'inverse. On prend une ville avec de la poudre. On ne prend un cœur qu'en se faisant écouter. Celui-là a pris les deux.
+
+Les crânes du trône ne sont ni un ornement ni un avertissement. Ce sont ses couleurs. Il les portait au mât bien avant de les porter au dossier, et je n'ai fait que les remonter d'un étage. On change de siège, on ne change pas de pavillon.
+
+Le modèle a posé trois fois, ce qui est deux fois plus que la plupart des hommes et à peine assez pour celui-ci. Il a joué pendant les trois séances. J'ai dû reprendre la main droite deux fois, et j'ai fini par la sculpter en mouvement, faute de l'avoir jamais vue s'arrêter. Les cordes sont au nombre exact. Je les ai comptées, ce qui ne m'arrive pas souvent.
+
+Le Conservatoire tient à préciser que cette œuvre n'a été ni commandée ni rétribuée, l'artiste ayant exigé qu'on ne pût le soupçonner de courtisanerie.`,
+  },
 ];
