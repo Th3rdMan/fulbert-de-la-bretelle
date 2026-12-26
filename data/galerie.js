@@ -6,6 +6,18 @@
 // categorie : facultatif. Les images sans catégorie s'affichent en premier ;
 // chaque catégorie forme ensuite une section titrée, dans l'ordre où elle
 // apparaît pour la première fois dans ce tableau.
+// Badges affichés sous une section (export « badges ») : clé = nom exact de la
+// catégorie ; lien, image (hébergée ailleurs) et alt obligatoires.
+
+export const badges = {
+  "Mes lieux": [
+    {
+      lien: "https://metord.tech/naar-advisor/annuaire/b/ruthvenville-4-2",
+      image: "https://metord.tech/b/si.png",
+      alt: "Fiche Naar Advisor de mes établissements à Ruthvenville",
+    },
+  ],
+};
 
 export default [
   {
@@ -86,7 +98,8 @@ export default [
     legende: "Entrée libre. Monsieur le Baron garde la porte, ce qui revient au même.",
     categorie: "Mes lieux",
     alt: "Le Conservatoire de la Ceinture au coucher du soleil : fronton à l'écusson de la ceinture entre deux kanards dorés, coupole, vitrines de part et d'autre de la porte ouverte, et un kanard blanc couronné assis sur les marches.",
-  },  {
+  },
+  {
     id: "boucle-qui-chante",
     src: "assets/img/boucle-qui-chante.jpg",
     titre: "La Boucle qui Chante",

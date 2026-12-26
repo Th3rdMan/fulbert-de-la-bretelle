@@ -1,6 +1,6 @@
 import { monterPage, esc, avisBaron } from "../app.js";
 import { filet, fleuron, icones } from "../ornements.js";
-import galerie from "../../../data/galerie.js";
+import galerie, { badges } from "../../../data/galerie.js";
 
 const slug = (t) => t.replace(/œ/g, "oe").replace(/æ/g, "ae").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
@@ -49,7 +49,9 @@ export const rendre = () => `
       }
       <ul class="galerie">
         ${images.map(vignette).join("")}
-      </ul>${categorie ? "</section>" : ""}`
+      </ul>${(badges[categorie] || [])
+        .map((b) => `<p class="galerie-badge"><a href="${esc(b.lien)}" target="_blank" rel="noopener"><img src="${esc(b.image)}" alt="${esc(b.alt)}" loading="lazy"></a></p>`)
+        .join("")}${categorie ? "</section>" : ""}`
     )
     .join("")}
 
