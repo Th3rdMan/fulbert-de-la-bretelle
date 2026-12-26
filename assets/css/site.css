@@ -1008,7 +1008,7 @@ h1.nom-grave {
 .salle-royale { display: grid; gap: clamp(2.5rem, 6vw, 4rem); }
 .oeuvre { display: flex; flex-direction: column; align-items: center; }
 .oeuvre-visuel {
-  display: block; padding: .6rem; border: 0; margin: 0; cursor: zoom-in; max-width: 52rem; width: 100%;
+  display: block; padding: .6rem; border: 0; margin: 0; cursor: zoom-in; max-width: 36rem; box-sizing: border-box; width: 100%;
   background: linear-gradient(160deg, var(--or-clair), var(--or) 45%, color-mix(in srgb, var(--or) 60%, #000) 100%);
   box-shadow: var(--ombre);
 }
