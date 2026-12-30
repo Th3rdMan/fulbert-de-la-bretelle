@@ -110,15 +110,8 @@ export default [
     id: "or-et-la-maniere",
     src: "assets/img/or-et-la-maniere.jpg",
     titre: "L'Or et la Manière",
-    devise: [
-      "Ici, l'on entre roturier",
-      "Et l'on ressort parfumé !",
-      "Pour le titre, voyez ailleurs",
-      "Pour l'odeur, voyez Fulbert.",
-    ],
-    legende: "Parfumerie et bijouterie, à mon nom. L'or s'y achète ; la manière, je la donne par-dessus le marché.",
+    legende: "Parfumerie et bijouterie en Ruthvénie. L'or s'y vend, la manière je la donne.",
     categorie: "Mes lieux",
-    entiere: true,
     alt: "Boutique ronde de style Renaissance sous une coupole d'ardoise à fleurons dorés, au coucher du soleil : grande enseigne noire et or « L'Or et la Manière » à fleur de lys, vitrines sous auvents de velours cramoisi garnies de flacons de parfum, d'un collier de rubis et d'une rose sous cloche, porte ouverte sur un intérieur aux lustres, tapis rouge sur les marches, vasques dorées d'hortensias roses et petite enseigne à flacon et diamant.",
   },
   {
