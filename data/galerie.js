@@ -102,7 +102,7 @@ export default [
     id: "castel",
     src: "https://i.ibb.co/kg1hv3GW/Le-Castel-Bretelle-au-coucher-du-soleil.png",
     titre: "Le Castel Bretelle",
-    legende: "Au coucher du soleil, juste à côté de la fontaine de Port-Magmor.",
+    legende: "Au coucher du soleil, juste à côté de la fontaine de Port Magmor.",
     categorie: "Mes lieux",
     alt: "Le Castel Bretelle, demeure à tour, éclairé par un coucher de soleil.",
   },
