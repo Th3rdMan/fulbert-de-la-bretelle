@@ -4,11 +4,16 @@
 // et la fresque de la coupole dans data/site.js, musee.entree.coupole).
 // alt : description de l'image pour les lecteurs d'écran (obligatoire).
 // lien : facultatif, { url, texte } ; lien affiché sur sa propre ligne sous la légende.
+// devise : facultatif, tableau de vers ; affichée sous le titre, centrée, en italique.
+// entiere : facultatif ; true montre l'image entière dans sa vignette, sans recadrage.
 // categorie : facultatif. Les images sans catégorie s'affichent en premier ;
 // chaque catégorie forme ensuite une section titrée, dans l'ordre où elle
 // apparaît pour la première fois dans ce tableau.
+// Catégories affichées en carrousel, sur une seule ligne (export « carrousels »).
 // Badges affichés sous une section (export « badges ») : clé = nom exact de la
 // catégorie ; lien, image (hébergée ailleurs) et alt obligatoires.
+
+export const carrousels = ["Mes lieux"];
 
 export const badges = {
   "Mes lieux": [
@@ -86,6 +91,14 @@ export default [
     alt: "Médaille ronde en émail bleu représentant un visage souriant aux yeux plissés, cerclée d'un simple anneau d'or usé, posée sur un velours cramoisi.",
   },
   {
+    id: "conservatoire",
+    src: "assets/img/conservatoire.jpg",
+    titre: "Le Conservatoire de la Ceinture",
+    legende: "Entrée libre. Monsieur le Baron garde la porte, ce qui revient au même.",
+    categorie: "Mes lieux",
+    alt: "Le Conservatoire de la Ceinture au coucher du soleil : fronton à l'écusson de la ceinture entre deux kanards dorés, coupole, vitrines de part et d'autre de la porte ouverte, et un kanard blanc couronné assis sur les marches.",
+  },
+  {
     id: "castel",
     src: "https://i.ibb.co/kg1hv3GW/Le-Castel-Bretelle-au-coucher-du-soleil.png",
     titre: "Le Castel Bretelle",
@@ -94,12 +107,19 @@ export default [
     alt: "Le Castel Bretelle, demeure à tour, éclairé par un coucher de soleil.",
   },
   {
-    id: "conservatoire",
-    src: "assets/img/conservatoire.jpg",
-    titre: "Le Conservatoire de la Ceinture",
-    legende: "Entrée libre. Monsieur le Baron garde la porte, ce qui revient au même.",
+    id: "or-et-la-maniere",
+    src: "assets/img/or-et-la-maniere.jpg",
+    titre: "L'Or et la Manière",
+    devise: [
+      "Ici, l'on entre roturier",
+      "Et l'on ressort parfumé !",
+      "Pour le titre, voyez ailleurs",
+      "Pour l'odeur, voyez Fulbert.",
+    ],
+    legende: "Parfumerie et bijouterie, à mon nom. L'or s'y achète ; la manière, je la donne par-dessus le marché.",
     categorie: "Mes lieux",
-    alt: "Le Conservatoire de la Ceinture au coucher du soleil : fronton à l'écusson de la ceinture entre deux kanards dorés, coupole, vitrines de part et d'autre de la porte ouverte, et un kanard blanc couronné assis sur les marches.",
+    entiere: true,
+    alt: "Boutique ronde de style Renaissance sous une coupole d'ardoise à fleurons dorés, au coucher du soleil : grande enseigne noire et or « L'Or et la Manière » à fleur de lys, vitrines sous auvents de velours cramoisi garnies de flacons de parfum, d'un collier de rubis et d'une rose sous cloche, porte ouverte sur un intérieur aux lustres, tapis rouge sur les marches, vasques dorées d'hortensias roses et petite enseigne à flacon et diamant.",
   },
   {
     id: "boucle-qui-chante",
