@@ -717,6 +717,26 @@ html:not(.js) .bouton-theme, html:not(.js) .bouton-menu { display: none; }
 
 .galerie-section { margin-bottom: 0; }
 
+/* Carrousel du Cabinet (data/galerie.js, export carrousels) : une seule ligne,
+   quatre vignettes visibles sur grand écran, défilement horizontal sinon. */
+.carrousel { position: relative; }
+.galerie-carrousel {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin;
+  padding-bottom: .75rem; overscroll-behavior-x: contain;
+}
+.galerie-carrousel > li {
+  flex: 0 0 max(14rem, calc((100% - 3 * clamp(1.25rem, 3vw, 2rem)) / 4));
+  scroll-snap-align: start;
+}
+.carrousel > .bouton-icone {
+  position: absolute; top: calc(50% - 4rem); z-index: 2;
+  background: var(--surface); box-shadow: var(--ombre);
+}
+.carrousel > .bouton-icone[hidden] { display: none; }
+.carrousel-precedent { left: -.6rem; }
+.carrousel-precedent svg { transform: rotate(180deg); }
+.carrousel-suivant { right: -.6rem; }
+
 /* --- État de service (accueil) ------------------------------------------ */
 
 .rubrique-titres + .rubrique-titres { margin-top: clamp(1.6rem, 4vw, 2.4rem); }

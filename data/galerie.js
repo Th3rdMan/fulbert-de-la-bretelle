@@ -9,8 +9,11 @@
 // categorie : facultatif. Les images sans catégorie s'affichent en premier ;
 // chaque catégorie forme ensuite une section titrée, dans l'ordre où elle
 // apparaît pour la première fois dans ce tableau.
+// Catégories affichées en carrousel, sur une seule ligne (export « carrousels »).
 // Badges affichés sous une section (export « badges ») : clé = nom exact de la
 // catégorie ; lien, image (hébergée ailleurs) et alt obligatoires.
+
+export const carrousels = ["Mes lieux"];
 
 export const badges = {
   "Mes lieux": [
@@ -88,14 +91,6 @@ export default [
     alt: "Médaille ronde en émail bleu représentant un visage souriant aux yeux plissés, cerclée d'un simple anneau d'or usé, posée sur un velours cramoisi.",
   },
   {
-    id: "castel",
-    src: "https://i.ibb.co/kg1hv3GW/Le-Castel-Bretelle-au-coucher-du-soleil.png",
-    titre: "Le Castel Bretelle",
-    legende: "Au coucher du soleil, juste à côté de la fontaine.",
-    categorie: "Mes lieux",
-    alt: "Le Castel Bretelle, demeure à tour, éclairé par un coucher de soleil.",
-  },
-  {
     id: "conservatoire",
     src: "assets/img/conservatoire.jpg",
     titre: "Le Conservatoire de la Ceinture",
@@ -104,12 +99,12 @@ export default [
     alt: "Le Conservatoire de la Ceinture au coucher du soleil : fronton à l'écusson de la ceinture entre deux kanards dorés, coupole, vitrines de part et d'autre de la porte ouverte, et un kanard blanc couronné assis sur les marches.",
   },
   {
-    id: "boucle-qui-chante",
-    src: "assets/img/boucle-qui-chante.jpg",
-    titre: "La Boucle qui Chante",
-    legende: "Deux bars à ce jour : à Tribunal Cybermondial, et à Ruthvenville, à côté du Conservatoire. J'en veux un dans chaque ville ; il ne me reste plus qu'à ouvrir toutes les autres.",
+    id: "castel",
+    src: "https://i.ibb.co/kg1hv3GW/Le-Castel-Bretelle-au-coucher-du-soleil.png",
+    titre: "Le Castel Bretelle",
+    legende: "Au coucher du soleil, juste à côté de la fontaine.",
     categorie: "Mes lieux",
-    alt: "Enseigne de bois suspendue à une potence de fer forgé : une ceinture de cuir à boucle dorée tendue de cordes comme une lyre, entourée de notes de musique, au-dessus du nom « La Boucle qui Chante » et d'une fleur de lys.",
+    alt: "Le Castel Bretelle, demeure à tour, éclairé par un coucher de soleil.",
   },
   {
     id: "or-et-la-maniere",
@@ -125,5 +120,13 @@ export default [
     categorie: "Mes lieux",
     entiere: true,
     alt: "Boutique ronde de style Renaissance sous une coupole d'ardoise à fleurons dorés, au coucher du soleil : grande enseigne noire et or « L'Or et la Manière » à fleur de lys, vitrines sous auvents de velours cramoisi garnies de flacons de parfum, d'un collier de rubis et d'une rose sous cloche, porte ouverte sur un intérieur aux lustres, tapis rouge sur les marches, vasques dorées d'hortensias roses et petite enseigne à flacon et diamant.",
+  },
+  {
+    id: "boucle-qui-chante",
+    src: "assets/img/boucle-qui-chante.jpg",
+    titre: "La Boucle qui Chante",
+    legende: "Deux bars à ce jour : à Tribunal Cybermondial, et à Ruthvenville, à côté du Conservatoire. J'en veux un dans chaque ville ; il ne me reste plus qu'à ouvrir toutes les autres.",
+    categorie: "Mes lieux",
+    alt: "Enseigne de bois suspendue à une potence de fer forgé : une ceinture de cuir à boucle dorée tendue de cordes comme une lyre, entourée de notes de musique, au-dessus du nom « La Boucle qui Chante » et d'une fleur de lys.",
   },
 ];
