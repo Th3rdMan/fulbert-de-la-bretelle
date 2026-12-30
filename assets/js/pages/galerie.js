@@ -100,7 +100,7 @@ export function apres() {
       img.className = g.pixel ? "pixel" : "";
       dialogue.querySelector("figcaption strong").textContent = g.titre;
       const vers = dialogue.querySelector(".galerie-devise");
-      vers.innerHTML = g.devise ? g.devise.map(esc).join("<br>") : "";
+      vers.replaceChildren(...(g.devise || []).flatMap((v, i) => (i ? [document.createElement("br"), v] : [v])));
       vers.hidden = !g.devise;
       dialogue.querySelector("figcaption span").innerHTML = legende(g);
       declencheur = b;
