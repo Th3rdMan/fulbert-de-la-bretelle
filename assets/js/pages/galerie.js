@@ -26,12 +26,18 @@ const legende = (g) =>
   esc(g.legende) +
   (g.lien ? `<br><a href="${esc(g.lien.url)}" target="_blank" rel="noopener">${esc(g.lien.texte)}</a>` : "");
 
+// Devise facultative : un vers par ligne.
+const devise = (g) =>
+  g.devise ? `<p class="galerie-devise">${g.devise.map(esc).join("<br>")}</p>` : "";
+
+const classesImage = (g) => [g.pixel && "pixel", g.entiere && "entiere"].filter(Boolean).join(" ");
+
 const vignette = (g) => `<li class="apparait" id="${esc(g.id)}">
         <figure>
           <button type="button" data-index="${g.index}" aria-label="Agrandir : ${esc(g.titre)}">
-            <img src="${esc(g.src)}" alt="${esc(g.alt)}" loading="lazy"${g.pixel ? ' class="pixel"' : ""}>
+            <img src="${esc(g.src)}" alt="${esc(g.alt)}" loading="lazy"${classesImage(g) ? ` class="${classesImage(g)}"` : ""}>
           </button>
-          <figcaption><strong>${esc(g.titre)}</strong><span>${legende(g)}</span></figcaption>
+          <figcaption><strong>${esc(g.titre)}</strong>${devise(g)}<span>${legende(g)}</span></figcaption>
         </figure>
       </li>`;
 
@@ -62,7 +68,7 @@ export const rendre = () => `
 
   <dialog class="visionneuse" aria-label="Image agrandie">
     <button class="bouton-icone fermer" type="button" aria-label="Fermer">${icones.fermer}</button>
-    <figure><img alt=""><figcaption><strong></strong><span></span></figcaption></figure>
+    <figure><img alt=""><figcaption><strong></strong><p class="galerie-devise" hidden></p><span></span></figcaption></figure>
   </dialog>
 
   ${avisBaron("galerie")}
@@ -83,6 +89,9 @@ export function apres() {
       img.alt = g.alt;
       img.className = g.pixel ? "pixel" : "";
       dialogue.querySelector("figcaption strong").textContent = g.titre;
+      const vers = dialogue.querySelector(".galerie-devise");
+      vers.innerHTML = g.devise ? g.devise.map(esc).join("<br>") : "";
+      vers.hidden = !g.devise;
       dialogue.querySelector("figcaption span").innerHTML = legende(g);
       declencheur = b;
       dialogue.showModal();

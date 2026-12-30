@@ -657,6 +657,7 @@ main { display: block; padding-block: clamp(2rem, 5vw, 4.5rem) clamp(3rem, 7vw, 
 .galerie img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--bg-deep); }
 .galerie img.pixel, .visionneuse img.pixel { image-rendering: pixelated; object-fit: contain; }
 .galerie img.pixel { padding: 10%; }
+.galerie img.entiere { object-fit: contain; }
 .visionneuse img.pixel { width: min(70vh, 32rem); height: auto; }
 .galerie figcaption { margin-top: .8rem; }
 .galerie figcaption strong { font-family: var(--f-titre); font-weight: 600; font-size: .95rem; letter-spacing: .05em; display: block; }
@@ -673,6 +674,13 @@ main { display: block; padding-block: clamp(2rem, 5vw, 4.5rem) clamp(3rem, 7vw, 
 .visionneuse figcaption { text-align: center; margin-top: .9rem; }
 .visionneuse figcaption strong { font-family: var(--f-titre); display: block; }
 .visionneuse figcaption span { font-style: italic; color: var(--ink-soft); font-size: .95rem; }
+/* Devise d'un bien (data/galerie.js, champ devise) : vers centrés, en italique. */
+.galerie-devise {
+  font-family: var(--f-texte); font-style: italic; text-align: center; color: var(--or);
+  font-size: 1.05rem; line-height: 1.5; margin: .6rem 0 .7rem;
+}
+.galerie-devise[hidden] { display: none; }
+.visionneuse figure:has(.galerie-devise:not([hidden])) img { max-height: calc(100vh - 17rem); }
 .visionneuse .fermer { position: absolute; top: .5rem; right: .5rem; background: var(--surface); }
 
 /* --- Animations au défilement ------------------------------------------- */

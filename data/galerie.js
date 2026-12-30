@@ -4,6 +4,8 @@
 // et la fresque de la coupole dans data/site.js, musee.entree.coupole).
 // alt : description de l'image pour les lecteurs d'écran (obligatoire).
 // lien : facultatif, { url, texte } ; lien affiché sur sa propre ligne sous la légende.
+// devise : facultatif, tableau de vers ; affichée sous le titre, centrée, en italique.
+// entiere : facultatif ; true montre l'image entière dans sa vignette, sans recadrage.
 // categorie : facultatif. Les images sans catégorie s'affichent en premier ;
 // chaque catégorie forme ensuite une section titrée, dans l'ordre où elle
 // apparaît pour la première fois dans ce tableau.
@@ -108,5 +110,20 @@ export default [
     legende: "Deux bars à ce jour : à Tribunal Cybermondial, et à Ruthvenville, à côté du Conservatoire. J'en veux un dans chaque ville ; il ne me reste plus qu'à ouvrir toutes les autres.",
     categorie: "Mes lieux",
     alt: "Enseigne de bois suspendue à une potence de fer forgé : une ceinture de cuir à boucle dorée tendue de cordes comme une lyre, entourée de notes de musique, au-dessus du nom « La Boucle qui Chante » et d'une fleur de lys.",
+  },
+  {
+    id: "or-et-la-maniere",
+    src: "assets/img/or-et-la-maniere.jpg",
+    titre: "L'Or et la Manière",
+    devise: [
+      "Ici, l'on entre roturier",
+      "Et l'on ressort parfumé !",
+      "Pour le titre, voyez ailleurs",
+      "Pour l'odeur, voyez Fulbert.",
+    ],
+    legende: "Parfumerie et bijouterie, à mon nom. L'or s'y achète ; la manière, je la donne par-dessus le marché.",
+    categorie: "Mes lieux",
+    entiere: true,
+    alt: "Boutique ronde de style Renaissance sous une coupole d'ardoise à fleurons dorés, au coucher du soleil : grande enseigne noire et or « L'Or et la Manière » à fleur de lys, vitrines sous auvents de velours cramoisi garnies de flacons de parfum, d'un collier de rubis et d'une rose sous cloche, porte ouverte sur un intérieur aux lustres, tapis rouge sur les marches, vasques dorées d'hortensias roses et petite enseigne à flacon et diamant.",
   },
 ];
