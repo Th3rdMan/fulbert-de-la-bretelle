@@ -37,7 +37,7 @@ export default [
     lieu: "Capsulie",
     confisqueePar: "Fulbert de la Bretelle",
     description: "Cuir brun sombre à double liséré rouge et coutures orange, rivets d'acier, plaque frappée d'une étoile rouge dans un engrenage entre deux palmes.",
-    recit: "Le motif ne m'honore pas : sa moustache faisait de l'ombre à la mienne. Appel public, motif annoncé, témoins, salut avant et après. Je n'avais pas prévu qu'une fois la boucle ôtée, les chausses descendent et les chevilles se prennent dedans. Je lui ai porté les premiers secours et je réglerai ses soins. La moustache, elle, est intacte.",
+    recit: "Le motif ne m'honore pas : sa moustache faisait de l'ombre à la mienne. Je n'avais pas prévu qu'une fois la boucle ôtée, les chausses descendent et les chevilles se prennent dedans. Je lui ai porté les premiers secours et je réglerai ses soins. La moustache, elle, est intacte.",
     image: "assets/img/ceinture-michel-drukra.jpg",
   },
 ];
