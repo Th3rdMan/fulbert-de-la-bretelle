@@ -1061,7 +1061,7 @@ h1.nom-grave {
 
 /* Récit du vainqueur sous le cartel d'une ceinture exposée. */
 /* Le commentaire de Fulbert, de sa main. */
-.cartel-recit { font-family: "Pinyon Script", "Segoe Script", cursive; text-align: justify; hyphens: auto; -webkit-hyphens: auto; font-weight: 400; font-size: 1.35rem; color: var(--ink-soft); margin: .7rem 0 0; line-height: 1.45; }
+.cartel-recit { font-family: "Alex Brush", "Segoe Script", cursive; text-align: justify; hyphens: auto; -webkit-hyphens: auto; font-weight: 400; font-size: 1.15rem; color: var(--ink-soft); margin: .7rem 0 0; line-height: 1.4; }
 
 /* Badge sous une section du Cabinet (data/galerie.js, export badges). */
 .galerie-badge { text-align: center; margin: 1.5rem 0 0; }
