@@ -1071,3 +1071,13 @@ h1.nom-grave {
 /* Badge sous une section du Cabinet (data/galerie.js, export badges). */
 .galerie-badge { text-align: center; margin: 1.5rem 0 0; }
 .galerie-badge img { display: inline-block; max-width: 100%; height: auto; }
+
+/* Plaque dorée à double filet autour du nom et du titre d'un cartel de ceinture. */
+.cartel-plaque {
+  border: 1px solid var(--or);
+  outline: 1px solid color-mix(in srgb, var(--or) 55%, transparent); outline-offset: 3px;
+  background: color-mix(in srgb, var(--or) 7%, transparent);
+  padding: .5rem .9rem .55rem; margin: .6rem auto .7rem;
+}
+.cartel-plaque .cartel-titre { margin: 0 0 .15rem; color: var(--or-clair); }
+.cartel-plaque .cartel-detail { margin: 0; }
