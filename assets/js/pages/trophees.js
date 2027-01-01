@@ -56,7 +56,7 @@ const vitrine = (piece, i) => {
     <div class="vitrine-pied" aria-hidden="true"></div>
     <div class="cartel">
       <span class="cartel-numero">N° ${n}${piece.date ? ` · ${esc(piece.date)}` : ""}</span>
-      <p class="cartel-titre">Ceinture de ${esc(piece.porteur)}</p>
+      <p class="cartel-titre">${esc(piece.porteur)}</p>
       ${
         piece.confisqueePar
           ? `<p class="cartel-detail cartel-titre-porteur"><strong>${esc(piece.titre)}</strong></p>
