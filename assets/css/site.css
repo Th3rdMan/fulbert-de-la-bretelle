@@ -800,9 +800,14 @@ html:not(.js) .bouton-theme, html:not(.js) .bouton-menu { display: none; }
 /* Pièce présentée par sa carte (cadre doré et plaque déjà dessinés) : elle
    occupe toute la largeur de la vitrine, sans socle, et n'est jamais rognée. */
 .vitrine-carte .vitrine-piece { width: 94%; }
-/* Salle I : trois vitrines par rangée, une seule colonne sur mobile. */
-.salle:not(.salle-annexe) .vitrines { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-@media (max-width: 48rem) { .salle:not(.salle-annexe) .vitrines { grid-template-columns: 1fr; max-width: 22rem; margin-inline: auto; } }
+/* Salle I : deux vitrines par rangée, une seule colonne sur mobile. */
+.salle:not(.salle-annexe) .vitrines { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 56rem; margin-inline: auto; }
+@media (max-width: 48rem) { .salle:not(.salle-annexe) .vitrines { grid-template-columns: 1fr; max-width: 26rem; } .salle:not(.salle-annexe) .vitrine .cartel-recit { font-size: 1.25rem; } }
+/* Cartels de la Salle I, plus grands depuis le passage à deux colonnes. */
+.salle:not(.salle-annexe) .vitrine .cartel-numero { font-size: .74rem; }
+.salle:not(.salle-annexe) .vitrine .cartel-titre { font-size: 1.08rem; }
+.salle:not(.salle-annexe) .vitrine .cartel-detail { font-size: .92rem; }
+.salle:not(.salle-annexe) .vitrine .cartel-recit { font-size: 1.38rem; }
 
 /* --- Musée : Salle annexe ----------------------------------------------- */
 
